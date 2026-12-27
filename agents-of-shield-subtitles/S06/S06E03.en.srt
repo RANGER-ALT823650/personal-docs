@@ -1,0 +1,3060 @@
+1
+00:00:00,573 --> 00:00:02,758
+Previously on "Marvel's
+Agents of S.H.I.E.L.D."...
+
+2
+00:00:06,987 --> 00:00:08,346
+I found something inside the chamber.
+
+3
+00:00:08,362 --> 00:00:09,795
+"Naro-Atzia". I've seen it before.
+
+4
+00:00:09,820 --> 00:00:11,717
+It's a planet. That's
+where Fitz would go.
+
+5
+00:00:11,742 --> 00:00:13,276
+Going that deep is not smart.
+
+6
+00:00:13,301 --> 00:00:14,868
+No! We can't let this trail go cold.
+
+7
+00:00:14,893 --> 00:00:16,055
+Enter the coordinates for Earth.
+
+8
+00:00:16,079 --> 00:00:17,115
+Let's get out of here.
+
+9
+00:00:17,140 --> 00:00:18,714
+The coordinates are already locked in.
+
+10
+00:00:22,743 --> 00:00:24,677
+We are approaching Naro-Atzia.
+
+11
+00:00:24,702 --> 00:00:26,074
+Is it safe for us down there?
+
+12
+00:00:26,098 --> 00:00:28,090
+It will be challenging to conceal
+
+13
+00:00:28,125 --> 00:00:30,193
+that we have murdered the Controller.
+
+14
+00:00:30,218 --> 00:00:31,504
+The other crew members...
+
+15
+00:00:31,528 --> 00:00:33,296
+They could easily find employment
+
+16
+00:00:33,330 --> 00:00:34,597
+on the planet of Kitson.
+
+17
+00:00:36,667 --> 00:00:38,401
+What did you just do?
+
+18
+00:00:39,885 --> 00:00:41,219
+He's here.
+
+19
+00:00:41,244 --> 00:00:42,311
+I can feel it.
+
+20
+00:02:00,560 --> 00:02:01,973
+She's reckless and dangerous!
+
+21
+00:02:01,997 --> 00:02:03,318
+She deliberately disobeyed your orders.
+
+22
+00:02:03,342 --> 00:02:05,331
+She seriously compromised
+our chances of getting home.
+
+23
+00:02:05,355 --> 00:02:06,489
+We are almost out of food,
+
+24
+00:02:06,523 --> 00:02:08,103
+and we don't even know how
+many more jumps we can make.
+
+25
+00:02:08,127 --> 00:02:09,343
+We need to confine
+her to the cargo hold.
+
+26
+00:02:09,367 --> 00:02:10,927
+She put our lives and
+the mission at risk.
+
+27
+00:02:10,951 --> 00:02:12,270
+Fitz is the mission.
+
+28
+00:02:12,295 --> 00:02:14,163
+We didn't come this far to give up.
+
+29
+00:02:14,188 --> 00:02:15,255
+Cowards.
+
+30
+00:02:15,280 --> 00:02:16,581
+Enough.
+
+31
+00:02:16,606 --> 00:02:18,366
+Everybody stand down and take a breath.
+
+32
+00:02:20,001 --> 00:02:21,337
+Simmons is right.
+
+33
+00:02:21,371 --> 00:02:22,938
+Fitz is the mission.
+
+34
+00:02:24,788 --> 00:02:26,227
+But I'm the mission leader,
+
+35
+00:02:26,252 --> 00:02:27,861
+and that was my call to make, not yours.
+
+36
+00:02:27,886 --> 00:02:29,011
+Whose side are you on?
+
+37
+00:02:29,046 --> 00:02:31,580
+You know damn well
+whose side we are all on.
+
+38
+00:02:31,684 --> 00:02:33,745
+We went to a Fire Planet for you.
+
+39
+00:02:33,770 --> 00:02:36,185
+We followed every bread
+crumb trying to find him,
+
+40
+00:02:36,219 --> 00:02:37,895
+and now we're at the end of a galaxy
+
+41
+00:02:37,920 --> 00:02:39,599
+because of a tiny word
+we can't even read.
+
+42
+00:02:39,624 --> 00:02:40,847
+I told you what it said!
+
+43
+00:02:40,872 --> 00:02:42,925
+We need to take a step back, Jemma.
+
+44
+00:02:42,959 --> 00:02:45,144
+We can't save Fitz if
+we can't save ourselves.
+
+45
+00:02:47,753 --> 00:02:48,998
+We're going home.
+
+46
+00:02:49,594 --> 00:02:51,128
+Hopefully we can make it there.
+
+47
+00:02:51,153 --> 00:02:52,754
+Go if you want, but I'm staying.
+
+48
+00:02:54,907 --> 00:02:56,111
+Permission denied.
+
+49
+00:02:56,136 --> 00:02:57,376
+And if you have a problem with that,
+
+50
+00:02:57,400 --> 00:02:59,052
+I'll have you locked
+up until we get there.
+
+51
+00:02:59,076 --> 00:03:00,409
+I'd like to see you try.
+
+52
+00:03:03,504 --> 00:03:05,105
+What was that?
+
+53
+00:03:06,222 --> 00:03:07,423
+Greetings.
+
+54
+00:03:07,448 --> 00:03:09,182
+Welcome to Naro-Atzia.
+
+55
+00:03:09,207 --> 00:03:10,712
+I am Pretorious Pryce,
+
+56
+00:03:10,737 --> 00:03:13,218
+your duly sanctioned customs officer.
+
+57
+00:03:13,243 --> 00:03:14,678
+Your spacecraft has been docked,
+
+58
+00:03:14,703 --> 00:03:16,706
+and I'm requesting
+permission to come aboard
+
+59
+00:03:16,731 --> 00:03:18,756
+for your welcoming inspection.
+
+60
+00:03:18,781 --> 00:03:19,990
+That won't be necessary.
+
+61
+00:03:20,419 --> 00:03:22,090
+Not sure I understand.
+
+62
+00:03:22,115 --> 00:03:24,137
+Change of plans. We won't be
+visiting your planet,
+
+63
+00:03:24,162 --> 00:03:25,401
+um, but thank you.
+
+64
+00:03:25,435 --> 00:03:27,870
+It looks lovely.
+
+65
+00:03:29,334 --> 00:03:30,601
+Perhaps I wasn't clear.
+
+66
+00:03:30,626 --> 00:03:31,776
+The forms have been prepared,
+
+67
+00:03:31,800 --> 00:03:33,322
+and you're already in the system.
+
+68
+00:03:33,347 --> 00:03:34,862
+Okay, well, just take
+us out of the system,
+
+69
+00:03:34,886 --> 00:03:36,042
+and then we'll be on our way.
+
+70
+00:03:36,066 --> 00:03:38,059
+Once you are in the system,
+
+71
+00:03:38,084 --> 00:03:40,425
+you are in the system.
+
+72
+00:03:40,450 --> 00:03:43,536
+As I said, there are
+forms, prepared forms.
+
+73
+00:03:43,981 --> 00:03:46,274
+I don't like the rules,
+but they must be enforced.
+
+74
+00:03:46,299 --> 00:03:48,167
+Fine. Come aboard.
+
+75
+00:03:50,772 --> 00:03:52,340
+Maybe he inspected Fitz's ship.
+
+76
+00:03:54,541 --> 00:03:56,381
+We can at least ask, can't we?
+
+77
+00:03:57,187 --> 00:03:58,429
+He could be so close.
+
+78
+00:04:09,066 --> 00:04:11,413
+These snails should
+fetch a good price at market,
+
+79
+00:04:11,448 --> 00:04:14,517
+enough to buy fuel and
+supplies for several cycles.
+
+80
+00:04:15,295 --> 00:04:16,452
+Where you heading?
+
+81
+00:04:16,989 --> 00:04:18,039
+Naro-Atzia.
+
+82
+00:04:18,064 --> 00:04:20,799
+And from there, back to our solar system
+
+83
+00:04:20,824 --> 00:04:22,232
+so we can orbit Jupiter
+
+84
+00:04:22,257 --> 00:04:25,459
+for another 72 years, 312 days,
+
+85
+00:04:25,484 --> 00:04:27,132
+after we purchase a Cryo-Chamber.
+
+86
+00:04:29,582 --> 00:04:31,327
+Your business is your business.
+
+87
+00:04:32,255 --> 00:04:33,542
+You know, we heard what you did.
+
+88
+00:04:33,567 --> 00:04:34,967
+You saved this crew,
+
+89
+00:04:34,992 --> 00:04:36,960
+gave the Controller his walking papers.
+
+90
+00:04:37,140 --> 00:04:38,274
+You're real heroes.
+
+91
+00:04:39,015 --> 00:04:40,509
+Anyone would have done the same.
+
+92
+00:04:40,536 --> 00:04:42,170
+Not around here.
+
+93
+00:04:45,442 --> 00:04:46,875
+Those look good.
+
+94
+00:04:47,126 --> 00:04:48,326
+They taste even better.
+
+95
+00:04:50,520 --> 00:04:53,322
+These are not meant
+for Terran consumption,
+
+96
+00:04:53,347 --> 00:04:55,448
+especially not on an empty stomach.
+
+97
+00:04:56,732 --> 00:04:59,574
+We will find you nourishment
+after we are paid.
+
+98
+00:04:59,599 --> 00:05:01,564
+- I know, but I'm starving.
+- Yeah, about that.
+
+99
+00:05:03,371 --> 00:05:04,971
+We're just gonna take the snails
+
+100
+00:05:04,996 --> 00:05:06,511
+and the, uh, ship, too.
+
+101
+00:05:06,536 --> 00:05:07,744
+Why are you doing this?
+
+102
+00:05:07,769 --> 00:05:09,365
+My business is my business.
+
+103
+00:05:09,390 --> 00:05:11,024
+And yours, well...
+
+104
+00:05:13,543 --> 00:05:15,444
+seems to be everybody's.
+
+105
+00:05:16,606 --> 00:05:17,941
+It's really simple.
+
+106
+00:05:18,608 --> 00:05:20,209
+You can get off my ship right now
+
+107
+00:05:20,650 --> 00:05:22,385
+or we tell the local
+enforcers you're here.
+
+108
+00:05:23,650 --> 00:05:25,188
+Take the snails and leave the ship.
+
+109
+00:05:26,408 --> 00:05:27,954
+It's our only way off this planet.
+
+110
+00:05:28,658 --> 00:05:29,869
+Tell you what.
+
+111
+00:05:30,258 --> 00:05:31,692
+I will pay you for it.
+
+112
+00:05:36,833 --> 00:05:37,967
+Really?
+
+113
+00:05:38,658 --> 00:05:40,936
+This planet has a reputation.
+
+114
+00:05:41,035 --> 00:05:42,669
+Fortunes are lost here.
+
+115
+00:05:42,774 --> 00:05:45,442
+But fortunes are won, as well.
+
+116
+00:05:47,144 --> 00:05:48,745
+Maybe your luck will take an upswing.
+
+117
+00:06:05,258 --> 00:06:07,125
+Welcome to the House of Games.
+
+118
+00:06:07,297 --> 00:06:09,565
+Please check your weapons
+and moral high ground,
+
+119
+00:06:09,599 --> 00:06:10,866
+then walk through the scanner.
+
+120
+00:06:10,901 --> 00:06:13,932
+Robots, droids, mechs,
+cyborgs, and synths
+
+121
+00:06:13,957 --> 00:06:15,658
+are strictly prohibited.
+
+122
+00:06:15,804 --> 00:06:18,506
+Violators will be removed and executed.
+
+123
+00:06:20,055 --> 00:06:21,977
+I think maybe you should wait outside.
+
+124
+00:06:22,002 --> 00:06:23,078
+Enoch!
+
+125
+00:06:29,610 --> 00:06:30,777
+Hey. Hey!
+
+126
+00:06:31,759 --> 00:06:33,493
+Welcome to the House of Games.
+
+127
+00:06:33,518 --> 00:06:35,030
+How'd you make it through?
+
+128
+00:06:35,054 --> 00:06:38,723
+I am not a robot, droid,
+mech, cyborg, or synth.
+
+129
+00:06:39,188 --> 00:06:40,750
+I am a Chronicom.
+
+130
+00:06:41,009 --> 00:06:43,211
+I was designed with internal mechanisms
+
+131
+00:06:43,236 --> 00:06:45,237
+that mask my non-organic structure
+
+132
+00:06:45,262 --> 00:06:47,945
+and mimic human biological function.
+
+133
+00:06:47,970 --> 00:06:50,235
+I can easily fool any scanner.
+
+134
+00:06:52,208 --> 00:06:53,743
+Cool. Good to know.
+
+135
+00:06:54,177 --> 00:06:56,011
+Glad you made it.
+
+136
+00:06:58,172 --> 00:07:01,459
+I must admit that this journey together,
+
+137
+00:07:01,484 --> 00:07:04,829
+from the moment our ship
+was attacked until now,
+
+138
+00:07:04,854 --> 00:07:07,890
+barring perhaps that one
+incident with the MazTats,
+
+139
+00:07:07,915 --> 00:07:12,686
+has been quite stimulating
+and informative.
+
+140
+00:07:12,711 --> 00:07:15,536
+Are you seriously trying to tell
+me that you're having fun?
+
+141
+00:07:15,634 --> 00:07:17,935
+It would seem that, yes,
+
+142
+00:07:18,296 --> 00:07:21,914
+I am having a facsimile
+of what you would call "fun".
+
+143
+00:07:22,514 --> 00:07:24,040
+And Fitz...
+
+144
+00:07:24,434 --> 00:07:25,668
+Yes, Enoch?
+
+145
+00:07:25,693 --> 00:07:29,098
+I think, during this past year,
+you have become
+
+146
+00:07:29,123 --> 00:07:32,091
+what one would call my best friend.
+
+147
+00:07:34,583 --> 00:07:36,653
+Is it safe to assume you feel the same?
+
+148
+00:07:40,449 --> 00:07:41,718
+Do you want to know how I feel?
+
+149
+00:07:43,511 --> 00:07:47,311
+I feel like we are Xandarian snails.
+
+150
+00:07:48,279 --> 00:07:50,147
+Keep moving, but we're
+not getting anywhere.
+
+151
+00:07:50,867 --> 00:07:52,835
+We need money to get off this planet,
+
+152
+00:07:52,869 --> 00:07:55,738
+and all we have is this...
+
+153
+00:07:55,772 --> 00:07:58,274
+one lousy chip.
+
+154
+00:08:17,550 --> 00:08:19,261
+Not exactly Monte Carlo.
+
+155
+00:08:25,635 --> 00:08:28,870
+One chip is all we may need.
+
+156
+00:08:29,542 --> 00:08:33,417
+I am well-versed in over 10,000
+intergalactic games of chance,
+
+157
+00:08:33,442 --> 00:08:36,779
+several of which are being
+played in this casino.
+
+158
+00:08:38,031 --> 00:08:39,719
+And you're only just
+telling me that now?
+
+159
+00:08:40,777 --> 00:08:42,077
+Which games are you good at?
+
+160
+00:08:42,886 --> 00:08:45,588
+Approximately... none.
+
+161
+00:08:46,222 --> 00:08:47,823
+I have no experiential knowledge.
+
+162
+00:08:47,848 --> 00:08:49,517
+I have only been an observer.
+
+163
+00:08:51,430 --> 00:08:53,132
+I'm never gonna see her again.
+
+164
+00:08:54,330 --> 00:08:56,198
+You'll be on your way in no time.
+
+165
+00:08:56,232 --> 00:08:57,725
+Please surrender your weapons
+
+166
+00:08:57,750 --> 00:09:04,807
+per section 312-64782, paragraph 626
+of boarding protocol 1516.
+
+167
+00:09:10,686 --> 00:09:12,021
+We better get those back.
+
+168
+00:09:13,044 --> 00:09:14,483
+I don't carry one.
+
+169
+00:09:15,247 --> 00:09:16,511
+Your weapons shall be returned
+
+170
+00:09:16,536 --> 00:09:19,188
+upon satisfactory completion
+of your inspection,
+
+171
+00:09:19,222 --> 00:09:21,757
+per section 312-64782...
+
+172
+00:09:21,782 --> 00:09:23,086
+Yeah, we got it.
+
+173
+00:09:27,063 --> 00:09:28,864
+What is your planet of origin?
+
+174
+00:09:28,889 --> 00:09:30,055
+Earth.
+
+175
+00:09:30,946 --> 00:09:32,165
+Terrans?
+
+176
+00:09:34,327 --> 00:09:36,595
+Purpose of your visit to Naro-Atzia?
+
+177
+00:09:36,739 --> 00:09:38,107
+We're looking for this man.
+
+178
+00:09:38,141 --> 00:09:39,679
+We believe he may be
+down on your planet.
+
+179
+00:09:39,703 --> 00:09:41,428
+His name is Leopold Fitz.
+
+180
+00:09:43,237 --> 00:09:46,073
+You shouldn't have said that name.
+
+181
+00:09:48,197 --> 00:09:49,364
+Why?
+
+182
+00:09:49,389 --> 00:09:53,422
+Because he's here, listening.
+
+183
+00:09:54,148 --> 00:09:55,448
+Fitz is here?
+
+184
+00:10:04,097 --> 00:10:05,097
+Daisy!
+
+185
+00:10:12,588 --> 00:10:13,689
+Please, friend.
+
+186
+00:10:13,706 --> 00:10:16,041
+There is no need of further violence.
+
+187
+00:10:16,066 --> 00:10:20,593
+I am confident the remaining
+crew will submit peacefully.
+
+188
+00:10:28,254 --> 00:10:30,355
+Davis?
+
+189
+00:10:31,724 --> 00:10:33,246
+Guess we didn't pass inspection.
+
+190
+00:10:34,071 --> 00:10:39,009
+Yo. Here we go.
+
+191
+00:10:42,513 --> 00:10:45,537
+I really don't know which game
+gives us the best chance.
+
+192
+00:10:46,513 --> 00:10:48,340
+Perhaps a drink will help us decide.
+
+193
+00:10:48,778 --> 00:10:51,472
+- Two Barracooladas, please.
+- Of course.
+
+194
+00:10:53,290 --> 00:10:55,024
+What the bloody hell?
+
+195
+00:10:55,049 --> 00:10:56,950
+Not to worry. They're quite delicious.
+
+196
+00:10:56,975 --> 00:10:58,609
+It's not about how they taste.
+
+197
+00:10:58,634 --> 00:11:00,220
+It's about how much they cost.
+
+198
+00:11:00,245 --> 00:11:03,455
+How... How do you expect to pay
+for those liquid monstrosities
+
+199
+00:11:03,480 --> 00:11:05,481
+with one lousy chip?
+
+200
+00:11:06,153 --> 00:11:08,326
+Your point is well taken.
+
+201
+00:11:08,351 --> 00:11:10,333
+Perhaps I should not have ordered
+
+202
+00:11:10,358 --> 00:11:12,097
+such premium beverages.
+
+203
+00:11:12,164 --> 00:11:16,101
+Let me remedy this situation.
+
+204
+00:11:16,135 --> 00:11:17,836
+Hm.
+
+205
+00:11:19,706 --> 00:11:21,106
+Hey, hey! Enoch. Enoch!
+
+206
+00:11:24,143 --> 00:11:25,343
+Winner.
+
+207
+00:11:35,486 --> 00:11:36,986
+How did you do that?
+
+208
+00:11:37,123 --> 00:11:39,070
+It had been over 30 rotations
+
+209
+00:11:39,095 --> 00:11:41,426
+since the marker last landed
+on the Beast of Clovers.
+
+210
+00:11:41,451 --> 00:11:43,137
+My computations had the precise odds
+
+211
+00:11:43,162 --> 00:11:44,406
+of it occurring on that spin as...
+
+212
+00:11:44,430 --> 00:11:45,872
+You're an advanced computer.
+
+213
+00:11:45,897 --> 00:11:47,999
+- That feels reductive.
+- No.
+
+214
+00:11:48,024 --> 00:11:49,091
+Nope, not reductive.
+
+215
+00:11:49,116 --> 00:11:50,369
+This is exciting.
+
+216
+00:11:51,270 --> 00:11:52,903
+You can win us the money.
+
+217
+00:11:52,928 --> 00:11:55,769
+It was unwise for me to have gambled.
+
+218
+00:11:55,794 --> 00:11:58,743
+The rules are quite
+clear on synthetic beings.
+
+219
+00:11:58,778 --> 00:12:00,069
+Hey, hey.
+
+220
+00:12:01,788 --> 00:12:03,332
+That's what best friends are for.
+
+221
+00:12:03,960 --> 00:12:04,983
+Think about it...
+
+222
+00:12:05,017 --> 00:12:07,318
+for breaking the rules,
+
+223
+00:12:07,386 --> 00:12:08,987
+putting it all on the line.
+
+224
+00:12:09,786 --> 00:12:12,185
+I am aware of instances
+where best friends
+
+225
+00:12:12,210 --> 00:12:14,125
+have committed lawless acts together.
+
+226
+00:12:14,160 --> 00:12:15,660
+- Exactly.
+- Even murder.
+
+227
+00:12:15,685 --> 00:12:16,752
+What?
+
+228
+00:12:16,777 --> 00:12:17,943
+No. That's...
+
+229
+00:12:17,968 --> 00:12:19,002
+That's, um...
+
+230
+00:12:19,027 --> 00:12:21,833
+that's a really worrying
+thing to have said.
+
+231
+00:12:21,867 --> 00:12:23,966
+Why not maybe just stick to gambling?
+
+232
+00:12:25,265 --> 00:12:27,254
+This is where fortunes are won, right?
+
+233
+00:12:28,247 --> 00:12:31,309
+You and your friends are out of time.
+
+234
+00:12:31,393 --> 00:12:34,112
+Says the guy who is
+chained to the stairs.
+
+235
+00:12:34,137 --> 00:12:36,204
+Why were you asking the
+inspector about Fitz?
+
+236
+00:12:36,315 --> 00:12:38,783
+Leopold Fitz is a wanted man.
+
+237
+00:12:38,818 --> 00:12:40,018
+Wanted for what?
+
+238
+00:12:40,052 --> 00:12:42,053
+Tampering with the universe.
+
+239
+00:12:42,087 --> 00:12:43,888
+What made you think Fitz would be here?
+
+240
+00:12:43,913 --> 00:12:45,246
+Was it the Cryo-Chamber?
+
+241
+00:12:45,271 --> 00:12:47,134
+I cannot speak to his purpose,
+
+242
+00:12:47,761 --> 00:12:50,703
+only that Leopold Fitz
+was scheduled to arrive
+
+243
+00:12:50,728 --> 00:12:52,363
+in the next incoming vessel.
+
+244
+00:12:53,541 --> 00:12:54,708
+You're right.
+
+245
+00:12:54,733 --> 00:12:56,100
+He's alive.
+
+246
+00:12:56,135 --> 00:12:57,304
+And close.
+
+247
+00:13:01,086 --> 00:13:02,421
+The inspector.
+
+248
+00:13:02,446 --> 00:13:04,481
+- Maybe he can help us find that ship.
+- On it.
+
+249
+00:13:10,240 --> 00:13:12,710
+Leopold Fitz should not be here.
+
+250
+00:13:14,920 --> 00:13:16,388
+Agreed.
+
+251
+00:13:16,413 --> 00:13:18,514
+He should be with us, back on Earth.
+
+252
+00:13:18,741 --> 00:13:20,282
+Earth is where he died.
+
+253
+00:13:21,071 --> 00:13:23,663
+Over a year ago, if I'm not mistaken.
+
+254
+00:13:24,850 --> 00:13:25,976
+What are you?
+
+255
+00:13:26,001 --> 00:13:27,163
+A hunter.
+
+256
+00:13:28,257 --> 00:13:30,076
+As I said previously,
+
+257
+00:13:30,384 --> 00:13:33,686
+you and your friends are out of time.
+
+258
+00:13:37,934 --> 00:13:39,168
+Hmm.
+
+259
+00:13:39,193 --> 00:13:41,061
+The brine really is the best part.
+
+260
+00:13:41,086 --> 00:13:42,221
+Wouldn't you agree?
+
+261
+00:13:44,183 --> 00:13:45,531
+As far as I can tell,
+
+262
+00:13:45,874 --> 00:13:47,461
+that's where the big fish are playing.
+
+263
+00:13:47,486 --> 00:13:51,222
+The table appears populated
+with degenerates and outlaws.
+
+264
+00:13:51,257 --> 00:13:54,425
+It shall be an honor
+to join their ranks.
+
+265
+00:13:54,450 --> 00:13:56,417
+That depends on your poker face.
+
+266
+00:13:56,641 --> 00:14:00,132
+I'm afraid this is the only face
+I have available.
+
+267
+00:14:09,034 --> 00:14:11,669
+Hello, fellow brigands.
+
+268
+00:14:11,694 --> 00:14:14,137
+I look forward to playing
+this game of chance with you.
+
+269
+00:14:16,255 --> 00:14:19,073
+- No need to make conversation.
+- Next game. Ante please.
+
+270
+00:14:24,456 --> 00:14:27,262
+First down.
+
+271
+00:14:30,205 --> 00:14:31,305
+Call the bet.
+
+272
+00:14:35,566 --> 00:14:36,666
+Sir.
+
+273
+00:14:37,418 --> 00:14:39,839
+Winner player 3.
+
+274
+00:14:41,297 --> 00:14:43,308
+That's a gutsy move there, buddy.
+
+275
+00:14:43,539 --> 00:14:46,515
+Why thank you, agreeable companion.
+
+276
+00:14:46,540 --> 00:14:48,207
+Place your bets.
+
+277
+00:14:50,938 --> 00:14:53,662
+So, it turns out another ship was
+supposed to arrive when we did,
+
+278
+00:14:53,686 --> 00:14:55,820
+- but it turned around last minute.
+- Where'd it go?
+
+279
+00:14:55,854 --> 00:14:58,323
+Well, it says here, the planet Kitson.
+
+280
+00:14:58,702 --> 00:15:00,023
+Let me see that.
+
+281
+00:15:01,781 --> 00:15:04,410
+Your friend must be a
+man of perverted desire.
+
+282
+00:15:04,435 --> 00:15:05,969
+- Hey.
+- Why would you say that?
+
+283
+00:15:05,994 --> 00:15:08,850
+Because the planet of
+Kitson is a nasty place,
+
+284
+00:15:08,875 --> 00:15:11,445
+absent any basic scrap of decency.
+
+285
+00:15:11,470 --> 00:15:13,004
+Someone just described Florida.
+
+286
+00:15:13,029 --> 00:15:16,359
+Most are ashamed to
+utter the word "Kitson"
+
+287
+00:15:16,384 --> 00:15:19,544
+as it sounds like the braying
+of an animal in heat.
+
+288
+00:15:19,716 --> 00:15:21,512
+There's even a well-known saying...
+
+289
+00:15:21,547 --> 00:15:23,648
+"What happens on the
+planet of Kitson"...
+
+290
+00:15:23,673 --> 00:15:25,274
+"Stays on Kitson"?
+
+291
+00:15:25,299 --> 00:15:26,400
+No.
+
+292
+00:15:27,820 --> 00:15:31,489
+"Is contagious and burns".
+
+293
+00:15:34,883 --> 00:15:35,983
+Bets.
+
+294
+00:15:41,548 --> 00:15:42,800
+Player 3 wins again.
+
+295
+00:15:42,835 --> 00:15:44,302
+Mm-mmm. Look at you.
+
+296
+00:15:46,628 --> 00:15:49,155
+- Ante up.
+- How 'bout one for my pal here?
+
+297
+00:15:49,180 --> 00:15:51,252
+Maybe I can get some of that
+good luck of yours to rub off.
+
+298
+00:15:51,276 --> 00:15:52,512
+I assure you
+
+299
+00:15:52,537 --> 00:15:54,254
+luck has nothing to do with it.
+
+300
+00:15:54,279 --> 00:15:56,294
+Uh-oh.
+
+301
+00:16:00,031 --> 00:16:01,519
+Place your bets.
+
+302
+00:16:01,553 --> 00:16:03,621
+Whoa, now. Shades is all-in.
+
+303
+00:16:03,648 --> 00:16:05,723
+Bets.
+
+304
+00:16:05,748 --> 00:16:08,636
+That's a little bit too
+rich for my blood, compadre.
+
+305
+00:16:08,661 --> 00:16:11,162
+- That is quite useful to know.
+- Sir, your bet.
+
+306
+00:16:11,187 --> 00:16:12,430
+Wait. Hey. Hey. Hey.
+
+307
+00:16:12,455 --> 00:16:14,456
+I don't really think you
+want to go in on this one.
+
+308
+00:16:14,960 --> 00:16:17,218
+Not to worry. We are in good standing.
+
+309
+00:16:17,770 --> 00:16:20,238
+And also, I may have
+found a like-minded friend
+
+310
+00:16:20,263 --> 00:16:21,415
+to join in our adventures.
+
+311
+00:16:21,440 --> 00:16:22,974
+Oh, he's not our friend.
+
+312
+00:16:23,275 --> 00:16:25,243
+Certainly not with that attitude.
+
+313
+00:16:29,823 --> 00:16:30,992
+On second thought,
+
+314
+00:16:32,347 --> 00:16:33,914
+maybe I will play this hand.
+
+315
+00:16:41,038 --> 00:16:42,138
+All bets in.
+
+316
+00:16:43,407 --> 00:16:44,474
+Hm.
+
+317
+00:16:49,101 --> 00:16:50,334
+Player 4 wins.
+
+318
+00:16:50,369 --> 00:16:53,171
+Looks like you could've used
+some of that luck after all, hm?
+
+319
+00:16:53,839 --> 00:16:57,079
+But you professed the
+hand as being too rich.
+
+320
+00:16:57,104 --> 00:16:58,171
+Mm-hmm.
+
+321
+00:16:58,196 --> 00:17:00,197
+Was that statement intentionally false?
+
+322
+00:17:00,612 --> 00:17:01,780
+You bet your ass it was.
+
+323
+00:17:02,414 --> 00:17:03,931
+See, it didn't take long to realize
+
+324
+00:17:03,956 --> 00:17:05,383
+that you are great at cards
+
+325
+00:17:05,869 --> 00:17:08,673
+but dumb as hell at people.
+
+326
+00:17:09,288 --> 00:17:10,688
+Thanks for playing, buddy.
+
+327
+00:17:26,140 --> 00:17:27,407
+There it goes again.
+
+328
+00:17:27,432 --> 00:17:29,537
+It's someone trying to contact the ship.
+
+329
+00:17:29,562 --> 00:17:31,104
+Before anybody realizes what happened,
+
+330
+00:17:31,129 --> 00:17:33,569
+we'll be living like kings
+on the unsullied shores of Leitner.
+
+331
+00:18:01,256 --> 00:18:02,559
+Who the hell are you?
+
+332
+00:18:02,584 --> 00:18:03,951
+Who the hell are you?
+
+333
+00:18:03,976 --> 00:18:05,276
+I'm the Controller of this ship,
+
+334
+00:18:05,301 --> 00:18:06,563
+and you're trespassing.
+
+335
+00:18:09,722 --> 00:18:11,519
+Okay, everybody just suck on some calm.
+
+336
+00:18:12,839 --> 00:18:14,537
+We're looking for this man.
+
+337
+00:18:14,572 --> 00:18:15,840
+He was on this ship.
+
+338
+00:18:16,874 --> 00:18:18,441
+Oh?
+
+339
+00:18:18,466 --> 00:18:20,000
+What's it worth to, uh...
+
+340
+00:18:20,025 --> 00:18:21,463
+Aah!
+
+341
+00:18:21,488 --> 00:18:22,509
+Aah!
+
+342
+00:18:22,534 --> 00:18:24,487
+What are your bones worth to you,
+
+343
+00:18:24,512 --> 00:18:25,907
+'cause I'll break
+every single one of them
+
+344
+00:18:25,931 --> 00:18:27,109
+until you start talking.
+
+345
+00:18:27,134 --> 00:18:29,266
+H-How did you...
+
+346
+00:18:29,291 --> 00:18:31,021
+Okay! Okay...
+
+347
+00:18:31,046 --> 00:18:32,807
+W-We didn't hurt him
+or do anything wrong.
+
+348
+00:18:32,832 --> 00:18:34,874
+We just... They're outlaws.
+
+349
+00:18:34,890 --> 00:18:36,857
+We could have turned
+them in, but we didn't.
+
+350
+00:18:36,892 --> 00:18:39,794
+We just took their ship and let them go
+
+351
+00:18:39,828 --> 00:18:41,028
+'cause we're nice.
+
+352
+00:18:41,388 --> 00:18:42,496
+Them?
+
+353
+00:18:42,531 --> 00:18:43,698
+Yeah, that...
+
+354
+00:18:44,232 --> 00:18:48,369
+ah, that guy and his friend,
+some creepy bald dude.
+
+355
+00:18:48,403 --> 00:18:49,638
+Enoch.
+
+356
+00:18:51,073 --> 00:18:54,875
+Fitz... he's here and not alone.
+
+357
+00:18:57,028 --> 00:18:59,827
+Do you guys need anything else?
+
+358
+00:18:59,852 --> 00:19:01,047
+Those.
+
+359
+00:19:01,751 --> 00:19:03,050
+They're all yours.
+
+360
+00:19:03,649 --> 00:19:04,885
+They look really good.
+
+361
+00:19:07,961 --> 00:19:10,691
+Oh, my God. So good. Take some. Food.
+
+362
+00:19:15,397 --> 00:19:16,724
+Where did our friends go?
+
+363
+00:19:16,749 --> 00:19:19,533
+On this planet, it could
+be one of two places
+
+364
+00:19:19,558 --> 00:19:21,769
+the casino or the brothels,
+
+365
+00:19:22,061 --> 00:19:24,272
+depending on how well
+they did at the casino.
+
+366
+00:19:26,742 --> 00:19:28,109
+You lost everything.
+
+367
+00:19:28,143 --> 00:19:30,277
+He intentionally deceived me.
+
+368
+00:19:31,050 --> 00:19:32,713
+It's called bluffing.
+
+369
+00:19:32,800 --> 00:19:34,467
+You should know. You do it all the time.
+
+370
+00:19:34,492 --> 00:19:36,226
+I most certainly do not.
+
+371
+00:19:36,251 --> 00:19:38,819
+You're a robot pretending to be a human.
+
+372
+00:19:39,015 --> 00:19:40,163
+That's bluffing.
+
+373
+00:19:40,188 --> 00:19:42,156
+I am not a robot.
+
+374
+00:19:42,190 --> 00:19:43,424
+Chronicom.
+
+375
+00:19:44,002 --> 00:19:45,102
+Whatever.
+
+376
+00:19:46,550 --> 00:19:47,943
+Were you bluffing...
+
+377
+00:19:48,830 --> 00:19:51,232
+when you said I was your best friend?
+
+378
+00:19:53,933 --> 00:19:55,327
+What does it matter?
+
+379
+00:19:56,484 --> 00:19:57,872
+I have disappointed you,
+
+380
+00:19:58,306 --> 00:20:01,610
+and we may be, as they
+say, down on our luck,
+
+381
+00:20:01,635 --> 00:20:04,245
+but there are other ways to earn money.
+
+382
+00:20:07,015 --> 00:20:08,249
+How?
+
+383
+00:20:08,400 --> 00:20:10,268
+The brothels of Kitson.
+
+384
+00:20:10,565 --> 00:20:12,271
+We are both healthy
+
+385
+00:20:12,296 --> 00:20:14,197
+and not unattractive specimens,
+
+386
+00:20:14,222 --> 00:20:16,357
+and I am well-versed in over 130...
+
+387
+00:20:16,391 --> 00:20:17,425
+Stop.
+
+388
+00:20:19,787 --> 00:20:22,338
+Brothels are not an option.
+
+389
+00:20:25,393 --> 00:20:28,669
+Then perhaps a game
+
+390
+00:20:29,006 --> 00:20:31,205
+that doesn't require bluffing
+
+391
+00:20:31,427 --> 00:20:32,794
+but has a strategy
+
+392
+00:20:32,819 --> 00:20:35,242
+based entirely on mathematical odds.
+
+393
+00:20:35,755 --> 00:20:37,812
+Why wouldn't you start with that game?
+
+394
+00:20:38,044 --> 00:20:40,147
+Because the stakes are very high.
+
+395
+00:20:42,685 --> 00:20:44,018
+How high?
+
+396
+00:20:44,052 --> 00:20:46,120
+- Ah.
+- Hmm.
+
+397
+00:20:46,188 --> 00:20:47,221
+Uh-huh.
+
+398
+00:20:53,082 --> 00:20:54,614
+Guess you don't need much muscle
+
+399
+00:20:54,639 --> 00:20:56,640
+when you have a sizable brain.
+
+400
+00:21:01,090 --> 00:21:02,679
+You earned a very good price.
+
+401
+00:21:02,704 --> 00:21:04,405
+Wait, what?
+
+402
+00:21:06,408 --> 00:21:07,775
+I'm the collateral?
+
+403
+00:21:07,809 --> 00:21:08,909
+That is correct.
+
+404
+00:21:08,934 --> 00:21:10,845
+If you lose, you will
+be sold into slavery.
+
+405
+00:21:10,879 --> 00:21:12,159
+No. Oh, God, no, please.
+
+406
+00:21:15,016 --> 00:21:16,350
+No, no, please!
+
+407
+00:21:16,384 --> 00:21:17,384
+Please, oh, God!
+
+408
+00:21:17,419 --> 00:21:19,453
+Your seat is now available.
+
+409
+00:21:20,837 --> 00:21:22,204
+I... yeah, yeah, no.
+
+410
+00:21:22,229 --> 00:21:24,058
+This was your idea. You play.
+
+411
+00:21:24,125 --> 00:21:26,627
+I'm the one who has to count the tiles.
+
+412
+00:21:26,661 --> 00:21:29,499
+I will signal you using
+a high-pitched tone
+
+413
+00:21:29,524 --> 00:21:31,398
+that only human ears can register.
+
+414
+00:21:31,433 --> 00:21:33,801
+One tone for a hold, two tones for hit.
+
+415
+00:21:44,546 --> 00:21:47,348
+Also, make sure you do not get a 14.
+
+416
+00:21:47,415 --> 00:21:48,523
+Wait, what?
+
+417
+00:21:48,548 --> 00:21:49,917
+What's that mean? Don't get a 14?
+
+418
+00:21:54,262 --> 00:21:57,765
+Let's begin the game, shall we?
+
+419
+00:22:04,461 --> 00:22:05,996
+Once we get inside,
+
+420
+00:22:06,568 --> 00:22:08,974
+we'll separate and search,
+and if he's not here...
+
+421
+00:22:08,999 --> 00:22:10,271
+He better be dead.
+
+422
+00:22:10,305 --> 00:22:11,472
+What?
+
+423
+00:22:11,975 --> 00:22:13,508
+Better dead than in the brothels.
+
+424
+00:22:28,390 --> 00:22:30,057
+Welcome to the House of Games.
+
+425
+00:22:30,656 --> 00:22:32,560
+Please check your weapons
+
+426
+00:22:32,594 --> 00:22:34,796
+and moral high ground.
+
+427
+00:22:35,463 --> 00:22:41,202
+Robots, droids, mechs,
+cyborgs, and synths
+
+428
+00:22:41,227 --> 00:22:43,613
+are strictly prohibited.
+
+429
+00:22:43,638 --> 00:22:46,006
+Violators will be removed and executed.
+
+430
+00:23:01,690 --> 00:23:03,891
+- Are you feeling okay?
+- Are you?
+
+431
+00:23:03,916 --> 00:23:06,183
+- I asked you first.
+- I asked you second.
+
+432
+00:23:07,715 --> 00:23:08,783
+On 3.
+
+433
+00:23:09,197 --> 00:23:11,759
+1, 2, 3...
+
+434
+00:23:11,784 --> 00:23:13,815
+- I'm tripping balls. I'm tripping balls.
+- I'm not okay at all.
+
+435
+00:23:13,839 --> 00:23:15,034
+Oh, we seem to be experiencing
+
+436
+00:23:15,058 --> 00:23:19,306
+some kind of adverse
+reaction to something.
+
+437
+00:23:21,910 --> 00:23:23,569
+Perhaps the atmosphere.
+
+438
+00:23:25,146 --> 00:23:27,495
+Maybe sending Davis back
+to the Zephyr was a bad idea.
+
+439
+00:23:27,520 --> 00:23:29,254
+No, I'm sure this is just temporary.
+
+440
+00:23:29,279 --> 00:23:31,013
+Our bodies will adjust.
+
+441
+00:23:37,465 --> 00:23:38,565
+Welcome.
+
+442
+00:23:51,372 --> 00:23:54,224
+So pretty.
+
+443
+00:24:04,448 --> 00:24:06,020
+I'm just gonna say it.
+
+444
+00:24:06,933 --> 00:24:08,555
+I don't think it's the atmosphere.
+
+445
+00:24:08,590 --> 00:24:11,025
+- No. That was silly.
+- Yeah.
+
+446
+00:24:11,059 --> 00:24:12,844
+It's clearly
+
+447
+00:24:12,869 --> 00:24:16,195
+p-psychopharmacological expiali...
+
+448
+00:24:16,220 --> 00:24:17,765
+- docious.
+- Docious!
+
+449
+00:24:20,602 --> 00:24:23,470
+Oh, I think it was the things,
+
+450
+00:24:23,505 --> 00:24:26,373
+the little puffies that we ate.
+
+451
+00:24:26,408 --> 00:24:27,841
+Bad little puffies.
+
+452
+00:24:27,876 --> 00:24:30,210
+Davis ate, like, six.
+
+453
+00:24:39,387 --> 00:24:41,021
+Oh.
+
+454
+00:24:41,056 --> 00:24:42,089
+I hope he's okay.
+
+455
+00:24:45,193 --> 00:24:46,328
+Hey.
+
+456
+00:24:47,462 --> 00:24:48,563
+Hey.
+
+457
+00:24:49,297 --> 00:24:50,964
+What is wrong with you?
+
+458
+00:24:52,600 --> 00:24:54,205
+I ate the yummies.
+
+459
+00:24:55,347 --> 00:24:56,413
+Oh.
+
+460
+00:24:56,438 --> 00:24:57,871
+Who else had them?
+
+461
+00:24:59,215 --> 00:25:02,910
+Daisy, Simmons, all those giraffes.
+
+462
+00:25:02,944 --> 00:25:04,011
+Hey.
+
+463
+00:25:04,736 --> 00:25:05,791
+Stay here.
+
+464
+00:25:06,377 --> 00:25:08,482
+Do not mo...
+
+465
+00:25:08,516 --> 00:25:09,583
+Do not move.
+
+466
+00:25:09,926 --> 00:25:11,126
+I'm gonna try and reach them.
+
+467
+00:25:11,151 --> 00:25:12,653
+Stay.
+
+468
+00:25:29,471 --> 00:25:30,471
+Oh.
+
+469
+00:25:31,415 --> 00:25:32,798
+We made it.
+
+470
+00:25:32,823 --> 00:25:34,457
+Yes, we did.
+
+471
+00:25:37,782 --> 00:25:39,074
+Why are we here?
+
+472
+00:25:40,633 --> 00:25:43,817
+- Because we're on a mission.
+- Right.
+
+473
+00:25:45,887 --> 00:25:47,607
+What is the mission?
+
+474
+00:25:47,632 --> 00:25:50,925
+The mission is...
+
+475
+00:25:52,261 --> 00:25:54,213
+Ladies' night!
+
+476
+00:25:54,238 --> 00:25:55,872
+Yeah! Ay-ay-ay-ay!
+
+477
+00:26:00,802 --> 00:26:02,903
+Do you remember when we first met?
+
+478
+00:26:02,937 --> 00:26:04,138
+Yeah.
+
+479
+00:26:04,553 --> 00:26:05,973
+You lived in a van.
+
+480
+00:26:06,007 --> 00:26:08,442
+- Mm-hmm.
+- And it really smelled.
+
+481
+00:26:08,476 --> 00:26:10,077
+- No, it didn't.
+- Yeah.
+
+482
+00:26:10,111 --> 00:26:12,379
+We called it the Fartmobile.
+
+483
+00:26:14,616 --> 00:26:17,785
+You had... You had big hair.
+
+484
+00:26:18,493 --> 00:26:22,030
+You had big... nerd face.
+
+485
+00:26:22,834 --> 00:26:24,501
+Do you... What house are you in, hm?
+
+486
+00:26:24,526 --> 00:26:25,692
+Gryffindor?
+
+487
+00:26:25,717 --> 00:26:27,795
+Uh, Ravenclaw. Girl, please.
+
+488
+00:26:30,031 --> 00:26:31,565
+Do you know any spells?
+
+489
+00:26:33,996 --> 00:26:36,770
+Expecto Patronum!
+
+490
+00:26:46,013 --> 00:26:49,149
+Hello, little monkey Fitz.
+
+491
+00:26:53,021 --> 00:26:54,521
+Fitz.
+
+492
+00:26:55,681 --> 00:26:58,994
+This might sound so weird,
+
+493
+00:26:59,928 --> 00:27:03,664
+but I feel such a
+strong connection to you,
+
+494
+00:27:03,698 --> 00:27:06,667
+like we're both different parts
+
+495
+00:27:06,692 --> 00:27:10,629
+of the same cosmic being.
+
+496
+00:27:10,781 --> 00:27:12,515
+Do you feel it?
+
+497
+00:27:12,540 --> 00:27:13,674
+Mm-hmm.
+
+498
+00:27:15,109 --> 00:27:16,977
+I can feel it.
+
+499
+00:27:17,011 --> 00:27:18,378
+I...
+
+500
+00:27:19,037 --> 00:27:21,515
+Your ship or mine?
+
+501
+00:27:28,369 --> 00:27:32,361
+I'm a secret agent in space.
+
+502
+00:27:35,012 --> 00:27:39,075
+I'm supposed to be watching...
+
+503
+00:27:47,736 --> 00:27:49,037
+Whoa.
+
+504
+00:27:53,748 --> 00:27:55,048
+Uh, hey, there.
+
+505
+00:27:59,420 --> 00:28:00,820
+Hey, Davis, you in here?
+
+506
+00:28:01,054 --> 00:28:04,054
+Got you some animal crackers,
+you big, dumb baby.
+
+507
+00:28:07,157 --> 00:28:09,158
+Oh, crap.
+
+508
+00:28:18,307 --> 00:28:19,441
+Davis.
+
+509
+00:28:20,464 --> 00:28:22,886
+Hey. Hey. Hey. Hey. Davis.
+
+510
+00:28:22,911 --> 00:28:24,045
+Wake up.
+
+511
+00:28:24,070 --> 00:28:26,276
+Davis. Davis! Wake up!
+
+512
+00:28:30,981 --> 00:28:35,809
+That guy is like some sort of
+shape-shifting contortionist assassin.
+
+513
+00:28:36,039 --> 00:28:37,974
+Yeah, I'm sure he is, reliable witness.
+
+514
+00:28:38,544 --> 00:28:39,878
+Any idea where he went?
+
+515
+00:28:41,596 --> 00:28:43,932
+Oh. Animal crackers.
+
+516
+00:28:44,861 --> 00:28:46,361
+Great.
+
+517
+00:28:47,614 --> 00:28:50,371
+Things were definitely getting weird.
+
+518
+00:28:51,637 --> 00:28:54,810
+An alien had just
+propositioned me at the bar...
+
+519
+00:28:57,746 --> 00:29:00,246
+my little British
+friend was missing...
+
+520
+00:29:03,819 --> 00:29:05,692
+and everyone around me
+
+521
+00:29:05,717 --> 00:29:07,829
+smelled like cheese.
+
+522
+00:29:09,045 --> 00:29:11,072
+Panic was starting to take hold
+
+523
+00:29:11,097 --> 00:29:15,233
+when I suddenly noticed
+a dainty pair of feet.
+
+524
+00:29:16,746 --> 00:29:18,548
+Don't worry, everybody.
+
+525
+00:29:18,815 --> 00:29:19,949
+I got this.
+
+526
+00:29:24,706 --> 00:29:26,785
+Oh.
+
+527
+00:29:26,810 --> 00:29:29,012
+Hey, I think my parents are mice.
+
+528
+00:29:29,460 --> 00:29:31,228
+That makes sense.
+
+529
+00:29:31,253 --> 00:29:34,021
+I'm sorry for dragging
+you across the universe.
+
+530
+00:29:34,046 --> 00:29:37,549
+Oh, no, don't be.
+
+531
+00:29:37,574 --> 00:29:38,708
+It's good.
+
+532
+00:29:39,460 --> 00:29:41,227
+It's only made us closer.
+
+533
+00:29:41,261 --> 00:29:42,962
+I just miss Fitz so much.
+
+534
+00:29:42,996 --> 00:29:45,598
+Aw, yeah. I'm sorry.
+
+535
+00:29:47,401 --> 00:29:49,102
+I wish I had my own Fitz.
+
+536
+00:29:49,181 --> 00:29:51,072
+Well, not Fitz, but, you know...
+
+537
+00:29:51,097 --> 00:29:52,864
+No, I know.
+
+538
+00:29:52,889 --> 00:29:54,823
+You've had just awful luck
+
+539
+00:29:54,848 --> 00:29:56,075
+in that department.
+
+540
+00:29:56,110 --> 00:29:57,510
+It's so sad.
+
+541
+00:29:58,592 --> 00:30:03,162
+But you are so strong
+now and so confident.
+
+542
+00:30:03,604 --> 00:30:05,371
+I'm so proud of you.
+
+543
+00:30:05,396 --> 00:30:06,763
+Really?
+
+544
+00:30:07,029 --> 00:30:09,598
+It means so much coming from you.
+
+545
+00:30:09,623 --> 00:30:10,723
+You just mean so much.
+
+546
+00:30:10,757 --> 00:30:11,858
+You're my best friend.
+
+547
+00:30:11,883 --> 00:30:13,217
+I love you, too.
+
+548
+00:30:13,242 --> 00:30:14,909
+Your skin is so soft.
+
+549
+00:30:14,934 --> 00:30:16,034
+I know.
+
+550
+00:30:16,059 --> 00:30:19,194
+Shh.
+
+551
+00:30:20,127 --> 00:30:21,267
+What is it?
+
+552
+00:30:21,292 --> 00:30:22,478
+Shh.
+
+553
+00:30:22,503 --> 00:30:24,337
+Do you hear that?
+
+554
+00:30:28,723 --> 00:30:32,994
+I mean, it sounds almost like a dolphin.
+
+555
+00:30:38,318 --> 00:30:39,553
+Hit me.
+
+556
+00:30:43,102 --> 00:30:45,324
+25. Well played, sir.
+
+557
+00:30:56,025 --> 00:30:57,170
+Are you sure?
+
+558
+00:30:57,214 --> 00:30:58,447
+Come on, green bean.
+
+559
+00:30:58,472 --> 00:30:59,672
+I don't got all day.
+
+560
+00:31:05,994 --> 00:31:07,161
+Oh, God.
+
+561
+00:31:08,217 --> 00:31:09,315
+No, please.
+
+562
+00:31:09,349 --> 00:31:11,918
+No. No, no, oh, God. Oh, my God.
+
+563
+00:31:11,952 --> 00:31:13,062
+Oh, please, please, please, please.
+
+564
+00:31:13,086 --> 00:31:14,420
+No, no, no, no.
+
+565
+00:31:14,445 --> 00:31:16,073
+Please, oh, God, oh, God.
+
+566
+00:31:19,726 --> 00:31:21,827
+What the hell was that?
+
+567
+00:31:21,862 --> 00:31:23,629
+Never hit on 4.
+
+568
+00:31:29,521 --> 00:31:34,207
+Five players remain.
+As we begin Round 6.
+
+569
+00:31:34,381 --> 00:31:37,014
+Players, please place your wagers.
+
+570
+00:31:51,060 --> 00:31:53,062
+Would you like to place a wager, sir?
+
+571
+00:31:53,983 --> 00:31:55,018
+Sir?
+
+572
+00:31:55,596 --> 00:31:57,164
+Sorry, yes. My turn.
+
+573
+00:31:59,833 --> 00:32:01,234
+Hm.
+
+574
+00:32:01,384 --> 00:32:07,356
+What are the odds of
+me getting a 7 or less?
+
+575
+00:32:07,848 --> 00:32:09,609
+Any dealer caught giving odds
+
+576
+00:32:09,643 --> 00:32:12,545
+is fed to Mr. Kitson's Vrellnexian.
+
+577
+00:32:13,041 --> 00:32:15,244
+Sorry. I didn't know that.
+
+578
+00:32:18,434 --> 00:32:20,404
+Uh, okay, hm.
+
+579
+00:32:21,974 --> 00:32:25,959
+So, to hit or to fold...
+
+580
+00:32:29,196 --> 00:32:37,103
+That is the question now.
+
+581
+00:32:47,065 --> 00:32:49,248
+Aah! Aah!
+
+582
+00:32:51,151 --> 00:32:53,386
+A synth.
+
+583
+00:32:54,206 --> 00:32:56,155
+Everybody, vacate the room.
+
+584
+00:33:01,245 --> 00:33:03,020
+The two of you arrived together.
+
+585
+00:33:03,045 --> 00:33:05,246
+No, that was just a coincidence.
+
+586
+00:33:05,271 --> 00:33:07,239
+Which would explain your good fortune.
+
+587
+00:33:09,169 --> 00:33:11,338
+See that he and his
+robot friend stay put.
+
+588
+00:33:12,172 --> 00:33:16,175
+Mr. Kitson would want to
+deal with them personally.
+
+589
+00:33:25,731 --> 00:33:27,290
+Back away from the computer.
+
+590
+00:33:30,223 --> 00:33:31,624
+Don't even think about it.
+
+591
+00:33:38,597 --> 00:33:40,237
+Totally evaporated.
+
+592
+00:33:41,519 --> 00:33:42,793
+Big guy's two for two.
+
+593
+00:33:42,818 --> 00:33:44,660
+Yeah, well, he got away, big guy,
+
+594
+00:33:45,305 --> 00:33:47,836
+and you totally destroyed our fuse box.
+
+595
+00:33:49,376 --> 00:33:50,810
+Oh.
+
+596
+00:33:50,844 --> 00:33:53,250
+But where did he go?
+
+597
+00:33:54,047 --> 00:33:55,848
+The real question is,
+
+598
+00:33:55,882 --> 00:33:57,249
+who was he trying to contact?
+
+599
+00:33:59,986 --> 00:34:01,987
+Ohh.
+
+600
+00:34:02,022 --> 00:34:05,250
+Ohh, I'm never eating alien food again.
+
+601
+00:34:05,275 --> 00:34:08,227
+No, but is it possible to
+share auditory hallucinations?
+
+602
+00:34:08,261 --> 00:34:09,701
+I think this is something different.
+
+603
+00:34:14,291 --> 00:34:16,659
+And why does nobody
+else seem bothered by it?
+
+604
+00:34:16,684 --> 00:34:19,052
+Maybe it's only perceptible to humans.
+
+605
+00:34:19,077 --> 00:34:20,510
+Like a secret signal.
+
+606
+00:34:20,535 --> 00:34:21,735
+Ah.
+
+607
+00:34:24,814 --> 00:34:26,555
+- Fitz.
+- Fitz.
+
+608
+00:34:26,580 --> 00:34:28,214
+- Ow.
+- Ohh.
+
+609
+00:34:28,281 --> 00:34:30,850
+Ah. Come on, now.
+
+610
+00:34:37,093 --> 00:34:38,391
+What are you doing?
+
+611
+00:34:38,425 --> 00:34:39,992
+I'm rebooting you.
+
+612
+00:34:40,201 --> 00:34:42,536
+I am not comfortable with
+this level of intimacy,
+
+613
+00:34:42,561 --> 00:34:44,838
+even with my best friend.
+
+614
+00:34:45,167 --> 00:34:47,687
+Well, you shouldn't set off
+a bloody air-raid alarm, should you?
+
+615
+00:34:50,237 --> 00:34:51,270
+Whoops.
+
+616
+00:34:51,703 --> 00:34:52,805
+Whoops?
+
+617
+00:34:52,839 --> 00:34:53,982
+What's whoops?
+
+618
+00:34:54,007 --> 00:34:57,877
+That noise you refer
+to as an air-raid alarm,
+
+619
+00:34:57,911 --> 00:35:00,346
+it is, in fact, a remote
+override of my system.
+
+620
+00:35:01,114 --> 00:35:02,354
+Something did that to you?
+
+621
+00:35:02,883 --> 00:35:05,251
+Not a thing. A Chronicom.
+
+622
+00:35:05,276 --> 00:35:06,495
+I fear we are in grave danger.
+
+623
+00:35:06,972 --> 00:35:09,529
+I'm pretty sure Chronicoms
+are the least of our worries.
+
+624
+00:35:09,554 --> 00:35:12,556
+You are unaware of the
+varietals of Chronicoms.
+
+625
+00:35:12,581 --> 00:35:14,615
+I, for instance, am an anthropologist.
+
+626
+00:35:14,640 --> 00:35:16,529
+My primary functions
+are intended for research
+
+627
+00:35:16,563 --> 00:35:17,923
+and sensual gratification.
+
+628
+00:35:20,066 --> 00:35:23,436
+Moving swiftly on to the types
+of ones that are coming here.
+
+629
+00:35:24,487 --> 00:35:27,339
+Those would be hunters.
+
+630
+00:35:33,079 --> 00:35:34,447
+Welcome to the House of Games.
+
+631
+00:35:34,481 --> 00:35:36,215
+Please check your weapons and...
+
+632
+00:35:49,612 --> 00:35:50,879
+Oh...
+
+633
+00:35:50,904 --> 00:35:53,058
+- Excuse me.
+- Oh.
+
+634
+00:35:54,441 --> 00:35:56,275
+- Hello?
+- Oh.
+
+635
+00:35:59,279 --> 00:36:00,746
+Oh.
+
+636
+00:36:00,771 --> 00:36:01,900
+Oh, man.
+
+637
+00:36:02,595 --> 00:36:04,461
+Do those guys look like
+
+638
+00:36:04,486 --> 00:36:06,285
+the guy that we have
+tied up on the Zephyr?
+
+639
+00:36:06,786 --> 00:36:07,886
+I see them, too,
+
+640
+00:36:07,911 --> 00:36:09,247
+which means they're very real,
+
+641
+00:36:09,889 --> 00:36:11,323
+and they're here for Fitz.
+
+642
+00:36:11,981 --> 00:36:13,559
+They'll have to get by me first.
+
+643
+00:36:19,566 --> 00:36:22,095
+That was way off.
+
+644
+00:36:22,602 --> 00:36:23,803
+Shut down.
+
+645
+00:36:24,526 --> 00:36:28,032
+Which can only mean I am decommissioned.
+
+646
+00:36:29,330 --> 00:36:30,630
+I am useless now.
+
+647
+00:36:30,655 --> 00:36:33,490
+I have soiled the
+integrity of Chronicoms.
+
+648
+00:36:33,613 --> 00:36:36,415
+The name Enoch will be
+an unspeakable sound.
+
+649
+00:36:36,440 --> 00:36:37,683
+This isn't helping.
+
+650
+00:36:38,878 --> 00:36:40,255
+We need to find a way out of here
+
+651
+00:36:40,280 --> 00:36:41,402
+or they're gonna skin us alive.
+
+652
+00:36:41,426 --> 00:36:43,865
+They can have my skin.
+I don't need it anymore.
+
+653
+00:36:43,890 --> 00:36:45,691
+It is my uniform of shame.
+
+654
+00:36:45,725 --> 00:36:47,660
+You're not useless, Enoch, okay?
+
+655
+00:36:48,294 --> 00:36:49,325
+You're not.
+
+656
+00:36:49,350 --> 00:36:53,365
+So please, shut up
+and help me get thi...
+
+657
+00:36:54,658 --> 00:36:55,924
+What is that smell?
+
+658
+00:36:55,949 --> 00:36:58,146
+The foul stench of the name Enoch.
+
+659
+00:36:58,171 --> 00:37:00,239
+No, it's coming from him. What is that?
+
+660
+00:37:01,975 --> 00:37:03,108
+He's a Crepetolian.
+
+661
+00:37:03,990 --> 00:37:05,955
+Their blood is 75% sulfur.
+
+662
+00:37:15,792 --> 00:37:17,326
+Hey! I got him.
+
+663
+00:37:17,351 --> 00:37:18,751
+Fire!
+
+664
+00:37:21,446 --> 00:37:22,546
+Okay.
+
+665
+00:37:22,571 --> 00:37:23,838
+You go. I got it from here.
+
+666
+00:37:23,863 --> 00:37:25,230
+Are you sure?
+
+667
+00:37:25,265 --> 00:37:26,999
+Yeah. If I can't quake it,
+I'll break it.
+
+668
+00:37:27,033 --> 00:37:28,400
+Okay.
+
+669
+00:37:28,435 --> 00:37:30,235
+Go.
+
+670
+00:37:30,270 --> 00:37:31,385
+Sorry, boys.
+
+671
+00:37:33,506 --> 00:37:34,673
+It's ladies' night.
+
+672
+00:37:45,418 --> 00:37:46,418
+Whoo!
+
+673
+00:37:47,821 --> 00:37:48,854
+Oh.
+
+674
+00:37:53,803 --> 00:37:55,327
+Why do I exist?
+
+675
+00:37:55,361 --> 00:37:56,696
+I am nothing.
+
+676
+00:37:57,222 --> 00:37:59,624
+I'm a speck of dust in the infinite.
+
+677
+00:38:00,669 --> 00:38:01,917
+Okay, Enoch...
+
+678
+00:38:01,942 --> 00:38:03,208
+An afterthought
+
+679
+00:38:03,233 --> 00:38:07,236
+in the worm-ridden
+mind of the black void.
+
+680
+00:38:07,887 --> 00:38:08,918
+Okay.
+
+681
+00:38:08,943 --> 00:38:10,485
+I'm gonna need you to spark up.
+
+682
+00:38:10,510 --> 00:38:13,124
+So you take a break from
+being infinite nothing
+
+683
+00:38:13,149 --> 00:38:14,272
+and do that for me?
+
+684
+00:38:14,297 --> 00:38:17,250
+Why would I do anything
+when there is no purpose?
+
+685
+00:38:17,275 --> 00:38:20,052
+We will all soon be dust and rust.
+
+686
+00:38:20,186 --> 00:38:21,421
+'Cause you're my best friend.
+
+687
+00:38:22,534 --> 00:38:23,627
+Remember?
+
+688
+00:38:24,307 --> 00:38:25,619
+That's your purpose.
+
+689
+00:38:29,029 --> 00:38:30,530
+You're bluffing.
+
+690
+00:38:30,697 --> 00:38:33,361
+No. I'm not.
+
+691
+00:38:35,969 --> 00:38:37,480
+I can't believe I'm saying this,
+
+692
+00:38:37,504 --> 00:38:38,837
+because you are...
+
+693
+00:38:38,872 --> 00:38:40,791
+Chronicom. Decommissioned.
+
+694
+00:38:40,816 --> 00:38:42,721
+Gonna say a massive
+pain in the ass, but...
+
+695
+00:38:45,620 --> 00:38:47,054
+You've grown on me.
+
+696
+00:38:47,980 --> 00:38:50,149
+So, yeah.
+
+697
+00:38:51,696 --> 00:38:53,452
+You are my best friend.
+
+698
+00:39:00,093 --> 00:39:05,898
+For you, my best friend,
+I would do anything.
+
+699
+00:39:05,932 --> 00:39:08,634
+Come on.
+
+700
+00:39:14,150 --> 00:39:15,407
+P-Pardon me, sir,
+
+701
+00:39:15,441 --> 00:39:17,876
+but I have reason to
+believe that my husband,
+
+702
+00:39:17,911 --> 00:39:20,612
+sorry, uh, my future husband
+is behind that door.
+
+703
+00:39:20,963 --> 00:39:22,357
+And what reason is that?
+
+704
+00:39:23,078 --> 00:39:24,655
+Uh, the... the... the dolphin told me
+
+705
+00:39:24,680 --> 00:39:26,311
+in a secret signal only I can hear
+
+706
+00:39:26,336 --> 00:39:28,187
+that was meant just for me.
+
+707
+00:39:29,255 --> 00:39:30,889
+You need to lay off those puffs, lady.
+
+708
+00:39:31,786 --> 00:39:33,062
+Is it that obvious?
+
+709
+00:39:33,087 --> 00:39:34,821
+You've been under that gaming table
+
+710
+00:39:34,846 --> 00:39:36,012
+for the last 20 minutes.
+
+711
+00:39:36,037 --> 00:39:37,170
+That long?
+
+712
+00:39:40,139 --> 00:39:41,541
+I've lost my mind.
+
+713
+00:39:41,992 --> 00:39:43,392
+I've completely lost my mind.
+
+714
+00:40:10,111 --> 00:40:11,763
+Please let that be the last of them.
+
+715
+00:40:20,429 --> 00:40:22,617
+I don't even know what I'm doing here.
+
+716
+00:40:22,642 --> 00:40:24,776
+Then maybe it's best
+you just go on home.
+
+717
+00:40:25,021 --> 00:40:27,038
+This isn't a place for
+a nice girl like you.
+
+718
+00:40:45,843 --> 00:40:46,965
+Jemma?
+
+719
+00:40:58,599 --> 00:40:59,801
+Fitz?
+
+720
+00:41:06,620 --> 00:41:08,254
+Jemma Simmons?
+
+721
+00:41:08,819 --> 00:41:10,223
+You should not be here.
+
+722
+00:41:23,608 --> 00:41:25,876
+They have nice stars here.
+
+723
+00:41:25,910 --> 00:41:29,408
+Seen better, seen worse.
+
+724
+00:41:40,682 --> 00:41:42,750
+Okay. It's ready.
+
+725
+00:41:43,458 --> 00:41:44,974
+How many do you think there are?
+
+726
+00:41:45,764 --> 00:41:47,177
+Stars? I don't know.
+
+727
+00:41:47,499 --> 00:41:48,646
+Not stars.
+
+728
+00:41:49,167 --> 00:41:50,968
+Guess we're about to find out.
+
+729
+00:42:02,680 --> 00:42:03,680
+Well?
+
+730
+00:42:10,292 --> 00:42:13,347
+Seen better, seen worse.
+
+731
+00:42:14,308 --> 00:42:15,659
+Let's go make a mess.

@@ -1,0 +1,2719 @@
+1
+00:00:00,140 --> 00:00:02,862
+<i>Previously on
+Marvel's "Agents of S.H.I.E.L.D."...</i>
+
+2
+00:00:02,863 --> 00:00:04,930
+I got another glimpse...
+into the future.
+
+3
+00:00:04,964 --> 00:00:09,234
+<i>I don't know when...
+but someone on our team is gonna die.</i>
+
+4
+00:00:09,268 --> 00:00:11,736
+Keep the faith, Alphonso Mackenzie.
+
+5
+00:00:13,940 --> 00:00:16,475
+Your friends are very persistent.
+They keep fighting us.
+
+6
+00:00:16,509 --> 00:00:19,978
+If it happens again,
+there'll be no absolution.
+
+7
+00:00:20,012 --> 00:00:23,248
+Every Inhuman is here for
+a reason and serves a purpose.
+
+8
+00:00:26,152 --> 00:00:27,719
+Now you're free.
+
+9
+00:00:27,753 --> 00:00:30,956
+Ragtag base,
+I'm coming home.
+
+10
+00:00:30,990 --> 00:00:32,557
+Hive could create
+an all-in-one virus
+
+11
+00:00:32,592 --> 00:00:34,993
+<i>that instantly transforms any humans</i>
+
+12
+00:00:35,027 --> 00:00:38,163
+into swayed Inhumans
+completely under his control.
+
+13
+00:00:38,197 --> 00:00:40,899
+If he finds a way to disperse it
+high enough in the atmosphere.
+
+14
+00:00:40,933 --> 00:00:44,970
+He could potentially infect a
+significant percentage of the human race.
+
+15
+00:00:45,004 --> 00:00:48,607
+He has a way.
+He stole a fully operational warhead.
+
+16
+00:00:52,503 --> 00:00:56,683
+<b>3x21 - Absolution</b>
+
+17
+00:01:14,200 --> 00:01:16,902
+How long do you think
+we can survive in here?
+
+18
+00:01:19,338 --> 00:01:21,439
+We're the last ones.
+
+19
+00:01:23,609 --> 00:01:27,512
+You always find a way
+to survive, don't you?
+
+20
+00:01:27,547 --> 00:01:30,782
+It's in our blood.
+
+21
+00:01:34,854 --> 00:01:38,223
+I knew someone was gonna go.
+
+22
+00:01:38,257 --> 00:01:40,659
+I just didn't know everyone would.
+
+23
+00:01:49,135 --> 00:01:53,505
+Once I connect the wires,
+I can hack the controls on the module
+
+24
+00:01:53,539 --> 00:01:58,643
+- and finally pilot us back to Earth.
+- Daisy...
+
+25
+00:01:59,912 --> 00:02:01,346
+...this is Earth.
+
+26
+00:02:24,269 --> 00:02:28,363
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>
+
+27
+00:02:37,717 --> 00:02:42,087
+The kill switches to our
+vests, if it comes to it.
+
+28
+00:02:52,531 --> 00:02:54,099
+How we holding up?
+
+29
+00:02:56,002 --> 00:03:00,205
+Not sure.
+It wasn't designed for this.
+
+30
+00:03:12,284 --> 00:03:14,619
+I've told you everything I know.
+
+31
+00:03:14,654 --> 00:03:16,821
+<i>I'm here to provide progress updates</i>
+
+32
+00:03:16,856 --> 00:03:19,324
+<i>based on the intel you gave us ...
+nothing more.</i>
+
+33
+00:03:19,358 --> 00:03:23,290
+And they only send you.
+Why?
+
+34
+00:03:23,325 --> 00:03:25,597
+If anything I tell
+you jogs any memories,
+
+35
+00:03:25,631 --> 00:03:28,633
+any pertinent information at
+all, I'll ask you to divulge.
+
+36
+00:03:31,037 --> 00:03:33,705
+It's because you're
+the only one I didn't hurt ...
+
+37
+00:03:33,739 --> 00:03:40,311
+personally, I mean.
+That's why.
+
+38
+00:03:42,415 --> 00:03:44,949
+Have you thought of any
+new pertinent information?
+
+39
+00:03:46,719 --> 00:03:49,754
+As I said, Hive's followers
+tell him everything,
+
+40
+00:03:49,789 --> 00:03:51,956
+but he rarely returns the favor.
+
+41
+00:03:51,991 --> 00:03:55,326
+I'm sorry that's not enough to act on.
+
+42
+00:03:55,361 --> 00:03:56,895
+Well, we are acting on a new lead.
+
+43
+00:03:56,929 --> 00:04:00,598
+We've located a U.S.
+missile silo in the Pacific.
+
+44
+00:04:00,633 --> 00:04:02,133
+Seems like a good fit.
+
+45
+00:04:02,168 --> 00:04:04,536
+If that's where they plan to do it,
+they'll be there ahead of you.
+
+46
+00:04:04,570 --> 00:04:09,372
+Yes. The silo's staff
+went silent five hours ago.
+
+47
+00:04:12,178 --> 00:04:15,380
+Sir, the warhead is in place,
+ and the missile is armed.
+
+48
+00:04:15,414 --> 00:04:17,615
+The man who starts
+the launch sequence ...
+
+49
+00:04:17,650 --> 00:04:19,250
+is he willing to cooperate?
+
+50
+00:04:19,285 --> 00:04:22,721
+<i>Yep. Turned out to
+be a real team player.</i>
+
+51
+00:04:22,755 --> 00:04:26,524
+What about S.H.I.E.L.D.?
+I've warned you about cloaking.
+
+52
+00:04:26,559 --> 00:04:28,560
+And we've calibrated for it.
+
+53
+00:04:28,594 --> 00:04:33,331
+<i>If they fly anywhere near
+this island, we'll see it.</i>
+
+54
+00:04:33,365 --> 00:04:34,499
+Very good.
+
+55
+00:04:58,257 --> 00:05:00,525
+We're looking for the freight
+dock on the North side.
+
+56
+00:05:00,559 --> 00:05:03,261
+<i>Even if you infiltrate,
+you can't shut down the launch ...</i>
+
+57
+00:05:03,295 --> 00:05:04,596
+not without government Kill Codes.
+
+58
+00:05:04,630 --> 00:05:06,898
+- We are aware.
+- Hand-delivered by a D.O.D. official.
+
+59
+00:05:06,932 --> 00:05:09,967
+- It's not hackable. You won't be ...
+- We are aware.
+
+60
+00:05:12,238 --> 00:05:14,205
+<i>I'm sorry. The answer is no.</i>
+
+61
+00:05:14,240 --> 00:05:16,374
+I'm asking you for one Missile
+Launch Kill Code, General.
+
+62
+00:05:16,408 --> 00:05:18,176
+<i>Violating chain of command.</i>
+
+63
+00:05:18,210 --> 00:05:20,545
+"Chain of command."
+Chain of command's gonna take two weeks.
+
+64
+00:05:20,579 --> 00:05:23,014
+<i>You like to cut red tape. I get it.</i>
+
+65
+00:05:23,048 --> 00:05:25,083
+<i>But procedures are
+in place for a reason.</i>
+
+66
+00:05:25,117 --> 00:05:26,751
+<i>You'd say the same thing.</i>
+
+67
+00:05:26,786 --> 00:05:29,754
+<i>I don't even hold Kill Codes
+here at the D.O.D., Glenn.</i>
+
+68
+00:05:29,789 --> 00:05:32,323
+<i>They're held at the
+Defense Logistics Building,</i>
+
+69
+00:05:32,358 --> 00:05:34,359
+<i>and I need an Arms Nullification order</i>
+
+70
+00:05:34,393 --> 00:05:37,328
+<i>before I can request them
+from Undersecretary Thomas.</i>
+
+71
+00:05:37,363 --> 00:05:40,365
+Okay, fine.
+Red tape it is.
+
+72
+00:05:41,901 --> 00:05:44,936
+Defense Logistics Building.
+Did you get that, sir?
+
+73
+00:05:45,771 --> 00:05:47,612
+Copy that.
+
+74
+00:05:55,347 --> 00:05:57,849
+The team's just got to
+secure that uplink in time.
+
+75
+00:06:06,492 --> 00:06:08,626
+All right, here. This is us.
+
+76
+00:06:11,297 --> 00:06:14,966
+- Now, look, none of this works unless you ...
+- We'll get the uplink.
+
+77
+00:06:15,000 --> 00:06:17,569
+Coulson's just got to
+get those codes in time.
+
+78
+00:06:17,570 --> 00:06:19,161
+Okay.
+
+79
+00:06:21,106 --> 00:06:25,643
+- You sure this is gonna work?
+- Nope.
+
+80
+00:06:31,750 --> 00:06:35,987
+Many men on the Moon.
+The ... maaaaah.
+
+81
+00:06:41,259 --> 00:06:43,800
+Stop it.
+
+82
+00:06:44,597 --> 00:06:47,232
+Andaz is an inch taller than I am.
+
+83
+00:06:52,371 --> 00:06:53,872
+Undersecretary Thomas,
+
+84
+00:06:53,906 --> 00:06:55,740
+thank you for getting
+back to us so quickly.
+
+85
+00:06:55,774 --> 00:06:58,009
+<i>General Talbot.
+General Andaz.</i>
+
+86
+00:06:58,043 --> 00:07:00,345
+Yes, Undersecretary Thomas.
+
+87
+00:07:00,379 --> 00:07:02,046
+I have an Arms Nullification order,
+
+88
+00:07:02,081 --> 00:07:04,048
+and I need you to provide
+the Kill Codes for ...
+
+89
+00:07:04,083 --> 00:07:05,950
+<i>The code must be provided in person.</i>
+
+90
+00:07:05,985 --> 00:07:09,587
+I have a high-level ATCU agent
+waiting outside right now.
+
+91
+00:07:09,622 --> 00:07:11,856
+He's acting under my authority.
+
+92
+00:07:11,891 --> 00:07:13,925
+<i>I'll need his credentials.</i>
+
+93
+00:07:13,959 --> 00:07:18,429
+Oh, he has them.
+You bet.
+
+94
+00:07:18,464 --> 00:07:20,665
+<i>Okay.</i>
+
+95
+00:07:22,601 --> 00:07:26,004
+<i>Launch sequence has begun, sir.</i>
+
+96
+00:07:40,953 --> 00:07:45,263
+- Undersecretary Thomas?
+- Very good.
+
+97
+00:07:51,964 --> 00:07:54,599
+We're in. Uplink's established.
+
+98
+00:07:54,633 --> 00:07:56,034
+Daisy's intel panned out.
+
+99
+00:07:56,068 --> 00:08:00,571
+- We got security feeds, too.
+- Yeah, bonus.
+
+100
+00:08:00,606 --> 00:08:03,508
+Every time I see his face,
+I want to punch something.
+
+101
+00:08:04,576 --> 00:08:06,945
+They've got us the uplink.
+Ready, sir.
+
+102
+00:08:08,447 --> 00:08:10,348
+<i>Did you get it? Read it out to me.</i>
+
+103
+00:08:10,382 --> 00:08:13,618
+Okay. It's ...
+Oh.
+
+104
+00:08:13,652 --> 00:08:15,687
+<i>We are at 20 seconds.
+Give me the code, sir.</i>
+
+105
+00:08:15,721 --> 00:08:16,988
+Okay, try to keep up.
+
+106
+00:08:17,022 --> 00:08:19,123
+Bravo. 5. Hotel. 9.
+Mike. 1. Charlie. 1.
+
+107
+00:08:19,158 --> 00:08:20,925
+<i>3-4-2-0-0-9.
+Sierra. Tango.</i>
+
+108
+00:08:20,960 --> 00:08:23,861
+<i>1-3-5. Sierra.
+Whiskey. 0-1-2-0-0-9.</i>
+
+109
+00:08:23,896 --> 00:08:26,932
+Come on. Come on.
+
+110
+00:08:33,739 --> 00:08:36,808
+The only thing you gave us that
+didn't pan out was that word.
+
+111
+00:08:36,842 --> 00:08:41,646
+You said he mentioned "absolution."
+Any idea what he meant?
+
+112
+00:08:44,183 --> 00:08:45,984
+He thinks he's the savior.
+
+113
+00:09:04,036 --> 00:09:05,703
+<i>Someone shut us down.</i>
+
+114
+00:09:05,738 --> 00:09:08,039
+<i>That can only be done
+within the building.</i>
+
+115
+00:09:08,073 --> 00:09:12,443
+S.H.I.E.L.D.
+Again.
+
+116
+00:09:13,746 --> 00:09:17,782
+Fix this.
+Bypass this override!
+
+117
+00:09:17,816 --> 00:09:19,884
+Me?
+W-What ... What can I do?
+
+118
+00:09:19,918 --> 00:09:23,088
+I'm not a-a flight systems engineer.
+
+119
+00:09:23,722 --> 00:09:25,523
+No, you're not.
+
+120
+00:09:27,459 --> 00:09:30,094
+So the only thing that's left to decide
+
+121
+00:09:30,129 --> 00:09:33,197
+is whether to add your mind
+to my current collection...
+
+122
+00:09:33,232 --> 00:09:35,566
+or just consume your flesh.
+
+123
+00:09:35,601 --> 00:09:37,568
+No, I-I can handle it.
+I'll fix it, I swear.
+
+124
+00:09:37,603 --> 00:09:41,272
+Please, don't... do those things.
+
+125
+00:09:43,909 --> 00:09:47,712
+You two, escort Dr. Radcliffe
+to the missile silo...
+
+126
+00:09:50,516 --> 00:09:53,785
+...while I show S.H.I.E.L.D. something
+they haven't seen from me yet.
+
+127
+00:09:56,922 --> 00:09:58,356
+Rage.
+
+128
+00:10:02,746 --> 00:10:05,297
+<i>Start searching on the main floor
+and work your way down. </i>
+
+129
+00:10:05,343 --> 00:10:09,350
+<i>Any S.H.I.E.L.D. Agents you find,
+bring them to me.</i>
+
+130
+00:10:09,384 --> 00:10:11,685
+Well, Fitz came through.
+That's good, right?
+
+131
+00:10:11,720 --> 00:10:13,120
+Well, we have pissed-off Inhumans
+
+132
+00:10:13,154 --> 00:10:15,389
+and a pissed-off Hive, so good and bad.
+
+133
+00:10:15,423 --> 00:10:19,593
+But, I mean, at least Lash ...
+at least Andrew didn't die in vain.
+
+134
+00:10:19,627 --> 00:10:22,796
+The information Daisy
+brought back has been useful.
+
+135
+00:10:22,831 --> 00:10:25,399
+You're trying
+to make us feel better.
+
+136
+00:10:25,433 --> 00:10:29,003
+Find meaning in Andrew's death
+or what Daisy's done.
+
+137
+00:10:29,037 --> 00:10:31,705
+- Maybe.
+- Don't do that.
+
+138
+00:10:40,081 --> 00:10:44,051
+- They know where we are.
+- I need to move fast,
+
+139
+00:10:44,085 --> 00:10:46,186
+make my way up to the silo
+and secure the warhead.
+
+140
+00:10:46,221 --> 00:10:49,289
+- Good luck.
+- You, too.
+
+141
+00:10:52,761 --> 00:10:55,996
+Okay. Let's see...
+
+142
+00:10:55,997 --> 00:10:57,498
+Your work ... it's too slow.
+
+143
+00:10:57,532 --> 00:11:00,667
+Well, I'm sorry we all
+don't have superspeed.
+
+144
+00:11:00,702 --> 00:11:04,038
+Oh, this isn't about superspeed.
+This is about your turtle speed.
+
+145
+00:11:04,072 --> 00:11:07,608
+You work and then you stare
+and work and then more staring.
+
+146
+00:11:07,642 --> 00:11:09,977
+- We have to go.
+- Hurtful.
+
+147
+00:11:10,011 --> 00:11:12,546
+Finish.
+We have to get the hostages.
+
+148
+00:11:12,580 --> 00:11:14,948
+Well, if this doesn't work,
+the hostages won't matter.
+
+149
+00:11:14,983 --> 00:11:16,850
+Neither will we.
+
+150
+00:11:16,885 --> 00:11:22,189
+'Cause if Hive gets through here,
+we're all dead...
+
+151
+00:11:22,223 --> 00:11:23,623
+or worse.
+
+152
+00:11:26,194 --> 00:11:28,162
+Would you really use these?
+
+153
+00:11:31,633 --> 00:11:36,103
+Good. Because I'd rather
+die than be anyone's slave.
+
+154
+00:11:40,875 --> 00:11:43,410
+I don't even know why you're
+on this damned mission.
+
+155
+00:11:43,445 --> 00:11:45,112
+It's too dangerous.
+
+156
+00:11:47,449 --> 00:11:50,851
+- That's why you should have this.
+- What do you think you're doing?
+
+157
+00:11:50,885 --> 00:11:53,454
+I'm giving you your cross back.
+You need it more than I do.
+
+158
+00:11:53,488 --> 00:11:56,890
+This isn't a lucky rabbit's foot.
+This is a symbol of faith.
+
+159
+00:11:56,925 --> 00:11:58,725
+Who would return such a gift?
+
+160
+00:12:01,830 --> 00:12:03,464
+<i>Now hurry.
+We're running out of time.</i>
+
+161
+00:12:04,499 --> 00:12:06,033
+You walked Mack through the assembly?
+
+162
+00:12:06,067 --> 00:12:09,803
+<i>Yep, more times than I can count
+and gave him written directions.</i>
+
+163
+00:12:09,838 --> 00:12:11,905
+And I think it's out of our hands now.
+
+164
+00:12:11,940 --> 00:12:15,943
+- Taking down Hive's up to the field team.
+- They're not just fighting Hive.
+
+165
+00:12:15,977 --> 00:12:17,945
+There's a legion of memories inside him.
+
+166
+00:12:17,979 --> 00:12:21,014
+They're up against
+every soldier, every genius,
+
+167
+00:12:21,049 --> 00:12:24,918
+every killer he's ever been.
+That's a lot of people to outsmart.
+
+168
+00:12:24,953 --> 00:12:28,322
+<i>- Daisy's awake.
+- Did she have any more information?</i>
+
+169
+00:12:28,356 --> 00:12:30,023
+Did she remember what
+"absolution" means?
+
+170
+00:12:30,058 --> 00:12:33,060
+- I don't think she knows.
+- Maybe it's buried too deep.
+
+171
+00:12:34,262 --> 00:12:35,729
+We have to keep digging.
+
+172
+00:12:35,763 --> 00:12:38,732
+<i>All right. We don't have much
+time, so let's just jump right in.</i>
+
+173
+00:12:38,766 --> 00:12:40,200
+Obviously, someone has fed a code
+
+174
+00:12:40,235 --> 00:12:43,537
+into the facility's network,
+thereby disabling the system.
+
+175
+00:12:43,571 --> 00:12:46,406
+All I have to do is...
+bypass it altogether
+
+176
+00:12:46,441 --> 00:12:49,610
+and manually launch the missile.
+
+177
+00:12:49,644 --> 00:12:53,814
+However, that situation would
+require a rocket scientist
+
+178
+00:12:53,848 --> 00:12:57,417
+or an engineer, and I am neither.
+
+179
+00:12:57,452 --> 00:12:59,620
+Therefore, we're gonna have
+to put our heads together
+
+180
+00:12:59,654 --> 00:13:01,188
+and sort this out.
+
+181
+00:13:02,223 --> 00:13:06,593
+I'm gonna call you "Ronald" and you...
+
+182
+00:13:06,628 --> 00:13:07,694
+"Ronald Two."
+
+183
+00:13:07,729 --> 00:13:09,663
+Now, as I'm sure you
+were both productive,
+
+184
+00:13:09,697 --> 00:13:13,133
+intelligent members of society
+before you... became... you.
+
+185
+00:13:13,168 --> 00:13:15,068
+So, tell me ... have either
+of you retained any ...
+
+186
+00:13:15,103 --> 00:13:19,239
+any knowledge from your past,
+any computer skills,
+
+187
+00:13:19,274 --> 00:13:22,442
+engineering, or mechanics?
+
+188
+00:13:22,477 --> 00:13:24,478
+I don't know if you
+remember what begging is,
+
+189
+00:13:24,512 --> 00:13:27,147
+but this is exactly that,
+so please give me something,
+
+190
+00:13:27,182 --> 00:13:29,816
+because I don't have the tools to...
+
+191
+00:13:39,327 --> 00:13:42,863
+All right. This is progress.
+Just keep pushing on.
+
+192
+00:13:52,740 --> 00:13:56,176
+I know you're in here, Lincoln.
+
+193
+00:13:56,211 --> 00:13:58,543
+It's useless to hide.
+
+194
+00:13:59,280 --> 00:14:03,483
+I think it's time we had
+a heart-to-heart, don't you?
+
+195
+00:14:03,518 --> 00:14:05,652
+Sorry for taking Daisy from you.
+
+196
+00:14:05,687 --> 00:14:10,757
+Oh, I know that hurt.
+She told me it would.
+
+197
+00:14:18,066 --> 00:14:21,802
+Fitz entered the Kill Code in time.
+That's step one.
+
+198
+00:14:21,836 --> 00:14:25,172
+- And Hive?
+- That's step two.
+
+199
+00:14:27,642 --> 00:14:30,043
+Thank you for the update.
+
+200
+00:14:30,078 --> 00:14:31,979
+I know you're doing everything you can
+
+201
+00:14:32,013 --> 00:14:34,881
+to try to jog your memory,
+but when he said absolution ...
+
+202
+00:14:34,916 --> 00:14:37,184
+I told her everything I know.
+
+203
+00:14:39,020 --> 00:14:42,089
+Just like I told him.
+
+204
+00:14:42,123 --> 00:14:45,892
+Once we get an update, so will you.
+
+205
+00:14:53,635 --> 00:14:56,837
+You're a prisoner right now,
+but that's temporary.
+
+206
+00:14:56,871 --> 00:15:00,307
+You have to understand ... this ...
+this is a new situation.
+
+207
+00:15:00,341 --> 00:15:02,693
+- I understand.
+- The security protocols are in place
+
+208
+00:15:02,694 --> 00:15:05,479
+- to keep everyone safe.
+- I get it!
+
+209
+00:15:05,513 --> 00:15:07,581
+No one blames you for this.
+
+210
+00:15:07,615 --> 00:15:12,085
+Then that's on you, because I
+deserve the blame ... all of it.
+
+211
+00:15:12,120 --> 00:15:14,288
+And these protocols?
+
+212
+00:15:14,322 --> 00:15:17,724
+Make them permanent,
+because I belong in this box.
+
+213
+00:15:17,759 --> 00:15:20,160
+- You're not a criminal.
+- That's exactly what I am.
+
+214
+00:15:20,194 --> 00:15:22,062
+<i>So you can keep your
+forgiveness and your pity</i>
+
+215
+00:15:22,096 --> 00:15:25,832
+because I shouldn't have
+either ... or your friendship.
+
+216
+00:15:25,867 --> 00:15:30,804
+Daisy... you were brainwashed.
+
+217
+00:15:31,773 --> 00:15:33,307
+So was Ward.
+
+218
+00:15:35,577 --> 00:15:38,045
+We make the perfect pair.
+
+219
+00:15:38,079 --> 00:15:42,683
+Daisy loved you ...
+at least, she thought she did.
+
+220
+00:15:42,717 --> 00:15:45,385
+You deserve to know that.
+
+221
+00:15:45,420 --> 00:15:47,688
+You have to understand, Lincoln,
+
+222
+00:15:47,722 --> 00:15:51,525
+I gave her something you never could ...
+
+223
+00:15:51,559 --> 00:15:53,026
+happiness.
+
+224
+00:15:53,061 --> 00:15:57,564
+True happiness comes from belonging.
+
+225
+00:15:57,598 --> 00:16:02,135
+That's something she needs
+that you could never offer her.
+
+226
+00:16:02,170 --> 00:16:05,205
+Now, deep down, you know this.
+
+227
+00:16:06,541 --> 00:16:11,311
+I made Daisy whole...
+and I can do the same for you.
+
+228
+00:16:11,346 --> 00:16:15,349
+We can walk out of this
+room, find her together.
+
+229
+00:16:19,420 --> 00:16:21,488
+You're never gonna see Daisy again.
+
+230
+00:16:23,791 --> 00:16:26,626
+Oh, go ahead.
+Destroy this body.
+
+231
+00:16:26,661 --> 00:16:32,666
+It's well-worn.
+I'll just go in someone else.
+
+232
+00:16:32,700 --> 00:16:35,302
+Maybe someone in S.H.I.E.L.D.
+
+233
+00:16:36,871 --> 00:16:39,005
+<i>Hive didn't
+just get in your head ...</i>
+
+234
+00:16:39,040 --> 00:16:41,775
+he changed it
+on a fundamental level.
+
+235
+00:16:41,809 --> 00:16:44,411
+<i>He altered the chemistry
+of your brain like a drug.</i>
+
+236
+00:16:44,445 --> 00:16:45,746
+These are the aftereffects.
+
+237
+00:16:45,780 --> 00:16:48,248
+You're going through
+withdrawal right now.
+
+238
+00:16:49,183 --> 00:16:50,550
+Is that all you think this is?
+
+239
+00:16:52,520 --> 00:16:55,889
+- That I'm dope sick?
+- You're not gonna feel like this forever.
+
+240
+00:16:55,923 --> 00:17:00,160
+I want to. I want to feel
+this pain until I find Hive.
+
+241
+00:17:00,194 --> 00:17:02,521
+And get revenge?
+
+242
+00:17:02,930 --> 00:17:04,564
+<i>I can't imagine
+what you've been through,</i>
+
+243
+00:17:04,599 --> 00:17:10,036
+but that craving?
+I know something about that.
+
+244
+00:17:10,071 --> 00:17:13,240
+<i>You think vengeance is the
+missing piece of the puzzle,</i>
+
+245
+00:17:13,274 --> 00:17:15,108
+<i>that it will make you whole again,</i>
+
+246
+00:17:15,143 --> 00:17:18,245
+but all it does is break you further.
+
+247
+00:17:19,280 --> 00:17:21,148
+<i>You're going to get better.</i>
+
+248
+00:17:21,182 --> 00:17:25,819
+- It just takes time... and distance.
+- No.
+
+249
+00:17:25,853 --> 00:17:28,488
+I should wake up every
+morning and feel like this,
+
+250
+00:17:28,523 --> 00:17:31,458
+remembering every drop
+of blood I spilled.
+
+251
+00:17:31,492 --> 00:17:33,760
+Do you still have the memory machine?
+
+252
+00:17:33,795 --> 00:17:35,562
+<i>You used it on that Strucker kid.</i>
+
+253
+00:17:35,596 --> 00:17:37,798
+- Daisy, stop.
+- Put me in it.
+
+254
+00:17:37,832 --> 00:17:40,333
+I bet you're already thinking about
+doing that, right, to jog my memory.
+
+255
+00:17:40,368 --> 00:17:44,137
+So bring it in here.
+Make it my bed and keep every memory,
+
+256
+00:17:44,172 --> 00:17:46,339
+every detail right at the surface,
+where it belongs.
+
+257
+00:17:46,374 --> 00:17:47,741
+That's enough.
+
+258
+00:17:49,877 --> 00:17:53,447
+We pulled the memory
+machine out of storage,
+
+259
+00:17:53,481 --> 00:17:56,149
+but it's not for you.
+
+260
+00:18:00,655 --> 00:18:03,523
+Is it ready yet?
+Tell me it's ready!
+
+261
+00:18:03,558 --> 00:18:04,758
+I need more time.
+
+262
+00:18:08,930 --> 00:18:10,297
+Go.
+
+263
+00:18:10,331 --> 00:18:13,600
+You guys, go on.
+Get back! Run!
+
+264
+00:18:17,839 --> 00:18:20,006
+I don't want to have to use this.
+
+265
+00:18:20,041 --> 00:18:21,942
+- You won't need this.
+- How did you...
+
+266
+00:18:21,976 --> 00:18:24,344
+I watch you work slow.
+I move faster.
+
+267
+00:18:24,378 --> 00:18:25,879
+Your turn.
+
+268
+00:18:33,521 --> 00:18:36,556
+<i>If I ever see you again,
+I'll kill you.</i>
+
+269
+00:18:36,591 --> 00:18:41,361
+- This won't kill me!
+- No. But it'll suck.
+
+270
+00:18:46,959 --> 00:18:49,659
+Does this mean the plan worked?
+
+271
+00:18:49,694 --> 00:18:51,795
+- It's doing something.
+- The hostages.
+
+272
+00:18:51,829 --> 00:18:52,896
+I know.
+
+273
+00:18:56,367 --> 00:18:57,967
+<i>- Closure.
+- I thought we had a deal.</i>
+
+274
+00:18:58,002 --> 00:18:59,836
+<i>I know that you
+care about us, Ward!</i>
+
+275
+00:18:59,870 --> 00:19:01,071
+<i>I'm asking you to lead.</i>
+
+276
+00:19:02,406 --> 00:19:04,941
+I can't hold this much longer.
+
+277
+00:19:04,975 --> 00:19:07,510
+You think we've done it ...
+fried his brain?
+
+278
+00:19:07,545 --> 00:19:09,179
+Let's not wait around and find out.
+
+279
+00:19:09,213 --> 00:19:12,899
+<i>Come on. Let's go.</i>
+
+280
+00:19:19,357 --> 00:19:21,091
+<i>Do you believe
+I'm telling you the truth?</i>
+
+281
+00:19:21,125 --> 00:19:23,660
+<i>Do you believe I'm ...
+"Do you believe I'm telling you the truth?"</i>
+
+282
+00:19:25,596 --> 00:19:28,398
+Yes.
+Of course we believe you.
+
+283
+00:19:31,402 --> 00:19:36,840
+- "You have to go."
+- Okay. Okay.
+
+284
+00:19:38,542 --> 00:19:40,677
+Jemma.
+Jemma!
+
+285
+00:19:41,712 --> 00:19:42,779
+<i>Jemma, run! go!</i>
+
+286
+00:19:42,813 --> 00:19:43,947
+Run! Run!
+
+287
+00:19:44,849 --> 00:19:48,017
+Do you think the boss has
+gone a little gonzo maybe?
+
+288
+00:19:48,052 --> 00:19:49,185
+Together to the end.
+
+289
+00:19:49,220 --> 00:19:50,320
+<i>Together to the end.</i>
+
+290
+00:19:50,354 --> 00:19:51,821
+<i>Together to the end.
+Together to the end.</i>
+
+291
+00:19:51,856 --> 00:19:54,190
+To the end.
+
+292
+00:19:54,225 --> 00:19:56,659
+We have a connection ... a connection.
+
+293
+00:19:56,694 --> 00:19:58,628
+<i>I want ... I want a connection.</i>
+
+294
+00:20:00,698 --> 00:20:02,766
+Well, at least you
+bring strength to the table.
+
+295
+00:20:02,800 --> 00:20:04,467
+That's never been my forte.
+
+296
+00:20:06,070 --> 00:20:08,171
+Right, listen up.
+
+297
+00:20:08,205 --> 00:20:12,475
+This is called a Unified
+Extensible Firmware Interface.
+
+298
+00:20:12,510 --> 00:20:15,311
+Grunt along with me ...
+"Unified ..."
+
+299
+00:20:15,346 --> 00:20:19,282
+On the ground, now!
+
+300
+00:20:19,316 --> 00:20:21,251
+What the hell did you do to them?
+
+301
+00:20:21,285 --> 00:20:24,521
+Well, it's not my finest work,
+but I was under extreme duress.
+
+302
+00:20:24,555 --> 00:20:26,523
+I want that warhead.
+
+303
+00:20:48,245 --> 00:20:49,045
+I'm here.
+
+304
+00:20:49,079 --> 00:20:50,246
+<i>Good. You got to hurry.</i>
+
+305
+00:20:50,281 --> 00:20:52,682
+Oh, turtle-man wishes for me to hurry.
+
+306
+00:20:52,716 --> 00:20:54,584
+_
+
+307
+00:20:58,622 --> 00:21:00,089
+Follow me.
+
+308
+00:21:01,525 --> 00:21:03,526
+Come on!
+
+309
+00:21:04,562 --> 00:21:07,864
+"There are things about me...
+
+310
+00:21:07,898 --> 00:21:09,265
+you wouldn't like me if you knew."
+
+311
+00:21:09,300 --> 00:21:10,500
+<i>You wouldn't like me if
+you knew ... if you knew.</i>
+
+312
+00:21:10,534 --> 00:21:14,671
+- "You wouldn't like me if you knew."
+- Sir?
+
+313
+00:21:14,705 --> 00:21:18,374
+Focus.
+Let us help you.
+
+314
+00:21:18,409 --> 00:21:21,077
+"I am not a good man, Skye."
+
+315
+00:21:21,111 --> 00:21:25,682
+He wanted a connection ...
+a connection with her.
+
+316
+00:21:25,716 --> 00:21:27,450
+You can't ever get
+attached to anyone ...
+
+317
+00:21:27,485 --> 00:21:29,018
+to anyone or anything.
+
+318
+00:21:29,920 --> 00:21:31,955
+You have to fight that weakness in you.
+
+319
+00:21:31,989 --> 00:21:33,656
+Fight that weakness!
+
+320
+00:21:33,691 --> 00:21:39,162
+You have to fight... that
+weakness... inside of you.
+
+321
+00:21:39,196 --> 00:21:44,400
+- Dude, what the actual hell?
+- I need a connection.
+
+322
+00:21:44,435 --> 00:21:46,035
+I want a connection.
+
+323
+00:21:46,070 --> 00:21:51,374
+I want a connection.
+A connection.
+
+324
+00:21:51,408 --> 00:21:56,446
+To connect, we have to...
+disconnect.
+
+325
+00:22:00,251 --> 00:22:03,586
+- We need to disconnect it.
+- Disconnect what?
+
+326
+00:22:03,621 --> 00:22:07,757
+Disconnect the warhead...
+for absolution.
+
+327
+00:22:09,093 --> 00:22:13,663
+So, you got that?
+Do you want to fill a brother in?
+
+328
+00:22:15,232 --> 00:22:17,467
+"I just wanted to save you."
+Save you.
+
+329
+00:22:18,669 --> 00:22:19,836
+I gave you a fighting chance
+
+330
+00:22:19,870 --> 00:22:21,571
+to find a way out...
+find a way out...
+
+331
+00:22:21,605 --> 00:22:23,773
+<i>to find a way out, like
+you always do... always do.</i>
+
+332
+00:22:23,807 --> 00:22:27,043
+"Like you did.
+
+333
+00:22:33,817 --> 00:22:35,518
+You want me to cross them off?"
+
+334
+00:23:03,948 --> 00:23:06,983
+Did S.H.I.E.L.D. send you?
+Did they?
+
+335
+00:23:07,017 --> 00:23:10,753
+- Yes. I'm with S.H.I.E.L.D.
+- Oh, thank God.
+
+336
+00:23:10,788 --> 00:23:13,489
+Take me with you.
+You have to, please!
+
+337
+00:23:14,525 --> 00:23:16,960
+Oh, no.
+
+338
+00:23:18,295 --> 00:23:21,731
+- Giyera.
+- He's taking the warhead.
+
+339
+00:23:23,167 --> 00:23:25,134
+Damn!
+
+340
+00:23:25,169 --> 00:23:28,571
+We have to move!
+Come on!
+
+341
+00:23:38,115 --> 00:23:40,350
+Let's go, people! Move, move!
+
+342
+00:23:40,384 --> 00:23:42,652
+We need to get away
+from this place now! Go!
+
+343
+00:23:42,686 --> 00:23:45,922
+She did good.
+Look at all these people.
+
+344
+00:23:45,956 --> 00:23:48,658
+Yeah, good thing we brought the
+very small plane to carry them.
+
+345
+00:23:48,692 --> 00:23:49,859
+We'll have room.
+
+346
+00:23:50,961 --> 00:23:53,029
+We're adding another one!
+Come on.
+
+347
+00:23:53,063 --> 00:23:55,524
+Come on.
+
+348
+00:23:56,000 --> 00:23:58,635
+<i>Wait!</i>
+
+349
+00:24:01,305 --> 00:24:04,140
+- What did you do to me?
+- The only thing we could think of.
+
+350
+00:24:26,230 --> 00:24:29,332
+- Did ... Did we just...
+- Yeah, we did.
+
+351
+00:24:29,366 --> 00:24:32,370
+We caught Hive.
+
+352
+00:24:34,405 --> 00:24:38,229
+Yes! Whoo!
+
+353
+00:24:44,304 --> 00:24:45,938
+Is everything okay?
+
+354
+00:24:45,972 --> 00:24:47,973
+What's going on?!
+
+355
+00:25:04,657 --> 00:25:06,191
+<i>The hostages are free.</i>
+
+356
+00:25:06,226 --> 00:25:08,594
+We got Hive. Finally, some success.
+
+357
+00:25:08,628 --> 00:25:11,663
+I have to admit ...
+your sending Inhumans in after him ...
+
+358
+00:25:11,698 --> 00:25:15,200
+I thought that was a stupid gamble.
+Seriously stupid.
+
+359
+00:25:15,235 --> 00:25:20,005
+Like "betting on WrestleMania" stupid.
+
+360
+00:25:20,039 --> 00:25:22,808
+But you were right.
+You knew what you were doing.
+
+361
+00:25:22,842 --> 00:25:27,446
+- Congratulations, Coulson.
+- The mission isn't a success yet.
+
+362
+00:25:27,480 --> 00:25:28,981
+The warhead's still in play,
+
+363
+00:25:29,015 --> 00:25:31,383
+laced with a pathogen that could
+alter humanity as we know it.
+
+364
+00:25:31,417 --> 00:25:34,086
+I'm well aware of what
+it's capable of doing.
+
+365
+00:25:34,120 --> 00:25:36,788
+I've got a crew running clean-up
+at the facility right now.
+
+366
+00:25:36,823 --> 00:25:39,191
+I think they've rounded up
+a few of those freaks already.
+
+367
+00:25:39,225 --> 00:25:40,392
+I think you mean "victims."
+
+368
+00:25:40,426 --> 00:25:42,861
+Look, I don't want one
+more soul on this planet
+
+369
+00:25:42,895 --> 00:25:44,329
+to end up looking like that.
+
+370
+00:25:44,364 --> 00:25:46,531
+We need to reverse what
+that monster's done,
+
+371
+00:25:46,566 --> 00:25:48,967
+and you got to find somebody
+to help us figure out how.
+
+372
+00:25:49,002 --> 00:25:51,203
+<i>Start with him.</i>
+
+373
+00:25:51,237 --> 00:25:52,904
+He's the one that turned
+those people into Inhu...
+
+374
+00:25:52,939 --> 00:25:56,241
+Primitives. Primitives.
+I call them "Primitives."
+
+375
+00:25:56,276 --> 00:25:58,743
+Radcliffe ... Dr. Holden Radcliffe.
+
+376
+00:26:02,448 --> 00:26:04,082
+And I really can't apologize enough
+
+377
+00:26:04,117 --> 00:26:07,219
+- for what's happened to those people.
+- No. You really can't.
+
+378
+00:26:07,253 --> 00:26:09,321
+But I'm also a victim here.
+
+379
+00:26:09,355 --> 00:26:11,390
+I was forced to develop that formula.
+
+380
+00:26:11,424 --> 00:26:15,894
+- You better do right by those people.
+- I can tell by your mustache
+
+381
+00:26:15,928 --> 00:26:17,229
+<i>that you're a man of importance
+and not to be trifled with,</i>
+
+382
+00:26:17,263 --> 00:26:20,632
+so I will be absolutely
+honest with you ...
+
+383
+00:26:20,667 --> 00:26:22,434
+the process is irreversible.
+
+384
+00:26:22,468 --> 00:26:25,037
+And I can tell by your beady
+little eyes that you're a worm.
+
+385
+00:26:25,071 --> 00:26:26,972
+<i>So let me be absolutely honest with you.</i>
+
+386
+00:26:27,006 --> 00:26:29,541
+If you don't find
+a solution to this problem,
+
+387
+00:26:29,575 --> 00:26:30,776
+you're gonna end up looking like
+
+388
+00:26:30,810 --> 00:26:32,678
+one of those
+mouth-breathers you made.
+
+389
+00:26:34,447 --> 00:26:37,516
+- You understand?
+- How could I not?
+
+390
+00:26:41,521 --> 00:26:44,770
+Almost as scary as Hive, that one.
+
+391
+00:26:50,163 --> 00:26:51,863
+Remember us?
+
+392
+00:26:51,898 --> 00:26:53,699
+<i>Fitz and Simmons
+are working with Dr. Radcliffe</i>
+
+393
+00:26:53,733 --> 00:26:55,867
+<i>on a way to counter the
+effects of Hive's formula,</i>
+
+394
+00:26:55,902 --> 00:26:58,470
+but that's a long shot.
+The threat has to be neutralized
+
+395
+00:26:58,504 --> 00:27:00,539
+before it comes close to detonating.
+
+396
+00:27:00,573 --> 00:27:02,474
+We need to find Hive's
+base of operations
+
+397
+00:27:02,508 --> 00:27:04,176
+and get the jump on his people.
+
+398
+00:27:04,210 --> 00:27:07,346
+They might
+make our search easier for us.
+
+399
+00:27:07,380 --> 00:27:09,181
+As long as we have Hive,
+they're gonna come for him.
+
+400
+00:27:09,215 --> 00:27:10,515
+<i>We'll be ready.</i>
+
+401
+00:27:10,550 --> 00:27:13,051
+I want everyone on high
+alert and the base sealed off.
+
+402
+00:27:13,086 --> 00:27:14,252
+That includes the hangar door.
+
+403
+00:27:14,287 --> 00:27:16,822
+Yeah, parts for its
+hydraulics finally came in.
+
+404
+00:27:16,856 --> 00:27:19,358
+- Already got a team on it.
+- What can I do, sir?
+
+405
+00:27:19,392 --> 00:27:22,094
+You've done enough.
+Mack filled me in on your performance.
+
+406
+00:27:22,128 --> 00:27:25,130
+- Well done.
+- I just want this to be over.
+
+407
+00:27:25,164 --> 00:27:27,232
+Remember, I told you ...
+
+408
+00:27:27,266 --> 00:27:30,802
+I decide if you get to be
+a part of S.H.I.E.L.D.?
+
+409
+00:27:30,837 --> 00:27:33,371
+I think you'd make a great agent.
+
+410
+00:27:35,074 --> 00:27:37,809
+You also said that I had to want it.
+
+411
+00:27:40,513 --> 00:27:43,348
+I don't think that I do.
+
+412
+00:27:44,751 --> 00:27:49,187
+You got a lot of good people
+on this team ... real heroes.
+
+413
+00:27:49,222 --> 00:27:50,722
+That's not me.
+
+414
+00:27:50,757 --> 00:27:52,991
+<i>Once we're done with Hive,</i>
+
+415
+00:27:53,025 --> 00:27:58,563
+- I'm done with all of it, I think.
+- Just like that?
+
+416
+00:27:58,598 --> 00:28:01,333
+Wha ...
+I mean, what are you gonna do?
+
+417
+00:28:01,367 --> 00:28:05,170
+I don't know, Mack.
+Trying to figure that out.
+
+418
+00:28:05,204 --> 00:28:07,572
+- See the world.
+- I think that's a mistake, Lincoln.
+
+419
+00:28:07,607 --> 00:28:11,510
+You have a future here at S.H.I.E.L.D.
+What about Daisy?
+
+420
+00:28:14,714 --> 00:28:19,084
+There's nothing I have to offer
+Daisy that she wants or needs.
+
+421
+00:28:19,118 --> 00:28:22,954
+- I know that now.
+- Is anyone gonna talk to her ...
+
+422
+00:28:22,989 --> 00:28:24,890
+at least let her know we have Hive?
+
+423
+00:28:24,924 --> 00:28:26,625
+That's not a great idea right now.
+
+424
+00:28:26,659 --> 00:28:28,960
+We need to stick
+to the security protocols.
+
+425
+00:28:28,995 --> 00:28:31,363
+You got to be kidding me.
+
+426
+00:28:37,637 --> 00:28:41,740
+- Should we stop him?
+- I don't think we can.
+
+427
+00:28:48,748 --> 00:28:51,416
+We got him.
+
+428
+00:28:53,886 --> 00:28:56,558
+- Hive.
+- Mhm.
+
+429
+00:28:56,856 --> 00:29:01,026
+Safe, sound, and catatonic
+in a Gel-Matrix chamber.
+
+430
+00:29:01,060 --> 00:29:03,228
+I thought you'd want to know.
+
+431
+00:29:04,697 --> 00:29:08,467
+Thanks.
+But you should be in the module.
+
+432
+00:29:08,501 --> 00:29:10,235
+The protocols
+are for your own safety.
+
+433
+00:29:12,271 --> 00:29:15,740
+You think I give a damn
+about security protocols?
+
+434
+00:29:15,775 --> 00:29:18,209
+You're my partner.
+
+435
+00:29:19,779 --> 00:29:21,780
+We're not partners anymore.
+
+436
+00:29:21,814 --> 00:29:24,850
+<i>So just leave.</i>
+
+437
+00:29:26,252 --> 00:29:28,620
+You remember what happened last time.
+
+438
+00:29:29,789 --> 00:29:31,122
+Yeah.
+
+439
+00:29:34,994 --> 00:29:36,595
+And I forgive you.
+
+440
+00:29:40,566 --> 00:29:42,901
+I didn't ask for that.
+
+441
+00:29:44,003 --> 00:29:48,874
+That's too bad.
+I forgive you.
+
+442
+00:29:50,710 --> 00:29:52,978
+No, don't be stupid.
+Get away, okay?
+
+443
+00:29:53,012 --> 00:29:56,147
+- Um, just get ... get ...
+- It's okay, Daisy. It's okay.
+
+444
+00:29:56,182 --> 00:29:58,116
+Get away. Get ...
+Get ... Get away!
+
+445
+00:29:58,150 --> 00:30:00,585
+- Daisy, it's okay.
+- No! Mnh!
+
+446
+00:30:08,361 --> 00:30:11,496
+I don't deserve this.
+
+447
+00:30:19,038 --> 00:30:21,072
+I've only scratched the surface
+
+448
+00:30:21,107 --> 00:30:22,841
+of the thumb drive
+that Radcliffe gave us,
+
+449
+00:30:22,875 --> 00:30:26,177
+and I can already see that
+he was in way over his head.
+
+450
+00:30:26,212 --> 00:30:29,080
+His enhancements rely on technology.
+
+451
+00:30:29,115 --> 00:30:32,384
+These changes are pure bio.
+The Parasite in his formula
+
+452
+00:30:32,418 --> 00:30:35,887
+actually attaches
+itself to strands of DNA.
+
+453
+00:30:35,922 --> 00:30:40,292
+- We'll find a cure.
+- Possibly, in a decade or so.
+
+454
+00:30:40,326 --> 00:30:43,328
+- What are you working on?
+- Oh, nothing.
+
+455
+00:30:43,362 --> 00:30:47,386
+Just browsing some... things.
+
+456
+00:30:50,903 --> 00:30:52,938
+You're a terrible liar.
+
+457
+00:30:54,440 --> 00:30:58,777
+Well... it was
+supposed to be a surprise.
+
+458
+00:30:58,811 --> 00:31:03,615
+- Booking a trip?
+- For two.
+
+459
+00:31:04,684 --> 00:31:08,053
+That's a romantic gesture.
+
+460
+00:31:08,087 --> 00:31:13,692
+How very... not you ... to be romantic.
+
+461
+00:31:13,726 --> 00:31:16,761
+What? Of cou...
+That is ridiculous.
+
+462
+00:31:16,796 --> 00:31:18,229
+We both know
+that I'm the romantic one.
+
+463
+00:31:19,198 --> 00:31:23,335
+But it might not be the best time
+to be skipping off to the...
+
+464
+00:31:23,369 --> 00:31:26,304
+...Seychelles?
+
+465
+00:31:26,339 --> 00:31:29,674
+- Does look nice.
+- Hive's in custody,
+
+466
+00:31:29,709 --> 00:31:31,476
+S.H.I.E.L.D. is going
+to recover that warhead,
+
+467
+00:31:31,510 --> 00:31:33,878
+and then I was thinking that...
+
+468
+00:31:34,847 --> 00:31:38,716
+We've had enough tragedy.
+A little fun wouldn't kill us.
+
+469
+00:31:40,286 --> 00:31:41,886
+You think I'm not romantic?
+
+470
+00:31:41,921 --> 00:31:44,923
+I'm gonna do something
+with you on that island
+
+471
+00:31:44,957 --> 00:31:47,525
+that will take your breath away.
+
+472
+00:31:47,560 --> 00:31:49,094
+What is ... Are you?
+
+473
+00:31:49,128 --> 00:31:52,163
+- Are you? Are you? Wha?
+- Snorkeling.
+
+474
+00:31:52,198 --> 00:31:55,634
+Did you know there are over 1,000
+species of fish in the Seychelles?
+
+475
+00:31:55,668 --> 00:31:57,736
+I cannot wait.
+
+476
+00:31:59,939 --> 00:32:01,373
+Everything all right?
+
+477
+00:32:02,341 --> 00:32:05,443
+Yeah. I need to go inspect
+the Gel-Matrix chamber
+
+478
+00:32:05,478 --> 00:32:07,712
+and sign off before they
+can bring Hive into the base.
+
+479
+00:32:14,020 --> 00:32:17,455
+- Is this yours?
+- No. I think it's Yo-Yo's.
+
+480
+00:32:17,490 --> 00:32:22,527
+All right.
+I'll give it to her.
+
+481
+00:32:29,235 --> 00:32:30,802
+You're a man of faith.
+
+482
+00:32:32,605 --> 00:32:34,205
+You know I am.
+
+483
+00:32:35,107 --> 00:32:39,077
+So what was it like ... coming
+face-to-face with the devil?
+
+484
+00:32:40,046 --> 00:32:41,346
+Hive?
+
+485
+00:32:42,848 --> 00:32:46,184
+Well, he's evil, scary as all hell,
+
+486
+00:32:46,218 --> 00:32:53,024
+- but I don't think he's the devil.
+- You don't get it.
+
+487
+00:32:53,059 --> 00:32:59,597
+When Hive takes over a body,
+he steals that person's memories.
+
+488
+00:32:59,632 --> 00:33:02,533
+That's as close to stealing
+a soul as you can get.
+
+489
+00:33:03,936 --> 00:33:09,474
+"Memory is the scribe of the soul."
+
+490
+00:33:10,609 --> 00:33:13,278
+- The Bible?
+- Aristotle.
+
+491
+00:33:14,880 --> 00:33:18,679
+What? I have dimensions.
+
+492
+00:33:19,885 --> 00:33:23,555
+Look, Tremors,
+I've had my mind controlled.
+
+493
+00:33:23,589 --> 00:33:26,191
+No, this... wasn't that.
+
+494
+00:33:26,225 --> 00:33:29,360
+<i>The worst part about Hive is,</i>
+
+495
+00:33:29,395 --> 00:33:32,864
+when he's making you hurt
+the people you care about,
+
+496
+00:33:32,898 --> 00:33:35,900
+he makes you love him for it.
+
+497
+00:33:35,935 --> 00:33:37,569
+<i>If Hive isn't the devil,</i>
+
+498
+00:33:37,603 --> 00:33:40,205
+<i>he's the closest thing to
+it you and I will ever see.</i>
+
+499
+00:33:40,239 --> 00:33:43,074
+It's not safe.
+
+500
+00:33:43,109 --> 00:33:46,010
+- If he got out, he ...
+- He's not getting out.
+
+501
+00:33:46,045 --> 00:33:49,781
+He can't be contained.
+He has to be destroyed.
+
+502
+00:33:53,619 --> 00:33:57,489
+You know... another thing
+the devil is capable of?
+
+503
+00:34:01,260 --> 00:34:08,299
+Filling a person with...
+so much anger
+
+504
+00:34:08,334 --> 00:34:14,239
+and so many dark thoughts
+that it consumes them.
+
+505
+00:34:18,277 --> 00:34:22,647
+<i>But it's up to that
+individual to make a choice ...</i>
+
+506
+00:34:22,681 --> 00:34:27,719
+either let the darkness
+fester and grow or...
+
+507
+00:34:27,753 --> 00:34:31,923
+<i>let the light inside shine through</i>
+
+508
+00:34:31,957 --> 00:34:36,161
+and vanquish the darkness.
+
+509
+00:34:36,195 --> 00:34:43,368
+- This isn't about revenge.
+- Hey.
+
+510
+00:34:43,402 --> 00:34:46,838
+We're safe.
+Coulson's sealing up the base.
+
+511
+00:34:56,882 --> 00:34:59,818
+<i>Gel's stable.
+Power's strong enough for transport.</i>
+
+512
+00:34:59,852 --> 00:35:02,821
+Um, make sure you reconnect
+that once it's inside and secure.
+
+513
+00:35:02,855 --> 00:35:04,155
+You got it.
+
+514
+00:35:04,190 --> 00:35:08,193
+When's the bloody hangar door
+gonna get closed, O'Brien?
+
+515
+00:35:08,227 --> 00:35:09,761
+We've got engineers on it.
+
+516
+00:35:09,795 --> 00:35:12,463
+We had to wait a few days.
+Parts were delayed.
+
+517
+00:35:33,046 --> 00:35:36,037
+_
+
+518
+00:35:36,772 --> 00:35:38,350
+O'Brien! Wait!
+
+519
+00:36:06,625 --> 00:36:08,659
+What is it? What's happening?
+
+520
+00:36:08,694 --> 00:36:10,928
+Jemma, there was an
+explosion in the hangar.
+
+521
+00:36:10,963 --> 00:36:12,724
+Fitz.
+
+522
+00:36:15,501 --> 00:36:18,436
+Okay.
+What do we do?
+
+523
+00:36:21,540 --> 00:36:23,007
+Let's get out of here!
+
+524
+00:36:29,648 --> 00:36:32,016
+No! No, no, no, no!
+The lockdown.
+
+525
+00:36:32,050 --> 00:36:35,119
+- Hey! Hey, help!
+- They're trapped inside.
+
+526
+00:36:35,154 --> 00:36:37,388
+- Can we override the doors?
+- We put everything on lockdown.
+
+527
+00:36:37,422 --> 00:36:40,524
+By the time we override, Fitz will be...
+
+528
+00:36:43,562 --> 00:36:46,297
+Fitz, do you read?
+
+529
+00:36:46,331 --> 00:36:48,833
+Yeah! Sir, I'm in a bit of trouble!
+
+530
+00:36:48,867 --> 00:36:50,635
+We know. We're gonna
+get you out of there.
+
+531
+00:36:53,572 --> 00:36:54,672
+No, no, no, no!
+Stay away from them!
+
+532
+00:36:54,706 --> 00:36:56,345
+Stay away from the gas!
+
+533
+00:36:57,009 --> 00:36:58,843
+We have to get out of the hangar!
+
+534
+00:36:58,877 --> 00:37:00,711
+No, no, no.
+There's nothing you can do for them.
+
+535
+00:37:00,746 --> 00:37:02,146
+We have to get back out to the base.
+
+536
+00:37:03,148 --> 00:37:05,750
+Hey! How are you doing in there?!
+
+537
+00:37:05,784 --> 00:37:07,318
+Fitz, it's the lockdown. We can't ...
+
+538
+00:37:07,352 --> 00:37:09,854
+The motion sensors!
+You have to get them working again.
+
+539
+00:37:15,294 --> 00:37:17,461
+<i>If we isolate them from the system,
+can we get around the lockdown?</i>
+
+540
+00:37:17,496 --> 00:37:19,831
+Yes! You can fry the bridging,
+
+541
+00:37:19,865 --> 00:37:22,834
+which connects the sensor
+system to the security protocol!
+
+542
+00:37:22,868 --> 00:37:24,368
+I can do that.
+
+543
+00:37:24,403 --> 00:37:27,071
+No, the server system is on the
+other side of the base. It won't work.
+
+544
+00:37:27,105 --> 00:37:28,573
+Well, we need to do something fast.
+
+545
+00:37:28,607 --> 00:37:32,743
+Fitz... Professor Vaughn's
+Third Year Compiler Theory?
+
+546
+00:37:32,778 --> 00:37:35,546
+<i>Yeah! Yeah!
+Do that! Fast, please!</i>
+
+547
+00:37:35,581 --> 00:37:38,683
+I'm not an engineer. I hope I
+can re-create what you did there.
+
+548
+00:37:38,717 --> 00:37:41,619
+No, no, no! You saw me do it!
+You have a good memory!
+
+549
+00:37:41,653 --> 00:37:43,354
+<i>I mean, you do, right?</i>
+
+550
+00:37:50,863 --> 00:37:52,563
+Hey, it's open! It's open!
+
+551
+00:38:12,951 --> 00:38:14,418
+Thank you, Jemma.
+
+552
+00:38:15,721 --> 00:38:18,756
+What the hell is Professor Vaughn's
+Third Year Compiler Theory?
+
+553
+00:38:18,790 --> 00:38:20,191
+It's complicated.
+
+554
+00:38:55,460 --> 00:38:56,627
+Well, that's not good.
+
+555
+00:38:56,662 --> 00:38:58,829
+- If Hive gets out of stasis...
+- It's not an "if."
+
+556
+00:38:58,864 --> 00:39:02,333
+No. It's not.
+At least we sealed off the hangar.
+
+557
+00:39:02,367 --> 00:39:04,168
+But there are S.H.I.E.L.D.
+personnel in there.
+
+558
+00:39:04,202 --> 00:39:06,504
+They're gone.
+We have to cut our losses.
+
+559
+00:39:06,538 --> 00:39:08,887
+It's all we can do.
+
+560
+00:39:21,386 --> 00:39:23,955
+I can't believe this is happening.
+
+561
+00:39:28,927 --> 00:39:30,795
+<i>He wants a way out.</i>
+
+562
+00:39:30,829 --> 00:39:34,198
+- No...
+- What? Daisy, what is it?
+
+563
+00:39:34,232 --> 00:39:37,001
+I told him everything.
+
+564
+00:39:37,035 --> 00:39:38,369
+Yeah, we know that, but
+what does that have to do ...
+
+565
+00:39:38,403 --> 00:39:40,538
+No, Mack, I told him everything,
+
+566
+00:39:40,572 --> 00:39:44,238
+including the plans to the Zephyr.
+
+567
+00:39:44,409 --> 00:39:47,044
+And the fact that it has
+high-altitude capabilities.
+
+568
+00:39:47,079 --> 00:39:49,916
+Hive has his delivery system now.
+
+569
+00:40:06,264 --> 00:40:09,133
+- Daisy.
+- She's safe in her cell.
+
+570
+00:40:09,167 --> 00:40:11,235
+- Which is where you two should be.
+- Not a chance.
+
+571
+00:40:11,269 --> 00:40:12,636
+You can put the vests
+on us, but we fight.
+
+572
+00:40:12,671 --> 00:40:13,904
+We don't have time for this!
+
+573
+00:40:13,939 --> 00:40:16,674
+Daisy said Hive knows everything
+the Zephyr's capable of.
+
+574
+00:40:16,708 --> 00:40:18,876
+- If he gets his hands on it...
+- That's his new missile.
+
+575
+00:40:18,910 --> 00:40:20,711
+And we brought him right to it.
+
+576
+00:40:20,746 --> 00:40:23,481
+<i>He still looks shaky.
+Maybe he won't remember how to fly it.</i>
+
+577
+00:40:23,515 --> 00:40:25,616
+<i>That's a thin hope to hang onto.</i>
+
+578
+00:40:25,650 --> 00:40:28,986
+<i>We can't let Hive get
+control of that ship.</i>
+
+579
+00:40:42,367 --> 00:40:45,002
+- We need to get someone in there.
+- I can't ask anyone to do that.
+
+580
+00:40:45,037 --> 00:40:47,071
+I can go in.
+The gas won't change me.
+
+581
+00:40:47,105 --> 00:40:48,439
+No, but it can sway you.
+
+582
+00:40:48,473 --> 00:40:50,608
+<i>I won't let what happened to
+Daisy happen to anyone else.</i>
+
+583
+00:40:55,313 --> 00:40:59,150
+Take a breath.
+
+584
+00:40:59,184 --> 00:41:01,118
+You don't need to think
+of the whole solution.
+
+585
+00:41:01,153 --> 00:41:04,758
+<i>Just ... Just part of it. Right?</i>
+
+586
+00:41:10,695 --> 00:41:17,635
+- Pieces solving... a puzzle.
+- Hey.
+
+587
+00:41:20,472 --> 00:41:22,973
+Sorry.
+
+588
+00:41:23,008 --> 00:41:25,342
+Having trouble.
+
+589
+00:41:25,377 --> 00:41:28,579
+My memories.
+
+590
+00:41:30,148 --> 00:41:31,682
+You were in that one....
+
+591
+00:41:31,716 --> 00:41:37,888
+Do you have any idea...
+what you did to me?
+
+592
+00:41:38,924 --> 00:41:42,059
+Yes. I remember.
+
+593
+00:41:44,262 --> 00:41:47,264
+You're in pain.
+
+594
+00:42:04,950 --> 00:42:07,051
+Please...
+
+595
+00:42:09,706 --> 00:42:12,223
+...take me back.
+
+596
+00:42:13,740 --> 00:42:17,210
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>

@@ -1,0 +1,2779 @@
+1
+00:00:00,434 --> 00:00:03,587
+<i>Previously on
+"Marvel's Agents of S.H.I.E.L.D."...</i>
+
+2
+00:00:03,862 --> 00:00:05,362
+We're trapped in the Framework.
+
+3
+00:00:05,525 --> 00:00:07,392
+Please tell me that you built
+a back door to this place.
+
+4
+00:00:07,428 --> 00:00:09,328
+- I did.
+- Tell me where to go.
+
+5
+00:00:09,363 --> 00:00:11,029
+Had an old-school spy camera.
+
+6
+00:00:11,064 --> 00:00:13,064
+- Took some pictures in the lab.
+- Pictures of what?
+
+7
+00:00:13,100 --> 00:00:15,033
+The Doctor's been working
+on a secret project.
+
+8
+00:00:15,068 --> 00:00:17,969
+The people from that world want
+to destroy what we've built.
+
+9
+00:00:18,004 --> 00:00:20,672
+This is why you've been so keen
+on finishing Project Looking Glass.
+
+10
+00:00:20,858 --> 00:00:22,805
+Fire on the Quarantine building.
+
+11
+00:00:25,061 --> 00:00:27,161
+Activating body cam.
+Going in.
+
+12
+00:00:27,197 --> 00:00:29,364
+- Get him out.
+- Nobody move!
+
+13
+00:00:29,399 --> 00:00:31,165
+Are you insane?!
+He's trying to save a kid!
+
+14
+00:00:39,909 --> 00:00:42,042
+Is it true ...
+that you're an Inhuman?
+
+15
+00:00:42,077 --> 00:00:45,145
+Yeah, powerful enough to bring
+this whole damn place down.
+
+16
+00:00:46,248 --> 00:00:47,815
+I hope so.
+
+17
+00:00:52,203 --> 00:00:56,971
+<b>4x19 - All the Madame's Men</b>
+
+18
+00:01:01,230 --> 00:01:02,762
+<i>Good morning!</i>
+
+19
+00:01:02,798 --> 00:01:04,431
+<i>I'm Sunil Bakshi,</i>
+
+20
+00:01:04,466 --> 00:01:08,335
+<i>and today,
+we are talking about justice.</i>
+
+21
+00:01:08,370 --> 00:01:12,105
+<i>Yesterday, we witnessed a
+harrowing and unprovoked attack</i>
+
+22
+00:01:12,141 --> 00:01:15,174
+<i>on Hydra's Enlightenment
+Cultivation Center.</i>
+
+23
+00:01:15,209 --> 00:01:17,677
+The perpetrator ...
+the Inhuman terrorist
+
+24
+00:01:17,712 --> 00:01:21,247
+and Resistance leader who
+called himself "The Patriot" ...
+
+25
+00:01:21,282 --> 00:01:24,350
+<i>again acted with flagrant
+disregard for human life.</i>
+
+26
+00:01:24,385 --> 00:01:30,022
+<i>But we are pleased to report
+the Patriot has been killed.</i>
+
+27
+00:01:30,058 --> 00:01:31,958
+<i>That man will no longer stand</i>
+
+28
+00:01:31,993 --> 00:01:34,293
+<i>as a symbol of evil and villainy.</i>
+
+29
+00:01:34,329 --> 00:01:37,529
+<i>And while this is a cause
+for celebration,</i>
+
+30
+00:01:37,565 --> 00:01:41,133
+<i>it is also a reminder
+to remain ever vigilant.</i>
+
+31
+00:01:41,169 --> 00:01:42,734
+<i>One must never forget</i>
+
+32
+00:01:42,770 --> 00:01:46,037
+<i>that danger can lurk
+around any corner.</i>
+
+33
+00:02:03,690 --> 00:02:05,290
+You're looking better.
+
+34
+00:02:06,360 --> 00:02:09,760
+Yeah. Thanks for that.
+
+35
+00:02:14,934 --> 00:02:16,934
+Try to keep up while you recover.
+
+36
+00:02:44,363 --> 00:02:47,664
+- Where to next?
+- Elevator to the garage.
+
+37
+00:02:47,699 --> 00:02:48,765
+Cover me.
+
+38
+00:03:01,379 --> 00:03:02,846
+Come on.
+
+39
+00:03:13,191 --> 00:03:15,191
+Drop your weapons!
+Now!
+
+40
+00:03:20,432 --> 00:03:23,166
+Agent May, interesting.
+
+41
+00:03:24,902 --> 00:03:26,902
+No matter the circumstance,
+
+42
+00:03:26,938 --> 00:03:29,371
+none of you can escape
+your true nature.
+
+43
+00:03:29,406 --> 00:03:32,041
+You, the warrior.
+
+44
+00:03:32,076 --> 00:03:35,310
+Mack, the protector.
+
+45
+00:03:35,345 --> 00:03:40,382
+And Fitz, well...
+he's a romantic.
+
+46
+00:03:40,417 --> 00:03:43,418
+And me, what ...
+I don't make the list?
+
+47
+00:03:51,095 --> 00:03:53,428
+Let's move.
+
+48
+00:04:00,770 --> 00:04:02,418
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>
+
+49
+00:04:02,460 --> 00:04:05,145
+<i><font color="yellow"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>
+
+50
+00:04:29,465 --> 00:04:33,399
+I did not think it possible
+for a machine to be on edge.
+
+51
+00:04:33,435 --> 00:04:36,069
+It is not.
+I am simply recalibrating
+
+52
+00:04:36,105 --> 00:04:38,438
+after a setback
+within the Framework.
+
+53
+00:04:38,473 --> 00:04:42,375
+Has one of your playthings rebelled?
+
+54
+00:04:42,410 --> 00:04:43,910
+Agent May has begun to question
+
+55
+00:04:43,946 --> 00:04:47,080
+the narrative
+she was programmed with.
+
+56
+00:04:47,116 --> 00:04:49,081
+How very human of her.
+
+57
+00:04:50,519 --> 00:04:53,919
+It is no more
+than a slight complication.
+
+58
+00:04:53,955 --> 00:04:57,286
+Then I will
+un-complicate it for you.
+
+59
+00:05:07,134 --> 00:05:09,568
+What have you done to me?
+
+60
+00:05:09,603 --> 00:05:14,339
+- Why can I not kill her?
+- Because I built you.
+
+61
+00:05:15,543 --> 00:05:19,411
+The same parameters that
+limit me must also limit you.
+
+62
+00:05:19,446 --> 00:05:23,982
+My primary directive requires
+me to protect these people.
+
+63
+00:05:24,017 --> 00:05:27,152
+- Then we are both powerless.
+- Not entirely.
+
+64
+00:05:28,355 --> 00:05:31,423
+If they become a direct threat
+to the Framework,
+
+65
+00:05:31,458 --> 00:05:34,326
+then they no longer
+require protection.
+
+66
+00:05:34,361 --> 00:05:38,096
+And there are already two agents
+that fall into this category ...
+
+67
+00:05:38,131 --> 00:05:40,298
+Jemma Simmons
+and Daisy Johnson.
+
+68
+00:05:40,333 --> 00:05:42,121
+The Inhuman.
+
+69
+00:05:42,502 --> 00:05:44,602
+She's hacked into the Framework.
+
+70
+00:05:44,637 --> 00:05:48,006
+The two are inside with memories
+intact, trying to dismantle it.
+
+71
+00:05:48,041 --> 00:05:53,344
+So now their deaths are required ...
+and easily achievable.
+
+72
+00:05:53,379 --> 00:05:58,201
+- I simply need you to find them.
+- With pleasure.
+
+73
+00:05:58,551 --> 00:06:00,851
+<i>Jeffrey Mace hated our freedoms</i>
+
+74
+00:06:00,886 --> 00:06:04,322
+<i>and sought to turn our country ...</i>
+
+75
+00:06:05,491 --> 00:06:07,858
+Tainting the name of a good man.
+
+76
+00:06:07,893 --> 00:06:10,393
+Anyone else getting sick
+of this propaganda crap?
+
+77
+00:06:10,429 --> 00:06:12,062
+It's like sipping poison.
+
+78
+00:06:12,098 --> 00:06:15,498
+Little bit every day, you don't
+even notice till it kills you.
+
+79
+00:06:15,534 --> 00:06:19,469
+- We need to start thinking retaliation.
+- Retaliation?
+
+80
+00:06:19,504 --> 00:06:22,405
+No, we got to put human lives
+before revenge.
+
+81
+00:06:22,441 --> 00:06:25,308
+Look, those people
+were promised a better life.
+
+82
+00:06:25,344 --> 00:06:28,490
+Now, the man who made
+that promise is gone, so you got
+
+83
+00:06:28,525 --> 00:06:31,047
+- to talk to them and let them know ...
+- We'll make good on it, I know.
+
+84
+00:06:31,082 --> 00:06:35,252
+Or how about we review those
+plans I stole from Hydra's lab?
+
+85
+00:06:35,287 --> 00:06:37,487
+You know, since I almost died
+to get them.
+
+86
+00:06:37,522 --> 00:06:41,258
+Look, if she's building some ...
+some crazy doomsday device ...
+
+87
+00:06:41,293 --> 00:06:45,895
+Can we not use that word to describe it?
+It's not helping me think.
+
+88
+00:06:45,930 --> 00:06:48,765
+- This is how movements die.
+- Don't say that, sir.
+
+89
+00:06:48,800 --> 00:06:50,666
+Well, if history's
+taught me anything,
+
+90
+00:06:50,701 --> 00:06:53,069
+it's that good intentions
+don't translate into action
+
+91
+00:06:53,104 --> 00:06:54,937
+without a steady hand to guide them.
+
+92
+00:06:54,973 --> 00:06:57,406
+The Patriot brought
+all these people together.
+
+93
+00:06:57,441 --> 00:07:00,442
+- His death might tear them apart.
+- I still can't believe he's gone.
+
+94
+00:07:00,478 --> 00:07:04,246
+We need to get out of the Framework
+before we lose anyone else.
+
+95
+00:07:04,282 --> 00:07:06,582
+<i>Hey, check this out.</i>
+
+96
+00:07:07,652 --> 00:07:13,088
+<i>We've received word of a
+terrorist attack at the Triskelion.</i>
+
+97
+00:07:13,123 --> 00:07:15,257
+<i>Sources say that an Inhuman</i>
+
+98
+00:07:15,293 --> 00:07:18,626
+<i>made an attempt
+on Madame Hydra's life.</i>
+
+99
+00:07:18,662 --> 00:07:21,263
+<i>Fortunately, our beloved leader
+emerged unscathed,</i>
+
+100
+00:07:21,298 --> 00:07:24,065
+<i>but the vile assailant
+remains at large.</i>
+
+101
+00:07:24,101 --> 00:07:26,727
+Daisy?
+
+102
+00:07:36,479 --> 00:07:39,447
+So, why exactly did you help me?
+Last time I checked,
+
+103
+00:07:39,482 --> 00:07:42,049
+you weren't really
+rooting for team Inhuman.
+
+104
+00:07:42,084 --> 00:07:44,619
+When an enemy sacrifices
+his life for yours,
+
+105
+00:07:44,654 --> 00:07:48,589
+you have to question if you're
+fighting for the wrong side.
+
+106
+00:07:48,625 --> 00:07:50,891
+Seeing that building collapse
+on The Patriot, I ...
+
+107
+00:07:51,861 --> 00:07:54,428
+Wait, the Patriot's dead?
+
+108
+00:07:55,865 --> 00:07:58,598
+I know what he meant
+to the Resistance.
+
+109
+00:07:58,634 --> 00:08:03,103
+No.
+It's not just that. He...
+
+110
+00:08:03,139 --> 00:08:06,506
+- We lost one.
+- Mourn later.
+
+111
+00:08:06,542 --> 00:08:08,675
+Right now,
+I need your head in the game.
+
+112
+00:08:08,711 --> 00:08:12,612
+I'm trying. Still feeling the
+after-effects of the Terrigen.
+
+113
+00:08:12,648 --> 00:08:15,014
+It's like a hangover made of bees.
+
+114
+00:08:15,050 --> 00:08:17,484
+I've seen what Terrigenesis
+does to people.
+
+115
+00:08:17,519 --> 00:08:21,788
+What I don't get is how you can
+control your powers so quickly.
+
+116
+00:08:21,824 --> 00:08:25,024
+- I've had... practice.
+- What the hell does that mean?
+
+117
+00:08:25,060 --> 00:08:27,327
+It means...
+
+118
+00:08:28,396 --> 00:08:30,029
+You know what?
+I'm not gonna go there.
+
+119
+00:08:30,065 --> 00:08:33,032
+Just ... Just keep moving.
+
+120
+00:08:33,068 --> 00:08:35,168
+The Resistance
+must have a base of operation.
+
+121
+00:08:35,203 --> 00:08:36,202
+- Where is it?
+- No idea.
+
+122
+00:08:36,238 --> 00:08:38,771
+All I know is a time and place
+to make contact.
+
+123
+00:08:38,806 --> 00:08:40,373
+We just have to get there.
+
+124
+00:08:40,408 --> 00:08:43,676
+We're confident that she'll
+regain consciousness, sir.
+
+125
+00:08:43,711 --> 00:08:48,714
+There is, however, cause for
+concern regarding her spine.
+
+126
+00:08:48,750 --> 00:08:50,716
+Will she walk?
+
+127
+00:08:50,752 --> 00:08:54,953
+The trauma shattered
+her T4 and T5 vertebrae.
+
+128
+00:08:56,690 --> 00:09:00,692
+And we're still determining
+the extent of the nerve damage,
+
+129
+00:09:00,727 --> 00:09:04,462
+- but, uh, there are exciting...
+- Leave.
+
+130
+00:09:05,532 --> 00:09:08,733
+- ...new treatments...
+- Now.
+
+131
+00:09:15,509 --> 00:09:19,544
+<i>We'll find a way to help her.
+There's no doubt.</i>
+
+132
+00:09:19,579 --> 00:09:22,847
+But for now, your focus should be
+on the traitors who did this.
+
+133
+00:09:22,883 --> 00:09:27,652
+- They've made us look weak.
+- I can't have that.
+
+134
+00:09:27,687 --> 00:09:31,688
+No. So what are you
+going to do about it?
+
+135
+00:09:33,059 --> 00:09:36,527
+- Send a message to the people.
+- Exactly.
+
+136
+00:09:37,596 --> 00:09:42,433
+- Betrayal will not be tolerated.
+- That's my son.
+
+137
+00:09:42,468 --> 00:09:45,502
+We're all hoping
+for Ophelia's recovery,
+
+138
+00:09:45,538 --> 00:09:50,106
+but in the meantime,
+you have an obligation to lead.
+
+139
+00:09:50,142 --> 00:09:53,376
+You're the new head of Hydra.
+
+140
+00:10:15,524 --> 00:10:17,590
+Mr. Bakshi here to see you.
+
+141
+00:10:24,343 --> 00:10:28,111
+Leopold,
+I came as soon as I could.
+
+142
+00:10:28,147 --> 00:10:31,981
+What kind of monsters
+would do this?
+
+143
+00:10:32,017 --> 00:10:33,449
+Inhumans.
+
+144
+00:10:33,484 --> 00:10:35,918
+The ever-present threat.
+
+145
+00:10:35,954 --> 00:10:39,255
+- And Ophelia? Is she ...
+- She's fine.
+
+146
+00:10:39,290 --> 00:10:43,626
+Good. I would love to see her
+on the show tonight.
+
+147
+00:10:43,662 --> 00:10:46,028
+Her charming visage could really
+
+148
+00:10:46,063 --> 00:10:49,231
+- drum up sympathies for the cause.
+- No interviews.
+
+149
+00:10:49,267 --> 00:10:53,769
+People like to see their
+leader's unshaken after an attack.
+
+150
+00:10:54,838 --> 00:10:56,575
+I said "no."
+
+151
+00:10:57,392 --> 00:10:59,653
+Of course.
+
+152
+00:11:00,077 --> 00:11:03,378
+We can use archival footage,
+placate the public.
+
+153
+00:11:03,413 --> 00:11:04,980
+They'll never know the difference.
+
+154
+00:11:06,050 --> 00:11:08,516
+Well, no, I don't want
+the public placated.
+
+155
+00:11:08,552 --> 00:11:10,886
+I want them afraid.
+
+156
+00:11:11,021 --> 00:11:13,555
+Well, what do you need from me?
+
+157
+00:11:15,248 --> 00:11:18,416
+<i>We can now exclusively confirm
+the identities</i>
+
+158
+00:11:18,452 --> 00:11:20,385
+<i>of the terrorists responsible</i>
+
+159
+00:11:20,420 --> 00:11:23,888
+<i>for this morning's horrific
+attack on the Triskelion.</i>
+
+160
+00:11:23,923 --> 00:11:27,758
+<i>This woman,
+known by the alias "Skye,"</i>
+
+161
+00:11:27,794 --> 00:11:30,795
+<i>is a member of
+the Inhumans First movement.</i>
+
+162
+00:11:30,830 --> 00:11:34,199
+<i>Her goal ...
+destabilize Hydra from within.</i>
+
+163
+00:11:34,234 --> 00:11:36,867
+<i>We warn our audience
+that this Inhuman</i>
+
+164
+00:11:36,903 --> 00:11:39,704
+<i>has the potential
+to cause mass destruction,</i>
+
+165
+00:11:39,739 --> 00:11:42,740
+<i>and she has been known
+to target civilians.</i>
+
+166
+00:11:42,775 --> 00:11:45,876
+<i>Her accomplice, Melinda May,
+colluded with the Patriot</i>
+
+167
+00:11:45,912 --> 00:11:48,378
+<i>to destroy the Enlightenment Center.</i>
+
+168
+00:11:48,414 --> 00:11:52,583
+<i>We are asking you, the public,
+to do your civic duty</i>
+
+169
+00:11:52,618 --> 00:11:54,985
+<i>and help bring these killers
+to justice.</i>
+
+170
+00:11:55,020 --> 00:11:56,953
+<i>Those who provide any information</i>
+
+171
+00:11:56,989 --> 00:11:59,723
+<i>that could lead us t...</i>
+
+172
+00:11:59,758 --> 00:12:01,725
+Hey!
+Calm down.
+
+173
+00:12:01,760 --> 00:12:03,627
+At least
+Skye's not a prisoner anymore.
+
+174
+00:12:03,662 --> 00:12:05,462
+Yeah, but if Hydra finds her
+before I do,
+
+175
+00:12:05,498 --> 00:12:06,963
+they'll march her
+into a public square
+
+176
+00:12:06,999 --> 00:12:09,116
+- and put a bullet in her head.
+- Hey.
+
+177
+00:12:09,782 --> 00:12:11,848
+Not in front of my daughter.
+
+178
+00:12:12,918 --> 00:12:15,485
+Like it or not,
+this is the reality we live in.
+
+179
+00:12:17,088 --> 00:12:18,922
+I have to find her.
+
+180
+00:12:20,592 --> 00:12:22,659
+Would they really kill Skye?
+
+181
+00:12:24,262 --> 00:12:28,731
+No, just, uh...
+he's just getting worked up.
+
+182
+00:12:28,766 --> 00:12:30,799
+She's gonna be fine.
+
+183
+00:12:31,869 --> 00:12:34,337
+The guy on the TV said
+she was dangerous.
+
+184
+00:12:34,372 --> 00:12:36,005
+She seemed nice.
+
+185
+00:12:36,041 --> 00:12:39,742
+Sweetheart, the news
+is controlled by Hydra.
+
+186
+00:12:39,777 --> 00:12:41,877
+Just try not to pay
+any attention to that, okay?
+
+187
+00:12:41,913 --> 00:12:44,813
+Everything's gonna be all right.
+
+188
+00:12:50,087 --> 00:12:52,320
+I'm gathering a team
+to search for Skye.
+
+189
+00:12:52,356 --> 00:12:53,822
+Could use a few extra bodies.
+
+190
+00:12:53,858 --> 00:12:55,558
+- Do we have a lead?
+- No lead.
+
+191
+00:12:55,593 --> 00:12:57,926
+But if we don't leave now, we're
+gonna be searching for a corpse.
+
+192
+00:12:57,961 --> 00:13:00,895
+Let's ... Let's think this through.
+Skye could be anywhere.
+
+193
+00:13:00,931 --> 00:13:02,364
+Running blind
+puts our people at risk.
+
+194
+00:13:02,399 --> 00:13:06,568
+She is at risk.
+Hydra is hunting her, full force!
+
+195
+00:13:06,603 --> 00:13:09,504
+Call me crazy, but I think
+she can take care of herself.
+
+196
+00:13:09,540 --> 00:13:11,573
+The smart move
+is to wait for her to reach out.
+
+197
+00:13:11,608 --> 00:13:12,840
+Look, this isn't your wheelhouse.
+
+198
+00:13:12,876 --> 00:13:13,641
+I'm sure you're
+a good schoolteacher,
+
+199
+00:13:13,677 --> 00:13:16,778
+- but, uh... you're a schoolteacher.
+- Maybe, but...
+
+200
+00:13:16,813 --> 00:13:21,549
+someone once thought
+I could be more than that.
+
+201
+00:13:21,585 --> 00:13:25,554
+I had a chance to join S.H.I.E.L.D.
+A man showed up when
+
+202
+00:13:25,555 --> 00:13:28,856
+- I was fresh out of school ...
+- I don't have time for a history lesson.
+
+203
+00:13:31,327 --> 00:13:34,962
+I said no
+because I was afraid ...
+
+204
+00:13:34,997 --> 00:13:37,030
+the way you're afraid right now.
+
+205
+00:13:37,066 --> 00:13:39,400
+Don't let emotion
+cloud your judgment.
+
+206
+00:13:39,435 --> 00:13:40,934
+That's not what's going on here.
+
+207
+00:13:42,972 --> 00:13:45,272
+I could've changed my life that day.
+
+208
+00:13:45,308 --> 00:13:47,841
+But it seemed like
+too much responsibility.
+
+209
+00:13:48,911 --> 00:13:51,812
+I didn't want to shoulder it.
+
+210
+00:13:51,847 --> 00:13:53,981
+But now I think
+maybe I should have.
+
+211
+00:13:54,016 --> 00:13:57,150
+Well, when I got that offer,
+I took it.
+
+212
+00:13:57,185 --> 00:13:58,986
+I was serving time.
+
+213
+00:13:59,021 --> 00:14:02,990
+Arson, first degree.
+Pretty sure my life was over.
+
+214
+00:14:03,025 --> 00:14:05,758
+That's when
+someone came to me.
+
+215
+00:14:06,828 --> 00:14:10,630
+A S.H.I.E.L.D. agent?
+What was his name?
+
+216
+00:14:12,000 --> 00:14:14,400
+She'd laugh
+that you assumed it was a guy.
+
+217
+00:14:14,436 --> 00:14:16,736
+Her name was Victoria Hand.
+
+218
+00:14:16,771 --> 00:14:20,640
+She was the first person to tell me
+I could be a good man.
+
+219
+00:14:20,675 --> 00:14:23,475
+Skye was the one
+who made me believe it.
+
+220
+00:14:23,511 --> 00:14:25,945
+Now, she is in danger.
+
+221
+00:14:27,148 --> 00:14:29,915
+I can't just sit around
+and do nothing.
+
+222
+00:14:31,619 --> 00:14:34,186
+Try not to get killed, okay?
+
+223
+00:14:44,898 --> 00:14:47,499
+We need to be more cautious.
+It's too risky on foot.
+
+224
+00:14:47,535 --> 00:14:49,535
+We need wheels.
+
+225
+00:14:49,570 --> 00:14:55,094
+- We already committed treason.
+- What's a little grand theft auto?
+
+226
+00:14:59,079 --> 00:15:02,881
+- You see that look?
+- Maybe she's just racist.
+
+227
+00:15:02,916 --> 00:15:04,967
+Or starstruck.
+
+228
+00:15:09,313 --> 00:15:11,367
+_
+
+229
+00:15:12,358 --> 00:15:14,525
+It must've been difficult
+to recover these.
+
+230
+00:15:14,561 --> 00:15:15,859
+Hey, it's what I do.
+
+231
+00:15:15,895 --> 00:15:18,696
+I'm just bummed
+I lost my granddad's camera.
+
+232
+00:15:18,731 --> 00:15:20,665
+Howling Commandos, right?
+
+233
+00:15:20,700 --> 00:15:22,900
+I always meant
+to ask you about that.
+
+234
+00:15:22,935 --> 00:15:24,768
+What do you mean, "always"?
+
+235
+00:15:26,105 --> 00:15:30,674
+Uh, I ... I just ...
+I'd heard.
+
+236
+00:15:30,710 --> 00:15:32,910
+You're quite popular
+within the Resistance.
+
+237
+00:15:32,945 --> 00:15:35,079
+You know it.
+
+238
+00:15:36,263 --> 00:15:39,917
+No...
+No, no, no...
+
+239
+00:15:39,952 --> 00:15:42,719
+This is quantum-energy
+manipulation.
+
+240
+00:15:42,754 --> 00:15:45,088
+- Darkhold tech.
+- Dark-who now?
+
+241
+00:15:45,123 --> 00:15:47,090
+<i>I've seen this machinery before.</i>
+
+242
+00:15:47,125 --> 00:15:51,328
+It was designed
+to build elements from thin air.
+
+243
+00:15:51,363 --> 00:15:55,365
+This ... This looks like it's
+creating something even more complex.
+
+244
+00:15:55,400 --> 00:15:58,067
+That machine required
+an immense amount of energy.
+
+245
+00:15:58,103 --> 00:16:00,502
+It was powered by
+a hydroelectric dam.
+
+246
+00:16:00,538 --> 00:16:04,340
+No doubt, this device would need
+a more substantial energy source.
+
+247
+00:16:04,375 --> 00:16:06,109
+Did you hear
+anything like that mentioned
+
+248
+00:16:06,144 --> 00:16:07,409
+when you were undercover?
+
+249
+00:16:07,445 --> 00:16:10,614
+Nothing about a dam, but I
+heard someone talking about
+
+250
+00:16:10,615 --> 00:16:13,783
+shipping parts East to
+some oil-drilling platform.
+
+251
+00:16:13,818 --> 00:16:16,017
+Ivanov's base in the Baltic Sea.
+
+252
+00:16:16,053 --> 00:16:19,521
+Of course Aida's using his assets here.
+
+253
+00:16:19,557 --> 00:16:22,023
+She's probably working with him
+on this side, too.
+
+254
+00:16:22,059 --> 00:16:23,392
+Wait.
+What are you talking about?
+
+255
+00:16:23,427 --> 00:16:26,688
+I think I know where
+the machine is being built.
+
+256
+00:16:27,164 --> 00:16:30,599
+Can we take the Quinjet
+on a recon mission?
+
+257
+00:16:30,635 --> 00:16:34,369
+Nobody here to tell us "no."
+I'll grab a team.
+
+258
+00:16:34,404 --> 00:16:37,105
+Are you sure
+the Patriot's dead?
+
+259
+00:16:39,743 --> 00:16:41,643
+I saw the building
+collapse on him.
+
+260
+00:16:41,678 --> 00:16:43,945
+I have the body-cam footage
+to prove it.
+
+261
+00:16:53,022 --> 00:16:55,122
+This is our window.
+
+262
+00:17:07,003 --> 00:17:09,770
+- Get out of here.
+- Hey! Hey.
+
+263
+00:17:09,806 --> 00:17:12,840
+- We are friends of the Resistance.
+- I know who you are.
+
+264
+00:17:12,875 --> 00:17:14,641
+There's chatter
+all over the police band.
+
+265
+00:17:14,677 --> 00:17:17,044
+We weren't followed.
+We were careful.
+
+266
+00:17:19,015 --> 00:17:21,015
+Not careful enough.
+
+267
+00:17:21,050 --> 00:17:23,474
+Milkman, I have contact!
+
+268
+00:17:30,058 --> 00:17:32,158
+Come on!
+
+269
+00:17:35,063 --> 00:17:36,797
+Incoming!
+
+270
+00:17:47,600 --> 00:17:49,255
+Where's Ward?
+
+271
+00:17:49,290 --> 00:17:53,059
+- He went looking for Skye.
+- Agent Triplett?
+
+272
+00:17:53,094 --> 00:17:55,727
+Took the Quinjet on some kind
+of recon mission with Simmons.
+
+273
+00:17:55,763 --> 00:17:57,763
+Take a breath.
+What's going on?
+
+274
+00:17:57,798 --> 00:17:59,398
+One of our field agents
+just called in.
+
+275
+00:17:59,434 --> 00:18:01,567
+Said he had made contact
+with someone.
+
+276
+00:18:01,602 --> 00:18:03,502
+- Was it Skye?
+- I don't know. There was gunshots.
+
+277
+00:18:03,537 --> 00:18:07,539
+The line went dead.
+Could be her, could be a trap.
+
+278
+00:18:08,576 --> 00:18:11,477
+Mace was always the one
+to make these calls.
+
+279
+00:18:13,113 --> 00:18:16,482
+- Let's go check it out.
+- W-What about backup?
+
+280
+00:18:16,617 --> 00:18:19,284
+What about transport?
+W-We're spread too thin.
+
+281
+00:18:19,319 --> 00:18:20,618
+I'll drive.
+
+282
+00:18:20,653 --> 00:18:23,121
+The Hydra bus should
+get us there in one piece.
+
+283
+00:18:23,156 --> 00:18:25,423
+- You sure?
+- Yeah, somebody's got to step up.
+
+284
+00:18:25,459 --> 00:18:27,258
+I'll catch up with you, okay?
+
+285
+00:18:29,463 --> 00:18:30,328
+- Mrs. Lee.
+- Yeah.
+
+286
+00:18:30,364 --> 00:18:32,063
+Can you watch Hope
+for a couple of hours?
+
+287
+00:18:32,099 --> 00:18:35,100
+- Sure, whatever you need.
+- Thank you.
+
+288
+00:18:40,306 --> 00:18:42,473
+Hey.
+Hey, Sparkplug, uh...
+
+289
+00:18:42,509 --> 00:18:46,110
+I have to take off for a little
+bit to help S.H.I.E.L.D.
+
+290
+00:18:46,145 --> 00:18:50,414
+- Can I help?
+- Okay. Uh...
+
+291
+00:18:50,449 --> 00:18:54,084
+There's some busted walkie-talkies
+by the bunks over there.
+
+292
+00:18:54,120 --> 00:18:56,887
+Maybe you can show the other
+kids how to fix a radio.
+
+293
+00:18:56,922 --> 00:18:59,923
+That might take a while,
+but okay.
+
+294
+00:19:11,202 --> 00:19:13,403
+<i>He's still breathing,</i>
+
+295
+00:19:13,438 --> 00:19:15,805
+but we're gonna need to find
+another way to get out of here.
+
+296
+00:19:15,841 --> 00:19:18,109
+How long before
+Hydra busts down that door?
+
+297
+00:19:18,144 --> 00:19:20,080
+Not long.
+
+298
+00:19:20,512 --> 00:19:24,514
+They'll be following S.O.P.
+for a hostile Inhuman.
+
+299
+00:19:24,550 --> 00:19:27,983
+Six teams to sweep the area.
+And if the hostile's taken cover...
+
+300
+00:19:28,019 --> 00:19:31,854
+they'll call in an air strike
+and sort through the rubble later.
+
+301
+00:19:31,889 --> 00:19:33,822
+Like what they did
+with the Patriot?
+
+302
+00:19:35,727 --> 00:19:38,196
+What I did.
+
+303
+00:19:43,167 --> 00:19:45,668
+That air strike was on my order.
+
+304
+00:19:52,076 --> 00:19:57,613
+- You didn't know.
+- Doesn't change what I did.
+
+305
+00:19:57,648 --> 00:20:01,183
+You can't blame yourself
+for their lies.
+
+306
+00:20:01,218 --> 00:20:04,386
+<i>Once you learned the truth,
+you fought back.</i>
+
+307
+00:20:04,421 --> 00:20:06,121
+<i>That is what we need.</i>
+
+308
+00:20:06,156 --> 00:20:09,458
+If more people see
+what you saw,
+
+309
+00:20:09,493 --> 00:20:11,193
+maybe they'll fight back, too.
+
+310
+00:20:28,778 --> 00:20:32,980
+- How is she?
+- No change.
+
+311
+00:20:37,353 --> 00:20:39,353
+Bakshi's exposé worked.
+
+312
+00:20:39,388 --> 00:20:43,524
+- You've found them?
+- Tips from the public are pouring in.
+
+313
+00:20:43,559 --> 00:20:45,326
+One of them looks legitimate.
+
+314
+00:20:45,361 --> 00:20:48,662
+I have men closing in
+on their location now.
+
+315
+00:20:53,535 --> 00:20:57,190
+I want to monitor
+this situation personally.
+
+316
+00:20:57,806 --> 00:21:02,175
+Ophelia?
+You're awake.
+
+317
+00:21:03,378 --> 00:21:09,215
+- Leopold... finish it.
+- I will. I will.
+
+318
+00:21:09,251 --> 00:21:10,783
+We've just gotten word
+on their location ...
+
+319
+00:21:10,818 --> 00:21:14,827
+No.
+Finish the machine.
+
+320
+00:21:15,290 --> 00:21:18,858
+If Project Looking Glass
+is completed, it won't matter.
+
+321
+00:21:18,893 --> 00:21:21,594
+This body won't matter.
+
+322
+00:21:21,630 --> 00:21:24,822
+O-Of course.
+
+323
+00:21:30,672 --> 00:21:32,705
+Anything for you.
+
+324
+00:21:35,643 --> 00:21:40,760
+- Father?
+- Focus on what she needs, son.
+
+325
+00:21:40,795 --> 00:21:43,850
+I'll put these traitors down ...
+for good.
+
+326
+00:22:03,704 --> 00:22:07,471
+- Two down.
+- Stop right there.
+
+327
+00:22:12,011 --> 00:22:14,044
+Mack?
+
+328
+00:22:19,785 --> 00:22:21,785
+Mack...
+
+329
+00:22:22,855 --> 00:22:25,523
+I'm here to help you...
+
+330
+00:22:25,558 --> 00:22:27,758
+...not the woman
+who held my daughter hostage.
+
+331
+00:22:27,793 --> 00:22:31,695
+May is the only reason I'm alive.
+She helped me escape.
+
+332
+00:22:31,731 --> 00:22:33,864
+Hydra messed with her head,
+
+333
+00:22:33,899 --> 00:22:35,532
+but she's fighting back now.
+
+334
+00:22:35,567 --> 00:22:41,504
+How do you know she's not lying?
+
+335
+00:22:41,540 --> 00:22:43,807
+Not a good time to be
+holding guns on our allies.
+
+336
+00:22:43,843 --> 00:22:45,634
+<i>Alpha One. Report in.</i>
+
+337
+00:22:45,669 --> 00:22:47,411
+<i>What's the situation
+down there?</i>
+
+338
+00:22:47,446 --> 00:22:49,978
+We have to go ... now.
+
+339
+00:22:50,248 --> 00:22:51,680
+Mack, I get it.
+
+340
+00:22:51,716 --> 00:22:53,850
+These wounds
+don't heal overnight.
+
+341
+00:22:53,885 --> 00:22:56,853
+But for reasons I can't fully
+explain, I trust this woman.
+
+342
+00:22:58,356 --> 00:23:00,022
+And so should you.
+
+343
+00:23:02,927 --> 00:23:05,794
+This place was originally built
+during Prohibition.
+
+344
+00:23:05,829 --> 00:23:07,663
+We have a secret tunnel out of here.
+
+345
+00:23:08,733 --> 00:23:10,499
+Lead the way.
+
+346
+00:23:22,880 --> 00:23:25,914
+<i>Agent Triplett,
+come and look at this.</i>
+
+347
+00:23:25,949 --> 00:23:29,384
+Looks like a drilling platform,
+like all of them.
+
+348
+00:23:29,419 --> 00:23:32,721
+No, but this one here.
+Our overhead scans are showing
+
+349
+00:23:32,722 --> 00:23:34,756
+a structure far more convoluted.
+
+350
+00:23:34,792 --> 00:23:37,392
+So you're saying it's... denser?
+
+351
+00:23:37,427 --> 00:23:39,860
+Not denser.
+Deeper.
+
+352
+00:24:12,828 --> 00:24:14,628
+Maybe here.
+
+353
+00:24:23,572 --> 00:24:27,645
+- We need to be ready for anything.
+- On my mark.
+
+354
+00:24:40,822 --> 00:24:42,388
+I was so certain.
+
+355
+00:24:42,423 --> 00:24:45,791
+I guess this isn't where
+she's building the damn thing.
+
+356
+00:24:45,827 --> 00:24:49,428
+No, this is where she's building it,
+just not in this world.
+
+357
+00:24:49,464 --> 00:24:51,564
+And now I know what it will do.
+
+358
+00:25:02,843 --> 00:25:04,486
+I knew the machine could create matter,
+
+359
+00:25:04,487 --> 00:25:06,130
+but Aida's gone beyond that.
+
+360
+00:25:06,165 --> 00:25:08,947
+<i>She's found a way to generate
+living matter ... human tissue.</i>
+
+361
+00:25:13,820 --> 00:25:16,488
+She wants to make herself
+into a real person.
+
+362
+00:25:20,861 --> 00:25:23,862
+When that machine is built,
+she will be free.
+
+363
+00:25:23,897 --> 00:25:28,032
+And I'll be free ...
+to make you bleed.
+
+364
+00:25:29,836 --> 00:25:33,304
+- A real girl, as opposed to...?
+- A simulated consciousness.
+
+365
+00:25:33,339 --> 00:25:35,973
+She ... She wants to circumvent
+her programming.
+
+366
+00:25:36,009 --> 00:25:37,808
+Every step
+has been towards that goal ...
+
+367
+00:25:37,843 --> 00:25:40,878
+the ... the Framework,
+Radcliffe, Fitz...
+
+368
+00:25:40,914 --> 00:25:43,647
+We have to stop her.
+
+369
+00:25:43,682 --> 00:25:45,883
+Hey, I'm not gonna pretend
+to get all this,
+
+370
+00:25:45,919 --> 00:25:49,020
+- but I'm here to help.
+- You believe me?
+
+371
+00:25:49,055 --> 00:25:51,555
+- About another world?
+- Come on, girl.
+
+372
+00:25:51,590 --> 00:25:53,457
+That's way too crazy a story
+to make up.
+
+373
+00:25:53,492 --> 00:25:55,025
+Thank God.
+
+374
+00:25:55,060 --> 00:25:56,693
+But whatever we do,
+we need to do it fast.
+
+375
+00:25:56,729 --> 00:25:58,880
+When I took those
+pictures, talk was they were
+
+376
+00:25:58,881 --> 00:26:01,031
+about a week out from
+finishing the project.
+
+377
+00:26:01,066 --> 00:26:04,668
+- And when was that?
+- About a week ago.
+
+378
+00:26:22,689 --> 00:26:26,290
+- The traitors escaped.
+- What?
+
+379
+00:26:26,325 --> 00:26:30,694
+<i>We believe
+they got out underground.</i>
+
+380
+00:26:30,729 --> 00:26:32,963
+We lost seven agents.
+
+381
+00:26:36,536 --> 00:26:40,070
+I don't care if you have to
+send 100 agents to their deaths.
+
+382
+00:26:44,243 --> 00:26:49,846
+They broke her spine.
+I want them dead!
+
+383
+00:26:49,882 --> 00:26:54,517
+Don't you snap at me, boy.
+
+384
+00:26:54,553 --> 00:26:58,221
+If I wanted you hysterical
+at every setback,
+
+385
+00:26:58,256 --> 00:27:02,477
+I would have left you
+with your mother.
+
+386
+00:27:06,431 --> 00:27:11,201
+- So, what now?
+- I have yet to turn over every stone.
+
+387
+00:27:11,236 --> 00:27:13,903
+Someone knows
+where they're going.
+
+388
+00:27:13,938 --> 00:27:15,938
+I'll find them.
+
+389
+00:27:19,577 --> 00:27:23,112
+You were right.
+
+390
+00:27:23,147 --> 00:27:25,778
+I can't show any weakness.
+
+391
+00:27:25,950 --> 00:27:28,718
+<i>Which means
+I can't tolerate failure...</i>
+
+392
+00:27:28,753 --> 00:27:31,553
+even from my own father.
+
+393
+00:27:40,297 --> 00:27:41,963
+Welcome to S.H.I.E.L.D..
+
+394
+00:27:41,998 --> 00:27:44,733
+So the secret base is...
+the base.
+
+395
+00:27:44,768 --> 00:27:47,102
+Probably should've guessed that.
+
+396
+00:27:47,137 --> 00:27:49,605
+Been looking for this place
+for years.
+
+397
+00:27:49,640 --> 00:27:52,140
+- I got to go find my little girl.
+- Thanks for your help.
+
+398
+00:27:52,375 --> 00:27:54,709
+Thank God you're all right.
+
+399
+00:27:56,079 --> 00:27:57,812
+We've been combing the streets
+looking for you.
+
+400
+00:27:57,848 --> 00:27:59,781
+I can take care of myself.
+
+401
+00:27:59,816 --> 00:28:01,750
+Let's go take a look
+at that body-cam footage.
+
+402
+00:28:01,785 --> 00:28:03,017
+Could really help the cause.
+
+403
+00:28:07,290 --> 00:28:09,815
+- I'm gonna go talk to Simmons ...
+- She and, uh,
+
+404
+00:28:09,850 --> 00:28:11,792
+Agent Triplett are on a ...
+a recon mission.
+
+405
+00:28:11,827 --> 00:28:13,994
+- Trip?
+- Mm-hmm.
+
+406
+00:28:15,164 --> 00:28:17,799
+That's the best news
+I've heard in weeks.
+
+407
+00:28:17,834 --> 00:28:20,968
+- What'd you need to talk to her about?
+- It's not exactly...
+
+408
+00:28:21,003 --> 00:28:22,403
+She told me
+about the other world.
+
+409
+00:28:24,106 --> 00:28:28,108
+Ah.
+Right.
+
+410
+00:28:28,144 --> 00:28:30,244
+Is that what you believe?
+
+411
+00:28:32,948 --> 00:28:35,783
+Yeah.
+
+412
+00:28:37,853 --> 00:28:40,988
+<i>And I need you to trust me.</i>
+
+413
+00:28:42,056 --> 00:28:44,324
+I know a way
+for us to get back home.
+
+414
+00:28:46,027 --> 00:28:47,860
+By "us," you don't mean me.
+
+415
+00:28:52,668 --> 00:28:56,135
+I guess I was holding out hope
+that Simmons was wrong...
+
+416
+00:28:56,171 --> 00:28:58,171
+and that you'd still be...
+
+417
+00:28:59,507 --> 00:29:01,540
+...the girl I knew.
+
+418
+00:29:04,179 --> 00:29:07,146
+I'm glad you're safe, Daisy.
+
+419
+00:29:37,243 --> 00:29:39,510
+Where are the traitors going?
+
+420
+00:29:41,748 --> 00:29:46,417
+Why would Agent May
+betray Hydra for Skye?
+
+421
+00:29:48,921 --> 00:29:52,690
+- Why help the Inhuman escape?
+- Agent May...
+
+422
+00:29:52,726 --> 00:29:55,192
+So that's who I heard
+through the vent.
+
+423
+00:29:55,228 --> 00:29:56,793
+What are they planning?
+
+424
+00:29:58,231 --> 00:30:00,865
+Clearly, I wasn't in on any plan,
+
+425
+00:30:00,900 --> 00:30:03,067
+or I wouldn't still be in
+this bloody cell.
+
+426
+00:30:03,102 --> 00:30:06,403
+Do you think
+I don't know who you are?
+
+427
+00:30:06,438 --> 00:30:09,073
+Where you're from?
+
+428
+00:30:10,141 --> 00:30:15,245
+You come from that other
+world, just like them.
+
+429
+00:30:15,280 --> 00:30:17,280
+You're just as tainted.
+
+430
+00:30:17,315 --> 00:30:22,085
+You want to talk about that
+"other world," as you call it?
+
+431
+00:30:22,120 --> 00:30:25,054
+It's the real world.
+
+432
+00:30:25,090 --> 00:30:29,058
+Here, you're just a...
+snippet of code
+
+433
+00:30:29,094 --> 00:30:34,264
+that Aida changed slightly
+so you'd stick around for Fitz.
+
+434
+00:30:34,299 --> 00:30:38,268
+You may be part
+of his life here, but there...
+
+435
+00:30:38,303 --> 00:30:40,136
+Alistair Fitz is so thick,
+
+436
+00:30:40,171 --> 00:30:43,272
+he doesn't recognize
+his own son's genius.
+
+437
+00:30:43,307 --> 00:30:46,241
+He's a pathetic drunk.
+
+438
+00:30:46,277 --> 00:30:49,111
+Even here,
+you're nothing without him.
+
+439
+00:30:49,146 --> 00:30:53,248
+So do what you will.
+I've got nothing left to give.
+
+440
+00:30:53,284 --> 00:30:56,886
+You'll be a disappointment
+to your son yet again.
+
+441
+00:31:01,658 --> 00:31:07,296
+You know nothing ...
+about me or my son.
+
+442
+00:31:34,357 --> 00:31:36,424
+Getting this footage out
+isn't enough
+
+443
+00:31:36,459 --> 00:31:38,659
+to make up for what I did
+in Hydra, but...
+
+444
+00:31:38,694 --> 00:31:40,461
+it's a start.
+
+445
+00:31:43,333 --> 00:31:45,299
+Changing people's hearts
+and minds is great.
+
+446
+00:31:45,335 --> 00:31:49,767
+But I know a way
+to destroy Hydra for good.
+
+447
+00:31:49,805 --> 00:31:51,371
+Remember the place Simmons
+and I were trying to find?
+
+448
+00:31:51,406 --> 00:31:54,207
+Radcliffe told me where to go,
+how to find it.
+
+449
+00:31:54,242 --> 00:31:57,043
+- The way out of... this?
+- Yes, yes.
+
+450
+00:31:57,079 --> 00:32:00,481
+If we can get there,
+all of our problems go away.
+
+451
+00:32:00,516 --> 00:32:03,617
+We just ... We need
+all the help we can get.
+
+452
+00:32:03,652 --> 00:32:05,352
+I don't know what you mean.
+
+453
+00:32:05,387 --> 00:32:07,020
+There's no magic bullet
+against Hydra.
+
+454
+00:32:07,055 --> 00:32:10,390
+Yeah. This footage
+is as close as it comes.
+
+455
+00:32:10,425 --> 00:32:13,360
+- I mean, people will finally wake up.
+- You don't understand.
+
+456
+00:32:13,395 --> 00:32:15,228
+None of this will matter
+in the long run.
+
+457
+00:32:15,263 --> 00:32:16,229
+It's ... It's...
+
+458
+00:32:20,235 --> 00:32:25,337
+Coulson, this is the only chance
+to actually wake people up.
+
+459
+00:32:25,373 --> 00:32:28,307
+Maybe the only way
+to solve our problem
+
+460
+00:32:28,342 --> 00:32:31,744
+- is to solve their problem.
+- What does that mean?
+
+461
+00:32:31,779 --> 00:32:34,947
+Getting to Radcliffe's coordinates
+right now is next to impossible.
+
+462
+00:32:34,983 --> 00:32:37,850
+We need a way
+to divide Hydra's forces.
+
+463
+00:32:38,086 --> 00:32:40,052
+To save ourselves...
+
+464
+00:32:40,087 --> 00:32:43,122
+we need to save the world.
+
+465
+00:32:44,392 --> 00:32:46,591
+<i>That's very kind of you, Mr. Bakshi,</i>
+
+466
+00:32:46,627 --> 00:32:48,227
+<i>but I couldn't possibly impose ...</i>
+
+467
+00:32:48,262 --> 00:32:51,930
+I'm just saying, if you need to
+shop for furniture, I'll take you.
+
+468
+00:32:51,965 --> 00:32:55,393
+I know just the place.
+
+469
+00:33:08,916 --> 00:33:12,583
+Heard you were looking
+for some enemies of the state.
+
+470
+00:33:18,348 --> 00:33:21,416
+Stay quiet
+and we won't have a problem.
+
+471
+00:33:22,852 --> 00:33:26,187
+May and Coulson
+are getting everything set.
+
+472
+00:33:26,223 --> 00:33:28,523
+We're good to go out here.
+No one's putting up a fight.
+
+473
+00:33:28,558 --> 00:33:29,790
+Yes, but we will.
+
+474
+00:33:29,826 --> 00:33:32,559
+If you think you can force me,
+Sunil Bakshi,
+
+475
+00:33:32,595 --> 00:33:36,363
+to go on air and slander Hydra,
+then you're delusional.
+
+476
+00:33:36,398 --> 00:33:39,166
+<i>I am the most trusted voice
+in journalism ...</i>
+
+477
+00:33:41,904 --> 00:33:44,638
+Just, uh, put it in
+the teleprompter, then.
+
+478
+00:33:44,673 --> 00:33:46,506
+We don't need you
+to say a damn thing.
+
+479
+00:33:46,542 --> 00:33:49,142
+The facts will speak for themselves.
+
+480
+00:34:23,708 --> 00:34:26,008
+It's done, Ophelia.
+
+481
+00:34:28,446 --> 00:34:31,414
+I've completed the design.
+
+482
+00:34:32,484 --> 00:34:34,783
+You won't have to live like this
+for much longer.
+
+483
+00:34:38,489 --> 00:34:42,024
+I had my doubts about the
+project, but I finally see it.
+
+484
+00:34:42,059 --> 00:34:45,360
+Your new body will be stronger.
+
+485
+00:34:45,395 --> 00:34:47,529
+That's who
+you were meant to be.
+
+486
+00:34:51,735 --> 00:34:54,469
+I just have one request.
+
+487
+00:34:54,505 --> 00:34:57,405
+Take me with you.
+
+488
+00:34:58,842 --> 00:35:02,744
+I hoped you'd say that.
+
+489
+00:35:06,950 --> 00:35:10,484
+What? Do I have
+something in my teeth?
+
+490
+00:35:10,520 --> 00:35:14,889
+No, it's just, I feel like
+we've, uh... done this before.
+
+491
+00:35:14,924 --> 00:35:16,924
+<i>DéjÃ  vu?
+Happens to me all the time.</i>
+
+492
+00:35:16,960 --> 00:35:18,993
+I like to think it means
+I'm on the right track.
+
+493
+00:35:19,029 --> 00:35:21,162
+You might be on to something.
+
+494
+00:35:21,197 --> 00:35:24,231
+Or it's just a coping mechanism.
+
+495
+00:35:24,267 --> 00:35:26,600
+Not gonna lie,
+I'm a little nervous.
+
+496
+00:35:26,636 --> 00:35:29,102
+I've never done
+anything like this.
+
+497
+00:35:29,138 --> 00:35:31,672
+Just tell the truth.
+You'll be fine.
+
+498
+00:35:35,311 --> 00:35:37,344
+There's no sign
+that Hydra's aware of us yet.
+
+499
+00:35:37,380 --> 00:35:39,913
+That'll change as soon
+as we start broadcasting.
+
+500
+00:35:39,948 --> 00:35:41,447
+I'm trying to lock the system,
+
+501
+00:35:41,483 --> 00:35:43,750
+make it impossible
+for Hydra to cut the feed,
+
+502
+00:35:43,786 --> 00:35:44,918
+but it's not working.
+
+503
+00:35:47,254 --> 00:35:49,155
+We're just gonna have to
+flip the switch
+
+504
+00:35:49,190 --> 00:35:50,322
+and hope for the best.
+
+505
+00:35:50,357 --> 00:35:54,459
+- We can do better than that.
+- What do you mean?
+
+506
+00:35:54,495 --> 00:36:00,332
+I'll keep the signal going,
+hold the fort as long as I can.
+
+507
+00:36:00,367 --> 00:36:03,035
+No, Ward, you ... you don't
+have to do that. That's ...
+
+508
+00:36:03,071 --> 00:36:05,504
+I know I'm not going with you
+when you leave,
+
+509
+00:36:05,539 --> 00:36:08,039
+but I can still help out
+from this side.
+
+510
+00:36:16,584 --> 00:36:18,983
+I would hate for you to think
+that I am anything like
+
+511
+00:36:19,019 --> 00:36:21,419
+the Grant Ward
+you knew over there.
+
+512
+00:36:22,488 --> 00:36:24,956
+Simmons said he was
+a real son of a bitch.
+
+513
+00:36:24,991 --> 00:36:27,658
+Guessing things didn't end well.
+
+514
+00:36:27,694 --> 00:36:32,063
+- He get locked up?
+- Uh...
+
+515
+00:36:32,099 --> 00:36:35,767
+Ah.
+The other thing.
+
+516
+00:36:36,769 --> 00:36:40,671
+- Ward, I don't know what to say.
+- It's okay.
+
+517
+00:36:40,707 --> 00:36:43,374
+No need to explain.
+
+518
+00:36:43,409 --> 00:36:45,643
+There's one thing I need to know.
+
+519
+00:36:45,678 --> 00:36:48,812
+After you're gone...
+
+520
+00:36:48,848 --> 00:36:52,683
+do I get my Skye back?
+
+521
+00:36:55,387 --> 00:36:59,156
+Honestly, I don't know.
+
+522
+00:37:03,062 --> 00:37:05,896
+Although she is Hydra, so...
+
+523
+00:37:05,931 --> 00:37:09,099
+Well, every relationship
+has its ups and downs.
+
+524
+00:37:11,370 --> 00:37:13,536
+We'll get through it.
+
+525
+00:37:17,576 --> 00:37:21,311
+For what it's worth, I didn't...
+
+526
+00:37:23,382 --> 00:37:30,186
+I didn't totally understand him...
+until I met you.
+
+527
+00:37:31,256 --> 00:37:33,522
+So I guess...
+
+528
+00:37:33,557 --> 00:37:38,494
+I guess there was some good
+in him all along.
+
+529
+00:37:39,563 --> 00:37:44,032
+And I hope
+that Skye comes back to you.
+
+530
+00:37:47,605 --> 00:37:48,904
+Leo.
+
+531
+00:37:50,675 --> 00:37:51,940
+What happened?
+
+532
+00:37:51,975 --> 00:37:55,277
+Oh, just a little chat
+with Dr. Radcliffe.
+
+533
+00:37:55,313 --> 00:37:58,280
+- Did he talk?
+- Not yet.
+
+534
+00:37:58,316 --> 00:38:01,649
+I told you that I'd no longer
+tolerate failure.
+
+535
+00:38:01,685 --> 00:38:03,451
+No, but he did slip up.
+
+536
+00:38:03,486 --> 00:38:07,889
+He mentioned he heard something
+through the air vent, so...
+
+537
+00:38:09,693 --> 00:38:11,793
+Proof they were conspiring.
+
+538
+00:38:11,829 --> 00:38:13,962
+We just have to
+get the truth out of him.
+
+539
+00:38:13,997 --> 00:38:16,864
+Only problem is,
+the man's prepared to die.
+
+540
+00:38:18,501 --> 00:38:21,902
+Well, then we give him
+a reason to live.
+
+541
+00:38:25,108 --> 00:38:30,511
+- Well, that's that.
+- Let's get out of here.
+
+542
+00:38:34,783 --> 00:38:37,351
+The Patriot would've been proud
+of what we did today.
+
+543
+00:38:53,735 --> 00:38:57,871
+- Good luck.
+- You, too.
+
+544
+00:39:16,574 --> 00:39:19,509
+<i>Good evening.</i>
+
+545
+00:39:19,545 --> 00:39:20,510
+<i>As you all know,</i>
+
+546
+00:39:20,546 --> 00:39:23,079
+<i>a Hydra facility
+was destroyed yesterday.</i>
+
+547
+00:39:23,114 --> 00:39:26,515
+<i>Hydra told you that it was
+an act of terrorism.</i>
+
+548
+00:39:26,551 --> 00:39:30,086
+<i>They told you an Inhuman named
+the Patriot murdered civilians.</i>
+
+549
+00:39:30,121 --> 00:39:32,021
+<i>But what they told you was a lie.</i>
+
+550
+00:39:32,057 --> 00:39:34,557
+<i>We're gonna show you
+what really happened.</i>
+
+551
+00:39:34,592 --> 00:39:37,226
+<i>This footage
+was taken from the body-cam</i>
+
+552
+00:39:37,262 --> 00:39:38,694
+<i>of a high-level Hydra operative.</i>
+
+553
+00:39:38,729 --> 00:39:41,229
+<i>Hydra used
+this Enlightenment Center</i>
+
+554
+00:39:41,265 --> 00:39:43,599
+<i>to brainwash anyone
+who dared to question them.</i>
+
+555
+00:39:43,634 --> 00:39:46,101
+<i>Jeffrey Mace saved these people,</i>
+
+556
+00:39:46,136 --> 00:39:49,237
+<i>but Hydra was willing to kill
+them just to maintain their lie.</i>
+
+557
+00:39:49,273 --> 00:39:52,741
+<i>Once you see this footage,
+the truth is undeniable.</i>
+
+558
+00:39:52,777 --> 00:39:54,909
+<i>Hydra doesn't think
+we're smart enough to know</i>
+
+559
+00:39:54,945 --> 00:39:57,912
+<i>when we're being fed
+alternative facts ...</i>
+
+560
+00:39:57,948 --> 00:40:00,949
+<i>to keep us afraid,
+to keep them in power.</i>
+
+561
+00:40:00,985 --> 00:40:04,719
+<i>Remember, there are more of us
+than there are of them.</i>
+
+562
+00:40:04,754 --> 00:40:08,290
+<i>And now that we know the truth,
+we have a choice to make.</i>
+
+563
+00:40:08,325 --> 00:40:11,158
+<i>We all have the opportunity
+to be patriots.</i>
+
+564
+00:40:11,194 --> 00:40:12,994
+<i>Will you take a stand?</i>
+
+565
+00:40:13,029 --> 00:40:15,597
+<i>Are you going to
+hold them accountable?</i>
+
+566
+00:40:15,632 --> 00:40:17,482
+<i>Throughout history...</i>
+
+567
+00:40:17,483 --> 00:40:19,576
+<i>you've seen empires rise and fall...</i>
+
+568
+00:40:19,611 --> 00:40:21,788
+There are people outside.
+
+569
+00:40:27,943 --> 00:40:31,245
+No. They're not Hydra.
+
+570
+00:40:31,280 --> 00:40:33,893
+I think they're here
+to help us fight.
+
+571
+00:40:34,217 --> 00:40:36,984
+<i>A wise man once told me
+that a person can do anything</i>
+
+572
+00:40:37,020 --> 00:40:39,286
+<i>once they realize they're
+a part of something bigger.</i>
+
+573
+00:40:39,322 --> 00:40:41,822
+<i>It's taken me a while
+to understand that.</i>
+
+574
+00:40:41,857 --> 00:40:44,157
+<i>For years,
+I was just a face in the crowd,</i>
+
+575
+00:40:44,192 --> 00:40:47,160
+<i>a history teacher
+who spread Hydra's lies.</i>
+
+576
+00:40:47,195 --> 00:40:52,165
+<i>They seemed too imposing
+for any one person to fight.</i>
+
+577
+00:40:52,200 --> 00:40:53,600
+<i>But now...</i>
+
+578
+00:40:53,786 --> 00:40:56,153
+<i>I'm choosing to stand up,</i>
+
+579
+00:40:56,188 --> 00:40:59,522
+<i>to become a part
+of something bigger.</i>
+
+580
+00:40:59,658 --> 00:41:02,925
+<i>I really do believe that together,</i>
+
+581
+00:41:02,960 --> 00:41:05,428
+<i>we can accomplish anything.</i>
+
+582
+00:41:05,463 --> 00:41:07,330
+<i>Because the truth is...</i>
+
+583
+00:41:09,734 --> 00:41:12,935
+<i>...I'm not just a history teacher.</i>
+
+584
+00:41:12,970 --> 00:41:14,337
+<i>My name...</i>
+
+585
+00:41:14,372 --> 00:41:16,339
+<i>is Phil Coulson...</i>
+
+586
+00:41:16,374 --> 00:41:19,474
+<i>and I'm an Agent of S.H.I.E.L.D.</i>
+
+587
+00:41:20,517 --> 00:41:23,261
+<i>We'll return in a moment.</i>
+
+588
+00:41:37,441 --> 00:41:39,642
+Not the same.
+
+589
+00:41:40,879 --> 00:41:43,312
+I've uploaded the final
+specifications for the machine.
+
+590
+00:41:43,347 --> 00:41:48,160
+And once it's finished, your
+restrictions will be... lifted?
+
+591
+00:41:49,019 --> 00:41:52,421
+- Yes.
+- And mine, as well?
+
+592
+00:41:52,456 --> 00:41:56,413
+- You have my word.
+- Excellent.
+
+593
+00:41:57,006 --> 00:42:00,663
+I am eager to put a knife
+through Agent Coulson's throat.
+
+594
+00:42:00,698 --> 00:42:03,231
+And speaking of S.H.I.E.L.D....
+
+595
+00:42:05,602 --> 00:42:10,172
+we have located the two agents
+threatening the Framework.
+
+596
+00:42:10,207 --> 00:42:13,208
+They are aboard a S.H.I.E.L.D. jet.
+
+597
+00:42:13,243 --> 00:42:19,756
+Once we get a lock on it,
+my men have orders to shoot it down.

@@ -1,0 +1,3677 @@
+1
+00:00:01,120 --> 00:00:03,380
+Previously on Marvel's
+"Agents of S.H.I.E.L.D."...
+
+2
+00:00:03,380 --> 00:00:04,460
+I have orders
+to kill him.
+
+3
+00:00:04,460 --> 00:00:06,710
+Put the gun down now!
+That's an order.
+
+4
+00:00:06,710 --> 00:00:09,210
+Coulson:
+The kid we let live in 1931
+
+5
+00:00:09,210 --> 00:00:12,670
+had come back to haunt us
+in 1955.
+
+6
+00:00:12,670 --> 00:00:16,210
+I think S.H.I.E.L.D.
+has been infiltrated by Hydra.
+
+7
+00:00:16,210 --> 00:00:18,210
+Say hello to Howard.
+
+8
+00:00:18,210 --> 00:00:20,580
+Coulson: You were shot
+after delivering that gadget.
+
+9
+00:00:20,580 --> 00:00:22,420
+I'm not dead.
+
+10
+00:00:22,420 --> 00:00:23,790
+We didn't change history.
+We just...
+
+11
+00:00:23,790 --> 00:00:25,330
+faked your death.
+
+12
+00:00:27,420 --> 00:00:28,710
+Job is done.
+
+13
+00:00:28,710 --> 00:00:30,000
+No more prying eyes.
+
+14
+00:00:30,000 --> 00:00:32,210
+You're alive, but to anyone
+not on this plane,
+
+15
+00:00:32,210 --> 00:00:33,620
+you were killed
+at that hotel.
+
+16
+00:00:33,620 --> 00:00:35,380
+Here we go.
+
+17
+00:00:37,210 --> 00:00:39,960
+Let me guess --
+we're not in 1955 anymore.
+
+18
+00:00:39,960 --> 00:00:41,170
+Nope.
+
+19
+00:00:41,170 --> 00:00:43,750
+I have been left behind
+to help you.
+
+20
+00:00:43,750 --> 00:00:46,330
+S.H.I.E.L.D. will destroy
+all you have built.
+
+21
+00:00:46,330 --> 00:00:48,210
+It is time
+to prevent that.
+How?
+
+22
+00:00:48,210 --> 00:00:50,960
+By doing exactly
+what I say.
+
+23
+00:01:02,920 --> 00:01:07,710
+Marvel --
+"Agents of S.H.I.E.L.D."
+
+24
+00:01:07,710 --> 00:01:10,830
+Starring...
+
+25
+00:01:10,830 --> 00:01:12,000
+Clark Gregg...
+
+26
+00:01:14,000 --> 00:01:15,170
+...Ming-Na Wen...
+
+27
+00:01:17,500 --> 00:01:18,460
+...Chloe Bennet...
+
+28
+00:01:20,920 --> 00:01:22,210
+...Elizabeth Henstridge...
+
+29
+00:01:24,380 --> 00:01:26,120
+...Henry Simmons...
+
+30
+00:01:27,960 --> 00:01:29,830
+...Natalia Cordova-Buckley...
+
+31
+00:01:31,670 --> 00:01:33,420
+...Jeff Ward.
+
+32
+00:01:33,420 --> 00:01:36,290
+Tonight's episode --
+"A Trout in the Milk."
+
+33
+00:01:51,040 --> 00:01:53,830
+Now, this is the New York City
+I remember.
+
+34
+00:01:53,830 --> 00:01:58,170
+The honking,
+the smell of hot dog water.
+
+35
+00:01:58,170 --> 00:01:59,460
+And these
+are the clothes
+
+36
+00:01:59,460 --> 00:02:01,540
+the grown-ups wore
+when we were kids,
+
+37
+00:02:01,540 --> 00:02:03,960
+am I right?
+
+38
+00:02:03,960 --> 00:02:06,540
+Still not gonna give me
+anything, huh?
+
+39
+00:02:06,540 --> 00:02:09,210
+Even copping attitude
+would be a warm relief.
+
+40
+00:02:09,210 --> 00:02:10,540
+Hard to care about
+where we stand
+
+41
+00:02:10,540 --> 00:02:12,170
+when the only emotions
+I have
+
+42
+00:02:12,170 --> 00:02:14,040
+are the ones
+other people pass to me.
+
+43
+00:02:14,040 --> 00:02:15,290
+Oh!
+
+44
+00:02:15,290 --> 00:02:16,460
+Like this guy here,
+
+45
+00:02:16,460 --> 00:02:18,750
+who's feeling ticked off
+and impatient!
+
+46
+00:02:22,040 --> 00:02:23,420
+Well, that's good
+that you're learning
+
+47
+00:02:23,420 --> 00:02:24,920
+to label
+and communicate them.
+
+48
+00:02:24,920 --> 00:02:26,960
+That's good.
+Very healthy.
+
+49
+00:02:26,960 --> 00:02:28,920
+Now that feeling's
+extended to you.
+
+50
+00:02:40,710 --> 00:02:42,670
+Coulson:
+Hey, looking sharp.
+
+51
+00:02:42,670 --> 00:02:44,080
+Thanks.
+
+52
+00:02:44,080 --> 00:02:45,460
+Where's Agent Sousa?
+
+53
+00:02:45,460 --> 00:02:47,120
+He's still inside,
+picking out his threads.
+
+54
+00:02:47,120 --> 00:02:49,040
+How's he handling
+the transition?
+
+55
+00:02:49,040 --> 00:02:51,710
+Honestly, the fact that
+he's not projectile
+vomiting from the shock
+
+56
+00:02:51,710 --> 00:02:52,750
+is a miracle.
+
+57
+00:02:55,080 --> 00:02:57,540
+What happened
+to blending in?
+
+58
+00:02:57,540 --> 00:02:59,420
+I just don't understand
+the functional appeal
+
+59
+00:02:59,420 --> 00:03:00,750
+of those...
+
+60
+00:03:00,750 --> 00:03:02,960
+elephant...pants.
+
+61
+00:03:02,960 --> 00:03:05,000
+You mean
+the bell-bottoms?
+Sure.
+
+62
+00:03:05,000 --> 00:03:06,380
+How do people
+in your time
+
+63
+00:03:06,380 --> 00:03:08,960
+function with all the extra
+fabric around their feet?
+
+64
+00:03:08,960 --> 00:03:10,380
+I got news for you.
+
+65
+00:03:10,380 --> 00:03:11,830
+This isn't actually
+our time period.
+
+66
+00:03:11,830 --> 00:03:13,210
+Well, fortunately,
+
+67
+00:03:13,210 --> 00:03:14,540
+there's unfashionable squares
+in every decade,
+
+68
+00:03:14,540 --> 00:03:16,420
+so you are...set.
+
+69
+00:03:18,920 --> 00:03:21,380
+And nobody seems
+to look you in the eye now.
+
+70
+00:03:21,380 --> 00:03:24,120
+Hmm. Wait 'til they all
+get cellphones.
+
+71
+00:03:24,120 --> 00:03:25,580
+So, I was thinking,
+
+72
+00:03:25,580 --> 00:03:28,170
+how do you guys know
+I was supposed to die in 1955?
+
+73
+00:03:28,170 --> 00:03:29,620
+Coulson:
+It's in the history books.
+
+74
+00:03:29,620 --> 00:03:30,920
+Yeah, but --
+
+75
+00:03:30,920 --> 00:03:33,120
+but what if you always
+plucked me out of time?
+
+76
+00:03:33,120 --> 00:03:34,580
+Does that mean
+I always survive?
+
+77
+00:03:34,580 --> 00:03:36,330
+And if we end up
+in your present,
+
+78
+00:03:36,330 --> 00:03:38,290
+will we even be
+in the same timeline?
+
+79
+00:03:38,290 --> 00:03:40,330
+I'd stop thinking about it.
+Your brains will spill out.
+
+80
+00:03:40,330 --> 00:03:42,170
+Simmons can explain --
+sort of --
+
+81
+00:03:42,170 --> 00:03:44,040
+but maybe you'd feel
+more comfortable
+
+82
+00:03:44,040 --> 00:03:45,380
+staying back
+on Zephyr One.
+
+83
+00:03:45,380 --> 00:03:46,580
+No.
+No, no, no.
+
+84
+00:03:46,580 --> 00:03:48,460
+I'm here.
+No going back.
+
+85
+00:03:48,460 --> 00:03:52,290
+Might as well dive in
+and embrace the 1970s.
+
+86
+00:03:52,290 --> 00:03:54,620
+♪ Freaky deak,
+freaky deak ♪
+
+87
+00:03:57,210 --> 00:03:58,620
+Starting now.
+
+88
+00:04:00,420 --> 00:04:03,040
+I can't believe this old hideout
+is still running.
+
+89
+00:04:03,040 --> 00:04:04,920
+Did you ever stop by
+back in the day?
+
+90
+00:04:04,920 --> 00:04:06,330
+Once or twice.
+
+91
+00:04:06,330 --> 00:04:07,960
+Only the top brass
+knew about it.
+
+92
+00:04:07,960 --> 00:04:09,670
+Good place to lie low.
+
+93
+00:04:09,670 --> 00:04:10,750
+Oh, yeah?
+
+94
+00:04:10,750 --> 00:04:12,540
+I wish I could've seen it
+back then.
+
+95
+00:04:12,540 --> 00:04:14,710
+I heard Dooley
+had a reserved booth
+
+96
+00:04:14,710 --> 00:04:16,420
+with one of those plaque things
+next to it --
+
+97
+00:04:16,420 --> 00:04:19,380
+Okay, Dad, let's not
+keep Enoch waiting any longer.
+
+98
+00:04:19,380 --> 00:04:21,500
+He's been chilling
+for like four decades.
+
+99
+00:04:47,670 --> 00:04:50,960
+♪ Put your feet to the sole,
+my friends ♪
+
+100
+00:04:50,960 --> 00:04:54,290
+♪ And remember
+those hobnail boots ♪
+
+101
+00:04:54,290 --> 00:04:57,170
+♪ Jump around in the mud again ♪
+So much for lying low.
+
+102
+00:04:57,170 --> 00:04:58,750
+I wonder what all this
+is about.
+
+103
+00:04:58,750 --> 00:05:00,330
+♪ Ain't it fine
+gettin' back to the roots ♪
+
+104
+00:05:00,330 --> 00:05:02,040
+Maybe Enoch will know
+what's going on.
+
+105
+00:05:02,040 --> 00:05:04,330
+♪ Take a good walk
+in the country ♪
+
+106
+00:05:04,330 --> 00:05:07,380
+♪ Where there ain't
+no bricks or steel ♪
+
+107
+00:05:07,380 --> 00:05:08,500
+♪ Take a good walk... ♪
+
+108
+00:05:23,250 --> 00:05:24,620
+Sometimes
+you punch the bag,
+
+109
+00:05:24,620 --> 00:05:28,170
+sometimes the bag punches you,
+am I right?
+
+110
+00:05:28,170 --> 00:05:29,460
+I get that Mack wants me to do
+
+111
+00:05:29,460 --> 00:05:31,460
+combat training
+before I return to the field,
+
+112
+00:05:31,460 --> 00:05:34,120
+but seriously, I got kidnapped
+by a Hydra boss one time.
+
+113
+00:05:34,120 --> 00:05:36,380
+I don't think Freddy will be
+bothering you anymore,
+
+114
+00:05:36,380 --> 00:05:38,920
+considering his funeral
+was three years ago.
+
+115
+00:05:38,920 --> 00:05:40,580
+Good riddance.
+
+116
+00:05:40,580 --> 00:05:42,290
+Not that I was...
+
+117
+00:05:42,290 --> 00:05:44,580
+rooting for his death,
+but kinda.
+
+118
+00:05:47,170 --> 00:05:48,580
+Did you hear anything
+from Bobo?
+
+119
+00:05:52,460 --> 00:05:53,580
+Bobo...
+
+120
+00:05:53,580 --> 00:05:55,790
+or grandpappy,
+
+121
+00:05:55,790 --> 00:05:57,210
+whatever you want
+to call him.
+
+122
+00:05:57,210 --> 00:05:59,750
+Oh, Fitz.
+No, I haven't heard.
+
+123
+00:05:59,750 --> 00:06:02,250
+But, um, even if I had,
+I couldn't disclose --
+
+124
+00:06:02,250 --> 00:06:03,620
+Right,
+because the Chronicoms
+
+125
+00:06:03,620 --> 00:06:05,460
+will probe our brains
+and blah, blah, blah,
+
+126
+00:06:05,460 --> 00:06:08,040
+and it's very dangerous,
+no one can know -- I get it.
+
+127
+00:06:08,040 --> 00:06:09,670
+We'll be reunited soon.
+
+128
+00:06:09,670 --> 00:06:11,290
+Well, I hope so.
+
+129
+00:06:11,290 --> 00:06:13,000
+Because if you and Fitz
+don't...
+
+130
+00:06:15,960 --> 00:06:18,250
+bump lemons...
+so to speak...
+
+131
+00:06:21,670 --> 00:06:23,380
+You know, my mom
+is never going to exist,
+
+132
+00:06:23,380 --> 00:06:25,830
+and then
+I won't be born...
+
+133
+00:06:25,830 --> 00:06:27,420
+again.
+
+134
+00:06:27,420 --> 00:06:29,580
+I think.
+
+135
+00:06:29,580 --> 00:06:32,380
+But, honestly, I've made
+so many mistakes in my life,
+
+136
+00:06:32,380 --> 00:06:34,380
+I wouldn't mind a chance
+at a little do-over.
+
+137
+00:06:34,380 --> 00:06:36,920
+Wouldn't it be easier
+to prevent the mistakes
+
+138
+00:06:36,920 --> 00:06:38,920
+through, say,
+preparation?
+
+139
+00:06:43,250 --> 00:06:44,420
+Taking the hint.
+
+140
+00:06:44,420 --> 00:06:45,880
+Letting you
+get back to work.
+
+141
+00:06:47,250 --> 00:06:48,670
+Bye, Nana.
+
+142
+00:07:30,790 --> 00:07:33,330
+Looks like
+it always did.
+
+143
+00:07:33,330 --> 00:07:35,790
+A good place
+to hole up.
+
+144
+00:07:35,790 --> 00:07:37,960
+Any year, right?
+
+145
+00:07:37,960 --> 00:07:39,580
+Happy now?
+
+146
+00:07:39,580 --> 00:07:41,210
+Not yet.
+
+147
+00:07:41,210 --> 00:07:42,420
+History says S.H.I.E.L.D.
+
+148
+00:07:42,420 --> 00:07:45,210
+abandoned this place
+in '72, but --
+
+149
+00:07:45,210 --> 00:07:47,210
+You had to see it
+for yourself.
+
+150
+00:07:47,210 --> 00:07:49,790
+Yeah.
+
+151
+00:07:49,790 --> 00:07:53,540
+I like the simple pleasures
+in life --
+
+152
+00:07:53,540 --> 00:07:55,790
+a preserved timeline,
+
+153
+00:07:55,790 --> 00:07:58,120
+an empty base,
+and good company.
+
+154
+00:08:01,250 --> 00:08:03,500
+Recon isn't the only reason
+why we're here.
+
+155
+00:08:05,790 --> 00:08:07,290
+You're for real?
+Yeah.
+
+156
+00:08:07,290 --> 00:08:09,830
+I'm for real.
+
+157
+00:08:09,830 --> 00:08:11,460
+We left the plane alone.
+
+158
+00:08:11,460 --> 00:08:14,460
+In, uh -- In my book,
+
+159
+00:08:14,460 --> 00:08:17,920
+that constitutes
+as a date night.
+
+160
+00:08:17,920 --> 00:08:21,250
+I was wondering why
+you brought me here.
+
+161
+00:08:21,250 --> 00:08:23,750
+I'm hardly even fit
+for recon.
+
+162
+00:08:23,750 --> 00:08:26,120
+What if we run into
+complications, Mack?
+
+163
+00:08:26,120 --> 00:08:28,040
+You're damn fine
+at what you do,
+
+164
+00:08:28,040 --> 00:08:29,210
+with or without
+your powers.
+
+165
+00:08:29,210 --> 00:08:30,380
+They don't define you.
+
+166
+00:08:30,380 --> 00:08:32,830
+Then why do you
+call me Yo-Yo?
+
+167
+00:08:32,830 --> 00:08:34,500
+'Cause you always
+bounce back.
+
+168
+00:09:10,080 --> 00:09:12,000
+Something's different.
+
+169
+00:09:31,670 --> 00:09:33,290
+Ohh.
+Okay.
+
+170
+00:09:33,290 --> 00:09:35,920
+Glad you're
+enjoying yourself.
+
+171
+00:09:37,420 --> 00:09:39,250
+Any word on Enoch?
+
+172
+00:09:39,250 --> 00:09:42,210
+Oh, uh, negative.
+
+173
+00:09:42,210 --> 00:09:44,330
+Um, you know, I'm worried
+
+174
+00:09:44,330 --> 00:09:46,540
+that it's more serious
+than we think.
+
+175
+00:09:46,540 --> 00:09:48,710
+Also, I might be drunk.
+
+176
+00:09:48,710 --> 00:09:50,210
+Yeah.
+Hmm.
+
+177
+00:09:50,210 --> 00:09:51,330
+I think you might have
+discovered
+
+178
+00:09:51,330 --> 00:09:53,880
+a new form
+of Contact High.
+Hmm.
+
+179
+00:09:53,880 --> 00:09:55,380
+They're all
+three sheets to the wind.
+
+180
+00:09:56,830 --> 00:09:58,120
+I'm at least
+one sheet to the wind.
+
+181
+00:09:58,120 --> 00:09:59,330
+Give me a moment.
+
+182
+00:10:02,670 --> 00:10:05,170
+I talked to the staff,
+
+183
+00:10:05,170 --> 00:10:08,330
+and, uh, they haven't seen Enoch
+in at least...
+
+184
+00:10:08,330 --> 00:10:10,120
+over a year.
+
+185
+00:10:16,670 --> 00:10:17,710
+I'm better now.
+
+186
+00:10:20,460 --> 00:10:22,210
+Good to know S.H.I.E.L.D.
+is going strong.
+
+187
+00:10:22,210 --> 00:10:24,380
+Just wish I knew
+what they were celebrating.
+
+188
+00:10:24,380 --> 00:10:26,670
+Whatever it is, it seems
+to be centered on him.
+
+189
+00:10:30,830 --> 00:10:34,420
+No.
+Is that...
+
+190
+00:10:34,420 --> 00:10:36,250
+Little Ricky?
+
+191
+00:10:36,250 --> 00:10:39,420
+If by Little Ricky you mean
+General Rick Stoner, then yes.
+
+192
+00:10:39,420 --> 00:10:42,000
+He's top brass at S.H.I.E.L.D.
+You knew him?
+
+193
+00:10:42,000 --> 00:10:43,540
+Yeah.
+
+194
+00:10:43,540 --> 00:10:45,420
+I remember
+when he was an enlistee.
+
+195
+00:10:45,420 --> 00:10:47,830
+Poor kid couldn't tell
+a mag from a clip.
+
+196
+00:10:49,670 --> 00:10:51,920
+Alright, thank you for coming.
+Thank you.
+
+197
+00:10:51,920 --> 00:10:53,670
+Ladies and gentlemen,
+
+198
+00:10:53,670 --> 00:10:58,080
+I would like to thank all of you
+for being here today.
+
+199
+00:10:58,080 --> 00:11:01,290
+I know that you are all excited
+
+200
+00:11:01,290 --> 00:11:05,420
+to, uh, kick off S.H.I.E.L.D.'s
+next phase in global security.
+
+201
+00:11:05,420 --> 00:11:08,540
+So please welcome
+the man responsible,
+
+202
+00:11:08,540 --> 00:11:11,210
+my boss and our friend,
+
+203
+00:11:11,210 --> 00:11:12,670
+Wilfred Malick.
+
+204
+00:11:23,000 --> 00:11:24,540
+Freddy's still alive.
+
+205
+00:11:24,540 --> 00:11:25,880
+Thanks, General.
+
+206
+00:11:25,880 --> 00:11:27,500
+So good to be here.
+
+207
+00:11:27,500 --> 00:11:29,920
+I got my start
+working in this gin joint,
+
+208
+00:11:29,920 --> 00:11:32,000
+long before it was
+a S.H.I.E.L.D. asset.
+
+209
+00:11:32,000 --> 00:11:34,170
+Look how far
+we've come.
+
+210
+00:11:34,170 --> 00:11:37,080
+From hiding underground,
+keeping vigilant watch,
+
+211
+00:11:37,080 --> 00:11:39,210
+to having
+eyes in the sky,
+
+212
+00:11:39,210 --> 00:11:42,460
+ensuring
+the Earth's safety.
+
+213
+00:11:42,460 --> 00:11:46,580
+Using targeting satellites
+and pinpoint laser telemetry,
+
+214
+00:11:46,580 --> 00:11:49,170
+S.H.I.E.L.D. will now be able
+to neutralize hostiles
+
+215
+00:11:49,170 --> 00:11:52,670
+anywhere in the world
+before they pose a threat.
+
+216
+00:11:52,670 --> 00:11:54,080
+This sound familiar
+to you?
+
+217
+00:11:54,080 --> 00:11:55,580
+Yeah.
+
+218
+00:11:55,580 --> 00:11:58,120
+Sounds like Hydra's
+40 years ahead of schedule.
+
+219
+00:11:58,120 --> 00:11:59,540
+Malick:
+I present to you...
+
+220
+00:11:59,540 --> 00:12:01,420
+Project Insight.
+
+221
+00:12:17,790 --> 00:12:19,830
+So, these folks
+are secretly squids.
+
+222
+00:12:19,830 --> 00:12:22,250
+No, just a few
+at the top are Hydra.
+
+223
+00:12:22,250 --> 00:12:24,580
+Most are loyal S.H.I.E.L.D.,
+like Stoner.
+
+224
+00:12:24,580 --> 00:12:27,210
+Seems to me the joint is still
+pretty jazzed about Insight.
+
+225
+00:12:27,210 --> 00:12:29,170
+They think it'll keep
+the world safe.
+
+226
+00:12:29,170 --> 00:12:31,380
+Nobody figures
+it's a Hydra plot.
+
+227
+00:12:31,380 --> 00:12:34,290
+Same happened
+in my time.
+
+228
+00:12:34,290 --> 00:12:37,460
+So the past is doomed
+to repeat the present.
+
+229
+00:12:37,460 --> 00:12:39,420
+Any idea how Hydra
+got Insight so early?
+
+230
+00:12:39,420 --> 00:12:41,960
+I got a feeling
+it's the Chronicoms.
+
+231
+00:12:41,960 --> 00:12:43,880
+You sure, or is that just
+a trout in the milk?
+
+232
+00:12:43,880 --> 00:12:45,750
+♪ Now, I'm not claiming... ♪
+
+233
+00:12:45,750 --> 00:12:47,380
+Trout in the milk.
+
+234
+00:12:47,380 --> 00:12:48,710
+Is that --
+
+235
+00:12:48,710 --> 00:12:50,620
+Must be old-timey speak.
+
+236
+00:12:50,620 --> 00:12:52,420
+We call it
+circumstantial evidence,
+
+237
+00:12:52,420 --> 00:12:55,540
+so yes,
+but I like it.
+
+238
+00:12:55,540 --> 00:12:57,380
+The Chronicoms told me
+if I didn't take their deal,
+
+239
+00:12:57,380 --> 00:12:59,120
+they'd alter
+the timeline.
+
+240
+00:12:59,120 --> 00:13:03,080
+Keeping Malick alive past 1970
+must be the first thread.
+
+241
+00:13:03,080 --> 00:13:05,920
+You're saying the timeline
+is already broken.
+
+242
+00:13:05,920 --> 00:13:07,580
+So I died for nothing.
+
+243
+00:13:07,580 --> 00:13:08,790
+You look alive to me.
+
+244
+00:13:08,790 --> 00:13:10,250
+But maybe
+you should've left me.
+
+245
+00:13:10,250 --> 00:13:12,210
+I could've stopped Hydra
+back then.
+
+246
+00:13:12,210 --> 00:13:13,670
+No telling how
+that would've played out,
+
+247
+00:13:13,670 --> 00:13:16,750
+especially with
+the Chronicoms involved.
+
+248
+00:13:16,750 --> 00:13:18,080
+Looks like we have
+some work to do.
+
+249
+00:13:18,080 --> 00:13:19,420
+Let's make the rounds,
+
+250
+00:13:19,420 --> 00:13:21,080
+get some intel
+on Project Insight.
+
+251
+00:13:21,080 --> 00:13:23,080
+Keep an eye out
+for Enoch.
+
+252
+00:13:24,540 --> 00:13:26,670
+Oh,
+and one more thing.
+
+253
+00:13:26,670 --> 00:13:28,330
+Keep a low profile.
+
+254
+00:13:28,330 --> 00:13:30,330
+You're kind of famous
+among S.H.I.E.L.D. agents.
+
+255
+00:13:30,330 --> 00:13:32,000
+You get made,
+the jig is up.
+
+256
+00:13:32,000 --> 00:13:34,880
+Got it.
+I'll stay off the radar.
+
+257
+00:13:34,880 --> 00:13:36,670
+Is that a thing?
+Off the radar?
+
+258
+00:13:36,670 --> 00:13:37,880
+We still have that.
+
+259
+00:13:41,290 --> 00:13:43,920
+♪ We are all in this together ♪
+
+260
+00:13:43,920 --> 00:13:46,460
+Want to buy a girl
+a drink?
+
+261
+00:13:46,460 --> 00:13:48,500
+Well, pardon me, miss,
+but as a commanding officer,
+
+262
+00:13:48,500 --> 00:13:50,420
+purchasing you
+an alcoholic beverage
+
+263
+00:13:50,420 --> 00:13:52,120
+would be a violation
+of HR guidelines.
+
+264
+00:13:52,120 --> 00:13:55,000
+However, uh,
+if you need assistance,
+
+265
+00:13:55,000 --> 00:13:56,880
+I would be happy
+to use my privilege
+
+266
+00:13:56,880 --> 00:13:59,540
+to flag down a server.
+
+267
+00:13:59,540 --> 00:14:01,580
+Agent Chastity McBride.
+
+268
+00:14:01,580 --> 00:14:03,460
+Deputy HR Liaison.
+
+269
+00:14:03,460 --> 00:14:07,000
+And I find your professional
+decorum refreshing.
+
+270
+00:14:07,000 --> 00:14:08,420
+Oh, thank you,
+Agent McBride.
+
+271
+00:14:08,420 --> 00:14:10,170
+I've...
+
+272
+00:14:10,170 --> 00:14:11,830
+attended
+a number of seminars.
+
+273
+00:14:11,830 --> 00:14:14,210
+You're a good man.
+I can tell.
+
+274
+00:14:14,210 --> 00:14:15,710
+♪ May not pertain to you ♪
+
+275
+00:14:15,710 --> 00:14:17,540
+That's why I was thinking
+about transferring
+
+276
+00:14:17,540 --> 00:14:18,670
+to your division.
+
+277
+00:14:18,670 --> 00:14:19,790
+Oh, you should.
+
+278
+00:14:19,790 --> 00:14:22,290
+I would very much
+enjoy working with you.
+
+279
+00:14:22,290 --> 00:14:24,380
+From a professional
+standpoint.
+
+280
+00:14:24,380 --> 00:14:27,500
+Professional.
+Of course.
+
+281
+00:14:27,500 --> 00:14:29,120
+Tell me --
+
+282
+00:14:29,120 --> 00:14:32,380
+how close is Insight
+to completion?
+
+283
+00:14:34,420 --> 00:14:36,830
+Well, not close enough.
+I wish we could launch today.
+
+284
+00:14:36,830 --> 00:14:38,580
+I bet.
+
+285
+00:14:38,580 --> 00:14:40,330
+♪ Nobody wants to be... ♪
+
+286
+00:14:40,330 --> 00:14:42,290
+Uh, we're still
+three years away,
+
+287
+00:14:42,290 --> 00:14:43,830
+but rest assured,
+
+288
+00:14:43,830 --> 00:14:47,120
+1976 won't just
+be the bicentennial.
+
+289
+00:14:47,120 --> 00:14:50,460
+It will also be
+a new birth for freedom.
+
+290
+00:14:50,460 --> 00:14:52,580
+Hmm.
+
+291
+00:14:52,580 --> 00:14:57,120
+♪ ...wants to be somebody ♪
+
+292
+00:14:57,120 --> 00:15:00,380
+♪ Nobody wants to be
+like everybody ♪
+
+293
+00:15:00,380 --> 00:15:03,880
+My brother's so miserable
+at these things.
+
+294
+00:15:03,880 --> 00:15:05,580
+If Nathaniel had his way,
+he'd be at home
+
+295
+00:15:05,580 --> 00:15:07,920
+listening to The Carpenters
+on his hi-fi.
+
+296
+00:15:07,920 --> 00:15:10,540
+Nathaniel.
+
+297
+00:15:10,540 --> 00:15:13,710
+So that must make you
+Gideon Malick.
+
+298
+00:15:13,710 --> 00:15:15,120
+Guilty as charged.
+
+299
+00:15:19,120 --> 00:15:21,920
+You've heard of me.
+That can't be a bad thing.
+
+300
+00:15:21,920 --> 00:15:23,250
+Uh, yeah, well,
+everyone knows
+
+301
+00:15:23,250 --> 00:15:25,380
+you're in line
+to be the next big thing.
+
+302
+00:15:25,380 --> 00:15:27,250
+Well, to be clear,
+it's not nepotism.
+
+303
+00:15:27,250 --> 00:15:28,620
+Definitely earned
+my spot.
+
+304
+00:15:28,620 --> 00:15:30,620
+Definitely. Yeah.
+
+305
+00:15:30,620 --> 00:15:32,330
+Self-made.
+
+306
+00:15:32,330 --> 00:15:34,960
+But you must hear all the
+secrets about S.H.I.E.L.D.
+
+307
+00:15:34,960 --> 00:15:37,120
+from your dad.
+Mm, some.
+
+308
+00:15:37,120 --> 00:15:38,080
+Lately,
+he's been locked up
+
+309
+00:15:38,080 --> 00:15:39,710
+in his windowless office
+all day,
+
+310
+00:15:39,710 --> 00:15:41,620
+but, uh,
+I'm in the loop.
+
+311
+00:15:41,620 --> 00:15:44,460
+But enough about my dad.
+Let's talk about us.
+
+312
+00:15:44,460 --> 00:15:45,920
+Maybe you start
+by telling me your name.
+
+313
+00:15:47,250 --> 00:15:49,170
+I actually
+have to get going, so...
+
+314
+00:15:49,170 --> 00:15:52,000
+How about
+you stick around?
+
+315
+00:15:52,000 --> 00:15:54,710
+Maybe we could share
+some secrets of our own.
+
+316
+00:15:54,710 --> 00:15:56,080
+Hi, sweetheart.
+
+317
+00:15:56,080 --> 00:15:57,540
+Who's your new friend?
+
+318
+00:15:57,540 --> 00:15:59,170
+This is Gideon Malick.
+
+319
+00:15:59,170 --> 00:16:00,380
+Gideon, this is --
+
+320
+00:16:00,380 --> 00:16:03,080
+Her fiancé.
+Honey, I think we need to go.
+
+321
+00:16:03,080 --> 00:16:05,330
+Oh.
+Excuse us.
+
+322
+00:16:09,170 --> 00:16:10,710
+You're welcome
+for the drink.
+
+323
+00:16:10,710 --> 00:16:12,830
+Don't worry.
+I'll pay you back later.
+
+324
+00:16:12,830 --> 00:16:14,250
+What was that about?
+
+325
+00:16:14,250 --> 00:16:16,670
+Long story,
+but apparently,
+
+326
+00:16:16,670 --> 00:16:18,540
+Freddy's son Nathaniel
+is still alive,
+
+327
+00:16:18,540 --> 00:16:20,960
+and he was also
+supposed to die in 1970.
+
+328
+00:16:20,960 --> 00:16:23,000
+Another change
+in the timeline.
+
+329
+00:16:23,000 --> 00:16:24,960
+Get any intel?
+No.
+
+330
+00:16:24,960 --> 00:16:28,120
+But I did get a clue
+on where we could find some.
+
+331
+00:16:28,120 --> 00:16:29,500
+Simmons:
+Project Insight?
+
+332
+00:16:29,500 --> 00:16:32,460
+And Freddy Malick
+is responsible?
+
+333
+00:16:32,460 --> 00:16:34,500
+Coulson: We suspect
+the Chronicoms kept him alive,
+
+334
+00:16:34,500 --> 00:16:37,580
+but we can't be sure
+'til we get ahold of Enoch.
+
+335
+00:16:37,580 --> 00:16:39,000
+And you still
+haven't found him yet?
+
+336
+00:16:39,000 --> 00:16:40,210
+We're looking.
+
+337
+00:16:40,210 --> 00:16:41,420
+I'm sure he'll turn up,
+
+338
+00:16:41,420 --> 00:16:43,500
+and he knows
+how to contact us.
+
+339
+00:16:43,500 --> 00:16:44,880
+You know, if you have
+his last whereabouts,
+
+340
+00:16:44,880 --> 00:16:46,830
+I can take point
+on the search.
+
+341
+00:16:46,830 --> 00:16:49,290
+I appreciate your concern
+for a 30,000-year-old robot,
+
+342
+00:16:49,290 --> 00:16:51,750
+but Project Insight
+is our priority.
+
+343
+00:16:51,750 --> 00:16:53,420
+Copy that.
+
+344
+00:16:53,420 --> 00:16:55,710
+I'll see what I can pull
+from radio chatter.
+
+345
+00:16:55,710 --> 00:16:57,790
+Good luck.
+You, too.
+
+346
+00:16:59,710 --> 00:17:01,830
+Malick's still alive?
+
+347
+00:17:01,830 --> 00:17:03,580
+So Daisy was right.
+I should've taken him out.
+
+348
+00:17:03,580 --> 00:17:05,290
+It's not your fault.
+
+349
+00:17:05,290 --> 00:17:07,080
+You made the right call
+to preserve the timeline.
+
+350
+00:17:07,080 --> 00:17:08,670
+No, to hell
+with the status quo.
+
+351
+00:17:08,670 --> 00:17:10,040
+Thousands of lives
+are at risk.
+
+352
+00:17:10,040 --> 00:17:11,670
+There's still time.
+
+353
+00:17:11,670 --> 00:17:13,500
+Insight hasn't even
+launched yet.
+
+354
+00:17:13,500 --> 00:17:15,460
+But Insight is just the part
+that we know about.
+
+355
+00:17:15,460 --> 00:17:17,210
+The guy's had
+three extra years.
+
+356
+00:17:17,210 --> 00:17:18,710
+Who knows what else
+he's gotten into.
+
+357
+00:17:21,420 --> 00:17:22,540
+Mack: All of this
+looks different.
+
+358
+00:17:25,830 --> 00:17:27,670
+These guys have been busy.
+
+359
+00:17:27,670 --> 00:17:32,000
+It looks like they're rerouting
+power to something big.
+
+360
+00:17:32,000 --> 00:17:34,330
+Probably nothing good.
+
+361
+00:17:34,330 --> 00:17:35,830
+Let's take the Quinjet
+and get back.
+
+362
+00:17:35,830 --> 00:17:37,330
+What, are you worried?
+
+363
+00:17:37,330 --> 00:17:39,380
+It's still S.H.I.E.L.D.,
+just an active base.
+
+364
+00:17:39,380 --> 00:17:41,210
+You saw
+the man in blue.
+
+365
+00:17:41,210 --> 00:17:43,460
+The Agent
+in the throwback uni?
+
+366
+00:17:43,460 --> 00:17:46,330
+Well, hell, I thought
+he looked pretty tight.
+
+367
+00:17:46,330 --> 00:17:48,620
+You ever see
+a James Bond movie, Mack?
+
+368
+00:17:48,620 --> 00:17:51,710
+An underground base
+full of men in jumpsuits --
+
+369
+00:17:51,710 --> 00:17:53,710
+always a bad deal.
+
+370
+00:18:09,210 --> 00:18:11,120
+See?
+Called it.
+
+371
+00:18:15,000 --> 00:18:17,880
+He mentioned
+a windowless office.
+
+372
+00:18:17,880 --> 00:18:19,710
+Malick must be using
+this space.
+
+373
+00:18:26,210 --> 00:18:27,880
+What, have you
+been here before?
+
+374
+00:18:27,880 --> 00:18:29,250
+A few days ago.
+
+375
+00:18:29,250 --> 00:18:30,420
+1931.
+
+376
+00:18:33,250 --> 00:18:35,380
+He redecorated.
+
+377
+00:18:39,250 --> 00:18:41,040
+Whoa.
+High-tech.
+
+378
+00:18:42,750 --> 00:18:44,380
+It must be his new base
+of operations.
+
+379
+00:18:58,500 --> 00:19:00,540
+Hydra won't be needing this,
+will they?
+
+380
+00:19:00,540 --> 00:19:03,120
+Good thing about computers
+in 1973 --
+
+381
+00:19:03,120 --> 00:19:06,420
+no firewalls.
+
+382
+00:19:06,420 --> 00:19:08,170
+I have no idea
+what that means.
+
+383
+00:19:08,170 --> 00:19:10,330
+What are
+you looking for?
+
+384
+00:19:10,330 --> 00:19:13,330
+It's a list of targets
+for Insight.
+
+385
+00:19:13,330 --> 00:19:15,420
+These are mostly
+S.H.I.E.L.D. assets.
+
+386
+00:19:15,420 --> 00:19:17,580
+Wait.
+
+387
+00:19:17,580 --> 00:19:18,750
+Bruce Banner?
+
+388
+00:19:18,750 --> 00:19:20,080
+Never heard of him.
+
+389
+00:19:20,080 --> 00:19:21,670
+That's 'cause
+he's just a kid now,
+
+390
+00:19:21,670 --> 00:19:23,920
+but in a few decades,
+he becomes an Avenger.
+
+391
+00:19:23,920 --> 00:19:25,670
+Is that a good thing
+or a bad thing?
+
+392
+00:19:25,670 --> 00:19:28,000
+It's a good thing.
+
+393
+00:19:28,000 --> 00:19:30,080
+S-So they'll do
+a bad thing --
+
+394
+00:19:30,080 --> 00:19:31,830
+pick him off
+while he's still young.
+
+395
+00:19:31,830 --> 00:19:34,170
+Exactly.
+
+396
+00:19:34,170 --> 00:19:35,960
+I'm starting to think
+you guys made the timeline
+
+397
+00:19:35,960 --> 00:19:37,500
+worse than it was before.
+
+398
+00:19:37,500 --> 00:19:39,210
+We have no time to speculate.
+
+399
+00:19:39,210 --> 00:19:41,080
+Speculate? This is more than
+just a trout in the milk.
+
+400
+00:19:43,080 --> 00:19:45,580
+There's only one way
+Hydra could have gotten
+names from the future.
+
+401
+00:19:53,500 --> 00:19:56,380
+They're here.
+Time to go.
+
+402
+00:19:56,380 --> 00:19:59,000
+Hey.
+
+403
+00:19:59,000 --> 00:20:00,960
+Just wanted to thank you
+for coming in tonight.
+
+404
+00:20:00,960 --> 00:20:02,120
+Coulson: Pleasure.
+
+405
+00:20:02,120 --> 00:20:03,500
+It's an honor
+to serve S.H.I.E.L.D.
+
+406
+00:20:03,500 --> 00:20:04,670
+I bet it is.
+
+407
+00:20:04,670 --> 00:20:07,790
+Uh...sorry,
+
+408
+00:20:07,790 --> 00:20:10,040
+what's your name again?
+
+409
+00:20:10,040 --> 00:20:11,790
+Patrick.
+
+410
+00:20:11,790 --> 00:20:13,790
+Patrick Kutik.
+Right.
+
+411
+00:20:13,790 --> 00:20:15,210
+And remind me,
+where did you come from?
+
+412
+00:20:15,210 --> 00:20:16,670
+Uh, processing.
+
+413
+00:20:16,670 --> 00:20:18,080
+Systems Analysis.
+
+414
+00:20:18,080 --> 00:20:19,500
+It's a little bit
+of quantitative.
+
+415
+00:20:19,500 --> 00:20:21,500
+Some days,
+a lot of qualitative.
+
+416
+00:20:21,500 --> 00:20:23,120
+Have you ever been up
+to River's End?
+
+417
+00:20:23,120 --> 00:20:24,920
+I just bought a house
+in town.
+
+418
+00:20:24,920 --> 00:20:26,000
+I can't say
+that I have.
+
+419
+00:20:26,000 --> 00:20:27,420
+Yeah?
+
+420
+00:20:27,420 --> 00:20:29,670
+My friends
+told me differently.
+
+421
+00:20:36,580 --> 00:20:39,120
+Did you really think
+I wouldn't remember you?
+
+422
+00:20:46,880 --> 00:20:48,330
+Those are Chronicoms?
+They look --
+
+423
+00:20:48,330 --> 00:20:50,170
+Subtle, I know.
+
+424
+00:20:50,170 --> 00:20:51,540
+So, what's our play?
+
+425
+00:20:57,830 --> 00:21:00,290
+We first met
+40 years ago,
+
+426
+00:21:00,290 --> 00:21:02,670
+in this very room.
+
+427
+00:21:02,670 --> 00:21:05,120
+I've lived an entire
+lifetime since then.
+
+428
+00:21:05,120 --> 00:21:06,540
+What have you
+been doing?
+
+429
+00:21:06,540 --> 00:21:08,710
+You should've taken our offer
+when you had the chance,
+
+430
+00:21:08,710 --> 00:21:10,290
+Mr. Coulson.
+
+431
+00:21:10,290 --> 00:21:12,920
+Surrender now, and we'll go easy
+on the rest of you.
+
+432
+00:21:19,460 --> 00:21:21,290
+Counter offer.
+
+433
+00:21:21,290 --> 00:21:23,000
+Let us go,
+and the kid walks.
+
+434
+00:21:23,000 --> 00:21:24,210
+Malick: You wouldn't.
+
+435
+00:21:24,210 --> 00:21:25,670
+Nathaniel's got nothing
+to do with this.
+
+436
+00:21:25,670 --> 00:21:27,670
+He's a ripple.
+
+437
+00:21:27,670 --> 00:21:29,330
+Doesn't belong here.
+
+438
+00:21:29,330 --> 00:21:31,580
+I'd hate to do something
+we'd all regret.
+
+439
+00:21:31,580 --> 00:21:32,920
+So what's it gonna be?
+
+440
+00:21:34,500 --> 00:21:36,290
+Luke: Enough.
+
+441
+00:21:36,290 --> 00:21:38,880
+This ends now.
+
+442
+00:21:42,120 --> 00:21:44,710
+Stand down.
+Stand down!
+
+443
+00:21:52,960 --> 00:21:54,250
+Sorry, kid.
+It's nothing personal.
+
+444
+00:21:56,460 --> 00:21:58,460
+This is strange behavior.
+
+445
+00:21:58,460 --> 00:22:00,210
+I had no choice.
+They have my son.
+
+446
+00:22:00,210 --> 00:22:01,170
+Get them.
+
+447
+00:22:03,830 --> 00:22:05,290
+So S.H.I.E.L.D.
+takes hostages now?
+
+448
+00:22:05,290 --> 00:22:07,040
+Anything else
+you aren't telling me?
+
+449
+00:22:15,460 --> 00:22:16,830
+I'll explain later.
+Let's go.
+
+450
+00:22:24,580 --> 00:22:26,460
+We got to find some wheels
+and get out of here.
+
+451
+00:22:34,120 --> 00:22:36,960
+Come with me if you want
+to continue to exist!
+
+452
+00:22:39,040 --> 00:22:40,880
+Enoch, you're here.
+
+453
+00:22:40,880 --> 00:22:42,210
+Yes.
+
+454
+00:22:42,210 --> 00:22:44,500
+As I have been
+for the last 40 years.
+
+455
+00:22:44,500 --> 00:22:45,830
+Now buckle up.
+
+456
+00:22:45,830 --> 00:22:46,830
+Sorry we left you behind,
+
+457
+00:22:46,830 --> 00:22:47,880
+thanks for the lift,
+
+458
+00:22:47,880 --> 00:22:49,290
+and sweet ride.
+
+459
+00:22:49,290 --> 00:22:50,670
+Thank you.
+
+460
+00:22:50,670 --> 00:22:52,040
+Consumer Reports
+gave this vehicle
+
+461
+00:22:52,040 --> 00:22:53,460
+a five-star safety rating,
+
+462
+00:22:53,460 --> 00:22:55,830
+and its fuel economy
+is best in class.
+
+463
+00:23:08,880 --> 00:23:10,540
+It's time we change the rules.
+
+464
+00:23:12,380 --> 00:23:14,830
+So, Hydra's attempting
+Insight in 1973.
+
+465
+00:23:14,830 --> 00:23:16,750
+With no Helicarriers.
+
+466
+00:23:16,750 --> 00:23:18,290
+According to Malick,
+S.H.I.E.L.D. has a system
+
+467
+00:23:18,290 --> 00:23:19,500
+of satellites and lasers,
+
+468
+00:23:19,500 --> 00:23:21,000
+which, as I say it,
+sounds really cool,
+
+469
+00:23:21,000 --> 00:23:22,620
+but it's definitely
+not cool.
+
+470
+00:23:22,620 --> 00:23:24,620
+And it explains the launch pad
+at the Lighthouse.
+
+471
+00:23:24,620 --> 00:23:26,500
+Must be where they're planning
+to send up the satellite.
+
+472
+00:23:26,500 --> 00:23:28,170
+Any idea
+who the targets are?
+
+473
+00:23:28,170 --> 00:23:30,250
+Well, we found a dossier of
+mostly S.H.I.E.L.D. assets --
+
+474
+00:23:30,250 --> 00:23:31,540
+Bruce Banner, Nick Fury.
+
+475
+00:23:31,540 --> 00:23:32,620
+Peggy Carter.
+
+476
+00:23:32,620 --> 00:23:34,120
+Picking us off,
+one by one.
+
+477
+00:23:34,120 --> 00:23:35,830
+Not yet.
+
+478
+00:23:35,830 --> 00:23:37,500
+If we move now,
+we can disable Insight
+
+479
+00:23:37,500 --> 00:23:38,500
+before
+it's launch capable.
+
+480
+00:23:38,500 --> 00:23:39,750
+Guys, I think
+something's wrong.
+
+481
+00:23:39,750 --> 00:23:41,420
+They know we're coming,
+so we have to assume
+
+482
+00:23:41,420 --> 00:23:42,790
+the Lighthouse
+is fortified with a battalion --
+
+483
+00:23:42,790 --> 00:23:44,620
+Guys! Is it supposed
+to do that?
+
+484
+00:23:47,670 --> 00:23:49,500
+Simmons, what's happening?
+
+485
+00:23:53,170 --> 00:23:54,170
+We're about to jump.
+
+486
+00:23:54,170 --> 00:23:55,620
+Tell me you can
+override it.
+
+487
+00:23:55,620 --> 00:23:57,830
+I'm trying, but something's
+messed with the algorithm.
+
+488
+00:23:57,830 --> 00:24:00,120
+How is that
+possible?
+
+489
+00:24:00,120 --> 00:24:02,080
+The Chronicoms
+have changed plans.
+
+490
+00:24:02,080 --> 00:24:04,000
+They're jumping early.
+To when?!
+Where are we going?
+
+491
+00:24:04,000 --> 00:24:05,380
+I don't know!
+I can't control it!
+
+492
+00:24:05,380 --> 00:24:06,830
+This is our only chance
+to stop Insight.
+
+493
+00:24:06,830 --> 00:24:08,540
+We can't be on this ship.
+
+494
+00:24:23,750 --> 00:24:25,000
+You tried.
+
+495
+00:24:27,080 --> 00:24:28,080
+There's nothing else
+you could've done.
+
+496
+00:24:28,080 --> 00:24:30,040
+How far did we jump?
+
+497
+00:24:36,960 --> 00:24:38,290
+Happy 200.
+
+498
+00:24:41,250 --> 00:24:43,420
+Happy Bicentennial.
+
+499
+00:24:43,420 --> 00:24:45,080
+God bless America.
+
+500
+00:24:47,500 --> 00:24:49,250
+Sir.
+
+501
+00:24:49,250 --> 00:24:51,080
+We have the official
+green light.
+
+502
+00:24:51,080 --> 00:24:52,960
+Project Insight
+is ready for launch.
+
+503
+00:24:52,960 --> 00:24:54,380
+Well,
+then let's give them
+
+504
+00:24:54,380 --> 00:24:56,920
+the biggest darn fireworks
+they've ever seen.
+
+505
+00:25:10,120 --> 00:25:12,040
+Three years.
+
+506
+00:25:12,040 --> 00:25:14,290
+How the hell did we just jump
+three more years?
+
+507
+00:25:14,290 --> 00:25:16,380
+I told you, I don't know.
+We can't control it.
+
+508
+00:25:17,540 --> 00:25:19,170
+Well, who does?!
+
+509
+00:25:27,380 --> 00:25:28,920
+Enoch.
+
+510
+00:25:28,920 --> 00:25:30,120
+Where have you been?
+
+511
+00:25:30,120 --> 00:25:32,670
+Here.
+Where you abandoned me.
+
+512
+00:25:32,670 --> 00:25:33,960
+For 40 years.
+
+513
+00:25:33,960 --> 00:25:35,960
+Something's wrong.
+
+514
+00:25:35,960 --> 00:25:38,960
+Without you, I feel like
+I've been...slipping.
+
+515
+00:25:38,960 --> 00:25:40,380
+Was I supposed to know
+that we would jump?
+
+516
+00:25:40,380 --> 00:25:41,380
+I keep forgetting.
+
+517
+00:25:41,380 --> 00:25:42,960
+Jemma Simmons,
+
+518
+00:25:42,960 --> 00:25:44,330
+you are forgetting?
+
+519
+00:25:44,330 --> 00:25:47,000
+And getting confused.
+I --
+
+520
+00:25:47,000 --> 00:25:49,120
+I'm not sure --
+Have you told anyone else?
+
+521
+00:25:50,710 --> 00:25:52,880
+I'm afraid to.
+
+522
+00:25:52,880 --> 00:25:54,620
+But why am I afraid
+to tell these --
+
+523
+00:25:56,330 --> 00:25:58,460
+Come with me.
+
+524
+00:25:58,460 --> 00:25:59,880
+Everything will be fine.
+
+525
+00:26:03,500 --> 00:26:04,620
+Why did we just jump?
+
+526
+00:26:04,620 --> 00:26:07,120
+Agent Sousa.
+I'm sorry.
+
+527
+00:26:07,120 --> 00:26:08,670
+We're --
+We are working on it,
+
+528
+00:26:08,670 --> 00:26:10,420
+but it's complicated.
+Complicated.
+
+529
+00:26:10,420 --> 00:26:11,710
+Then explain it to me.
+I'm a big boy.
+
+530
+00:26:11,710 --> 00:26:14,290
+Uh, we don't
+f-fully understand --
+
+531
+00:26:14,290 --> 00:26:16,290
+You're in charge, and you don't
+know how this works?!
+
+532
+00:26:16,290 --> 00:26:18,540
+Nobody understands
+the time drive.
+
+533
+00:26:18,540 --> 00:26:20,500
+That is by design.
+-So you're screwing with time,
+
+534
+00:26:20,500 --> 00:26:22,330
+but you have no idea
+what you're doing.
+
+535
+00:26:22,330 --> 00:26:24,420
+Hey. Back off!
+She's trying.
+
+536
+00:26:24,420 --> 00:26:25,920
+That's not
+good enough!
+
+537
+00:26:25,920 --> 00:26:27,500
+You're playing with matches
+and burning the house down.
+
+538
+00:26:27,500 --> 00:26:28,580
+Leave her alone!
+
+539
+00:26:28,580 --> 00:26:29,960
+Not until I get
+some answers.
+
+540
+00:26:29,960 --> 00:26:31,500
+Lives are at stake.
+
+541
+00:26:31,500 --> 00:26:33,080
+I was taken out of my life
+for this.
+
+542
+00:26:33,080 --> 00:26:34,460
+Yeah, we all were!
+
+543
+00:26:37,540 --> 00:26:38,670
+We all were.
+
+544
+00:26:40,460 --> 00:26:42,710
+Mack: Listen up!
+
+545
+00:26:42,710 --> 00:26:45,380
+It's launch day
+for Project Insight.
+
+546
+00:26:45,380 --> 00:26:47,830
+Hey, it's better
+than the day after.
+
+547
+00:26:47,830 --> 00:26:50,790
+We move fast,
+we stop that satellite.
+
+548
+00:26:50,790 --> 00:26:52,790
+How? The base
+is fortified by now.
+
+549
+00:26:52,790 --> 00:26:54,960
+And the Zephyr can't open fire.
+We'd give up our position.
+
+550
+00:26:54,960 --> 00:26:57,750
+We infiltrate on the ground.
+May and I can sneak in.
+
+551
+00:26:57,750 --> 00:26:59,000
+With these.
+
+552
+00:27:00,210 --> 00:27:01,250
+We're gonna blow up
+the place?
+
+553
+00:27:01,250 --> 00:27:02,540
+We're gonna flood it.
+
+554
+00:27:02,540 --> 00:27:04,000
+If we can position
+the charges right,
+
+555
+00:27:04,000 --> 00:27:05,290
+we can rupture
+some leaks
+
+556
+00:27:05,290 --> 00:27:06,750
+and fill the base
+with lake water.
+
+557
+00:27:06,750 --> 00:27:08,620
+Which would set off
+evac protocol and shut
+down the launch.
+
+558
+00:27:08,620 --> 00:27:10,210
+If we can't tell S.H.I.E.L.D.
+from Hydra,
+
+559
+00:27:10,210 --> 00:27:11,710
+our best bet
+is to clear everybody out.
+
+560
+00:27:11,710 --> 00:27:12,960
+Exactly.
+
+561
+00:27:12,960 --> 00:27:14,080
+We need the base empty
+
+562
+00:27:14,080 --> 00:27:15,540
+to preserve its state
+in the timeline.
+
+563
+00:27:15,540 --> 00:27:16,920
+Hydra could be holding
+prisoners.
+
+564
+00:27:16,920 --> 00:27:18,170
+They could get trapped
+in the flood.
+
+565
+00:27:18,170 --> 00:27:19,670
+That's where
+you come in.
+
+566
+00:27:19,670 --> 00:27:21,210
+I need you to hack
+into the security system
+
+567
+00:27:21,210 --> 00:27:22,620
+and get us
+a surveillance feed.
+
+568
+00:27:22,620 --> 00:27:23,960
+Once we have eyes,
+we'll scan
+
+569
+00:27:23,960 --> 00:27:25,120
+and make sure
+no one is left behind.
+
+570
+00:27:25,120 --> 00:27:26,880
+I'm going with her.
+
+571
+00:27:26,880 --> 00:27:28,620
+I'd rather be out there
+working the problem
+
+572
+00:27:28,620 --> 00:27:30,330
+than in here where we disappear
+at any moment.
+
+573
+00:27:40,670 --> 00:27:42,500
+What about Malick?
+We got a plan for him?
+
+574
+00:27:42,500 --> 00:27:43,710
+The waves
+won't stop coming
+
+575
+00:27:43,710 --> 00:27:45,460
+until we remove him
+from the timeline.
+
+576
+00:27:45,460 --> 00:27:48,080
+Coulson said Malick has
+an estate in River's End.
+
+577
+00:27:48,080 --> 00:27:50,080
+I want you to find it.
+Take the Quinjet.
+
+578
+00:27:50,080 --> 00:27:51,830
+I'm in.
+
+579
+00:27:51,830 --> 00:27:53,830
+Malick's kind of my area
+of expertise now.
+
+580
+00:27:53,830 --> 00:27:55,540
+Good. Find Malick,
+and bring him in.
+
+581
+00:27:55,540 --> 00:27:58,170
+-And do what with him?
+-I don't know yet.
+
+582
+00:27:58,170 --> 00:27:59,750
+We can't keep him locked up
+forever, Mack.
+
+583
+00:27:59,750 --> 00:28:01,120
+We'll figure it out.
+
+584
+00:28:01,120 --> 00:28:02,670
+Just bring him in.
+The clock's ticking.
+
+585
+00:28:10,880 --> 00:28:13,330
+Had a feeling
+you'd be back today.
+
+586
+00:28:17,210 --> 00:28:18,540
+You know,
+I have the best view in town
+
+587
+00:28:18,540 --> 00:28:19,880
+for watching the launch.
+
+588
+00:28:19,880 --> 00:28:22,040
+That is not
+why I am here.
+
+589
+00:28:22,040 --> 00:28:24,620
+We need to talk about your
+transgression in New York.
+
+590
+00:28:24,620 --> 00:28:26,290
+At the bar?
+
+591
+00:28:26,290 --> 00:28:27,670
+That was three years ago.
+
+592
+00:28:27,670 --> 00:28:29,170
+You're still
+angry about that?
+
+593
+00:28:29,170 --> 00:28:31,000
+Chronicoms do not
+get angry.
+
+594
+00:28:31,000 --> 00:28:33,000
+We adapt.
+
+595
+00:28:33,000 --> 00:28:34,250
+In fact,
+you taught us a lesson
+
+596
+00:28:34,250 --> 00:28:36,170
+about human behavior
+that day.
+
+597
+00:28:36,170 --> 00:28:38,040
+Did I?
+You were handed victory
+
+598
+00:28:38,040 --> 00:28:40,750
+and the power to eradicate
+thousands of your foes.
+
+599
+00:28:40,750 --> 00:28:43,710
+Yet you would have thrown it
+away to save one person.
+
+600
+00:28:43,710 --> 00:28:46,040
+My son.
+
+601
+00:28:46,040 --> 00:28:47,750
+I had no choice.
+
+602
+00:28:47,750 --> 00:28:50,330
+It only seemed that way.
+
+603
+00:28:50,330 --> 00:28:52,250
+The fatal flaw
+in the human condition,
+
+604
+00:28:52,250 --> 00:28:54,500
+which you'll now
+help us exploit.
+
+605
+00:28:54,500 --> 00:28:55,830
+Sibyl, our predictor,
+
+606
+00:28:55,830 --> 00:28:57,670
+has seen that S.H.I.E.L.D.
+will find you here.
+
+607
+00:28:57,670 --> 00:28:59,670
+And when they do,
+
+608
+00:28:59,670 --> 00:29:01,500
+you will have leverage.
+
+609
+00:29:11,290 --> 00:29:13,580
+Why not just put these two
+on the list?
+
+610
+00:29:16,830 --> 00:29:18,750
+That would not be
+as effective.
+
+611
+00:29:18,750 --> 00:29:20,830
+We want S.H.I.E.L.D.
+to reveal themselves,
+
+612
+00:29:20,830 --> 00:29:22,830
+to give up
+their position.
+
+613
+00:29:22,830 --> 00:29:25,830
+You will deliver
+this message.
+
+614
+00:29:25,830 --> 00:29:27,080
+Loud and clear.
+
+615
+00:29:36,880 --> 00:29:39,500
+You do your thing.
+I got your back.
+
+616
+00:29:39,500 --> 00:29:42,040
+I'm guessing you don't really
+carry a piece, do you,
+
+617
+00:29:42,040 --> 00:29:44,670
+seeing as you got
+that super serum powers.
+
+618
+00:29:46,170 --> 00:29:49,500
+Yeah, it's not really
+a super serum thing.
+
+619
+00:29:53,790 --> 00:29:55,330
+Didn't expect
+a straight answer out of you.
+
+620
+00:30:00,460 --> 00:30:02,710
+How is there
+a firewall already?
+
+621
+00:30:08,290 --> 00:30:12,210
+Seems things just get worse
+the later in time you go.
+
+622
+00:30:12,210 --> 00:30:15,250
+I think this is
+my last stop.
+
+623
+00:30:15,250 --> 00:30:17,380
+It's okay.
+This is just a setback.
+
+624
+00:30:17,380 --> 00:30:18,790
+My software
+will crack it.
+
+625
+00:30:18,790 --> 00:30:21,670
+It just needs...
+a minute to load.
+
+626
+00:30:26,290 --> 00:30:27,710
+Maybe you need
+a bigger computer.
+
+627
+00:30:27,710 --> 00:30:30,000
+That thing's...
+too small.
+
+628
+00:30:32,330 --> 00:30:33,330
+What?
+
+629
+00:30:33,330 --> 00:30:35,290
+Um...
+
+630
+00:30:35,290 --> 00:30:36,380
+What?
+
+631
+00:30:37,580 --> 00:30:39,000
+What's that?
+
+632
+00:30:39,000 --> 00:30:40,210
+This is a phone.
+
+633
+00:30:41,960 --> 00:30:43,830
+But only old people
+use it for calls.
+
+634
+00:30:47,290 --> 00:30:48,830
+How did you do that?
+
+635
+00:30:48,830 --> 00:30:52,460
+Check it out.
+
+636
+00:30:52,460 --> 00:30:54,040
+Wow.
+
+637
+00:30:55,500 --> 00:30:56,620
+Wow!
+
+638
+00:30:56,620 --> 00:30:58,080
+Yeah, you look --
+
+639
+00:30:58,080 --> 00:31:00,670
+you look okay for a guy
+who just aged 20 years.
+
+640
+00:31:07,170 --> 00:31:09,580
+Looks like
+I missed a lot.
+
+641
+00:31:13,000 --> 00:31:14,290
+I'm sorry.
+
+642
+00:31:14,290 --> 00:31:17,000
+This is just so weird
+and messed up,
+
+643
+00:31:17,000 --> 00:31:18,210
+but the Chronicoms jumped,
+
+644
+00:31:18,210 --> 00:31:20,460
+and we had
+to dive in after them.
+
+645
+00:31:20,460 --> 00:31:22,290
+Without us, it's --
+
+646
+00:31:22,290 --> 00:31:24,540
+it's way worse.
+
+647
+00:31:24,540 --> 00:31:25,620
+I get it.
+
+648
+00:31:25,620 --> 00:31:28,120
+Just...
+
+649
+00:31:28,120 --> 00:31:29,920
+wish I could've said
+some goodbyes.
+
+650
+00:31:38,620 --> 00:31:39,960
+Daisy's in.
+
+651
+00:31:39,960 --> 00:31:41,080
+We've got eyes
+in the base.
+
+652
+00:31:41,080 --> 00:31:42,420
+The doors are unlocked.
+
+653
+00:31:42,420 --> 00:31:44,460
+Coulson, May,
+you're clear for entry.
+
+654
+00:31:51,880 --> 00:31:54,120
+I'm digging these
+throwback uniforms.
+
+655
+00:31:54,120 --> 00:31:56,540
+Covert and fashionable.
+
+656
+00:31:56,540 --> 00:31:58,290
+Should get us past
+the security perimeter.
+
+657
+00:32:02,540 --> 00:32:03,920
+We're at the first
+checkpoint.
+
+658
+00:32:03,920 --> 00:32:06,170
+Waiting on access.
+
+659
+00:32:06,170 --> 00:32:08,420
+Kinda feels like
+back in the day.
+
+660
+00:32:08,420 --> 00:32:10,580
+We were
+good Agents together,
+
+661
+00:32:10,580 --> 00:32:13,000
+regardless of what
+we became later.
+
+662
+00:32:13,000 --> 00:32:15,830
+Just wondering if it'll ever
+feel that way again.
+
+663
+00:32:15,830 --> 00:32:18,540
+I'm wondering if I'm ever going
+to feel anything again.
+
+664
+00:32:25,290 --> 00:32:26,250
+May: We're approaching
+the hangar.
+
+665
+00:32:27,790 --> 00:32:30,080
+Copy that. I'm working on
+unlocking the next checkpoint.
+
+666
+00:32:30,080 --> 00:32:31,540
+Just give me a sec.
+
+667
+00:32:31,540 --> 00:32:33,670
+Hey, could you help
+open that panel?
+
+668
+00:32:45,580 --> 00:32:47,460
+They told me if someone
+poked around in the system,
+
+669
+00:32:47,460 --> 00:32:49,830
+it would be you.
+
+670
+00:32:54,380 --> 00:32:56,960
+So happy you came back
+into my life.
+
+671
+00:33:14,670 --> 00:33:17,790
+P.A. announcer:
+T-minus 5 minutes to launch.
+
+672
+00:33:21,170 --> 00:33:22,290
+We're at the second
+checkpoint.
+
+673
+00:33:22,290 --> 00:33:24,250
+Daisy, can you get us in?
+
+674
+00:33:24,250 --> 00:33:27,080
+Daisy?
+
+675
+00:33:27,080 --> 00:33:28,250
+Daisy, do you copy?
+
+676
+00:33:28,250 --> 00:33:29,670
+Simmons,
+I'm not getting a response.
+
+677
+00:33:29,670 --> 00:33:31,250
+Her signal
+has dropped.
+
+678
+00:33:31,250 --> 00:33:33,580
+Keep trying to reach her.
+We're running out of time.
+
+679
+00:33:39,330 --> 00:33:42,000
+You of all people.
+
+680
+00:33:42,000 --> 00:33:43,540
+Yeah, I didn't think
+I'd see you again either,
+
+681
+00:33:43,540 --> 00:33:44,920
+but here we are.
+
+682
+00:33:44,920 --> 00:33:47,960
+Actually, I had a notion
+that you'd turn up.
+
+683
+00:33:47,960 --> 00:33:51,420
+Just like they said
+you would.
+
+684
+00:33:51,420 --> 00:33:53,290
+We have a fine view
+of the launch -- moments away.
+
+685
+00:33:53,290 --> 00:33:55,210
+Hmm?
+
+686
+00:33:55,210 --> 00:33:56,290
+Well, I hate to interrupt
+
+687
+00:33:56,290 --> 00:33:58,120
+your otherwise leisurely
+afternoon --
+
+688
+00:33:58,120 --> 00:33:59,460
+The launch
+isn't happening.
+
+689
+00:33:59,460 --> 00:34:01,040
+S.H.I.E.L.D.
+is shutting it down.
+Malick: That so?
+
+690
+00:34:01,040 --> 00:34:02,580
+Because I can't escape
+the feeling
+
+691
+00:34:02,580 --> 00:34:05,040
+that you guys have no idea
+what you're up against.
+
+692
+00:34:05,040 --> 00:34:06,290
+Well, then you can
+fill us in
+
+693
+00:34:06,290 --> 00:34:07,500
+'cause you're
+coming with us now.
+
+694
+00:34:07,500 --> 00:34:09,040
+No.
+
+695
+00:34:09,040 --> 00:34:11,420
+I'm not going anywhere.
+
+696
+00:34:11,420 --> 00:34:13,210
+Mack: Cell blocks 1 through 6
+are clear.
+
+697
+00:34:13,210 --> 00:34:14,960
+Any word
+from Daisy and Sousa?
+
+698
+00:34:14,960 --> 00:34:16,330
+Still nothing.
+
+699
+00:34:16,330 --> 00:34:17,790
+Do you think
+they've been compromised?
+
+700
+00:34:17,790 --> 00:34:19,210
+Let's hope not.
+
+701
+00:34:19,210 --> 00:34:20,620
+We're less than 5 minutes
+from launch.
+
+702
+00:34:20,620 --> 00:34:23,000
+We have to get Coulson and May
+into position.
+
+703
+00:34:23,000 --> 00:34:25,500
+Is there some other way to
+bypass the security gates?
+
+704
+00:34:33,420 --> 00:34:35,920
+Coulson, May -- new plan.
+
+705
+00:34:41,170 --> 00:34:43,000
+General Stoner!
+Wait.
+
+706
+00:34:45,290 --> 00:34:47,830
+Agent McBride,
+is that you?
+
+707
+00:34:47,830 --> 00:34:51,170
+I never thought
+I'd see you again.
+
+708
+00:34:51,170 --> 00:34:53,210
+General, I can't explain
+everything I'm about to say,
+
+709
+00:34:53,210 --> 00:34:54,380
+but you have to
+believe me.
+
+710
+00:34:54,380 --> 00:34:56,000
+You cannot launch
+that satellite.
+
+711
+00:34:56,000 --> 00:34:57,790
+Chastity,
+who is this man?
+
+712
+00:34:57,790 --> 00:34:59,580
+Listen to me.
+
+713
+00:34:59,580 --> 00:35:01,710
+S.H.I.E.L.D. has been
+infiltrated by a Hydra cell,
+
+714
+00:35:01,710 --> 00:35:03,880
+aided by sentient
+time-traveling aliens.
+
+715
+00:35:03,880 --> 00:35:05,460
+STTAs?
+
+716
+00:35:05,460 --> 00:35:08,330
+Synthetic or organic?
+
+717
+00:35:08,330 --> 00:35:10,120
+A combination of both,
+actually.
+
+718
+00:35:12,040 --> 00:35:13,290
+Sounds problematic.
+
+719
+00:35:13,290 --> 00:35:16,460
+Well...this could take
+some doing.
+
+720
+00:35:16,460 --> 00:35:17,830
+Exactly.
+
+721
+00:35:17,830 --> 00:35:19,420
+That's why we need you to
+suspend the launch protocol,
+
+722
+00:35:19,420 --> 00:35:20,420
+and then we can --
+
+723
+00:35:20,420 --> 00:35:22,080
+Chastity, what are you --
+
+724
+00:35:23,710 --> 00:35:25,790
+Hey.
+
+725
+00:35:25,790 --> 00:35:27,380
+I was getting through
+to him.
+
+726
+00:35:27,380 --> 00:35:28,750
+He felt otherwise.
+
+727
+00:35:35,000 --> 00:35:37,710
+Sorry, sir.
+P.A. announcer:
+T-minus 3 minutes to launch.
+
+728
+00:35:56,290 --> 00:35:58,250
+Malick: If you keep fighting
+the Chronicoms,
+
+729
+00:35:58,250 --> 00:36:02,000
+things are only going
+to get messier.
+
+730
+00:36:02,000 --> 00:36:04,420
+We have something
+you'll desperately want.
+
+731
+00:36:04,420 --> 00:36:07,120
+Will you quit talking?
+Let's go.
+
+732
+00:36:07,120 --> 00:36:08,960
+It's time you answer
+for your crimes.
+
+733
+00:36:08,960 --> 00:36:11,170
+The ones you've committed
+and the ones you're about to.
+
+734
+00:36:11,170 --> 00:36:14,120
+The dominos
+are already falling.
+
+735
+00:36:14,120 --> 00:36:15,920
+Come on.
+
+736
+00:36:15,920 --> 00:36:19,580
+The Chronicoms knew exactly
+how this was going to unfold.
+
+737
+00:36:19,580 --> 00:36:22,790
+They let you think that you had
+a fighting chance...
+
+738
+00:36:25,830 --> 00:36:28,380
+T-minus 2 minutes to launch.
+
+739
+00:36:31,460 --> 00:36:34,040
+...but they were always
+10 steps ahead.
+
+740
+00:36:38,880 --> 00:36:41,380
+And even if you figure out
+what's going on,
+
+741
+00:36:41,380 --> 00:36:44,710
+there's nothing
+you can do...
+
+742
+00:36:44,710 --> 00:36:47,290
+because the Chronicoms
+see everything.
+
+743
+00:36:47,290 --> 00:36:48,670
+They see
+what you're going to do,
+
+744
+00:36:48,670 --> 00:36:49,830
+and they know exac--
+
+745
+00:36:53,540 --> 00:36:55,670
+They see that coming?
+
+746
+00:36:55,670 --> 00:36:56,790
+What did you just do?
+
+747
+00:36:56,790 --> 00:36:58,500
+He's supposed
+to be dead, right?
+
+748
+00:36:58,500 --> 00:36:59,670
+Status quo.
+
+749
+00:37:08,420 --> 00:37:09,540
+No.
+
+750
+00:37:11,250 --> 00:37:14,170
+T-minus 1 minute to launch.
+
+751
+00:37:14,170 --> 00:37:19,170
+59, 58, 57, 56...
+
+752
+00:37:19,170 --> 00:37:20,960
+Charge is in position.
+...55...
+
+753
+00:37:20,960 --> 00:37:24,170
+Mack, we're ready
+to detonate on your signal.
+...54, 53...
+
+754
+00:37:24,170 --> 00:37:25,540
+Waiting on your signal,
+Mack.
+
+755
+00:37:30,330 --> 00:37:31,330
+Mack.
+
+756
+00:37:36,790 --> 00:37:38,080
+Are those prisoners?
+
+757
+00:37:41,120 --> 00:37:42,460
+They're my parents.
+
+758
+00:37:47,710 --> 00:37:49,540
+If Coulson and May
+flood the base...
+
+759
+00:37:51,880 --> 00:37:53,000
+...then they'll drown.
+
+760
+00:37:58,170 --> 00:38:00,960
+Insight.
+
+761
+00:38:00,960 --> 00:38:02,750
+We can't let it launch.
+
+762
+00:38:11,380 --> 00:38:12,170
+Abort.
+
+763
+00:38:14,830 --> 00:38:16,080
+Abort.
+
+764
+00:38:18,750 --> 00:38:22,420
+12, 11, 10...
+
+765
+00:38:22,420 --> 00:38:24,670
+Mack: Abort. Abort.
+
+766
+00:38:24,670 --> 00:38:26,080
+Are you sure?
+
+767
+00:38:26,080 --> 00:38:27,460
+Mack, this is
+our only chance.
+
+768
+00:38:27,460 --> 00:38:29,040
+Abort!
+
+769
+00:38:29,040 --> 00:38:30,710
+P.A. announcer: ...5, 4...
+
+770
+00:38:30,710 --> 00:38:32,710
+...3...
+
+771
+00:38:32,710 --> 00:38:35,250
+2, 1.
+
+772
+00:38:35,250 --> 00:38:37,080
+Ignition.
+
+773
+00:39:00,290 --> 00:39:02,380
+Initiate countermeasures.
+Mack, are you saying that --
+
+774
+00:39:02,380 --> 00:39:03,880
+I'm saying
+arm the damn missiles.
+
+775
+00:39:48,670 --> 00:39:50,120
+Direct hit.
+
+776
+00:39:50,120 --> 00:39:52,420
+Missiles detonated on impact.
+
+777
+00:39:52,420 --> 00:39:53,790
+Insight has been destroyed.
+
+778
+00:39:56,000 --> 00:39:57,750
+But we just gave up
+our position.
+
+779
+00:40:11,670 --> 00:40:12,830
+White hair.
+
+780
+00:40:12,830 --> 00:40:15,750
+Round glasses.
+Total "Mein Kampf" vibe.
+
+781
+00:40:15,750 --> 00:40:18,080
+You can't miss him.
+
+782
+00:40:18,080 --> 00:40:19,620
+No. Mnh-mnh.
+
+783
+00:40:19,620 --> 00:40:22,120
+No, Daniel Whitehall.
+
+784
+00:40:22,120 --> 00:40:25,580
+Daniel.
+Cell block D.
+
+785
+00:40:25,580 --> 00:40:27,790
+No, I don't want
+to see the old man.
+
+786
+00:40:27,790 --> 00:40:29,120
+I just want his instructions.
+
+787
+00:40:29,120 --> 00:40:33,460
+Detailed instructions.
+
+788
+00:40:33,460 --> 00:40:37,460
+Yes, genius,
+I want them written down.
+
+789
+00:40:37,460 --> 00:40:38,920
+He had a theory
+
+790
+00:40:38,920 --> 00:40:41,120
+about transferring
+enhanced abilities surgically.
+
+791
+00:40:44,080 --> 00:40:45,880
+I'm gonna find out if it works.

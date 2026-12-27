@@ -1,0 +1,2975 @@
+1
+00:00:00,920 --> 00:00:03,400
+Previously on "Marvel's Agents Of S.H.I.E.L.D."...
+
+2
+00:00:03,400 --> 00:00:05,000
+I haven't been totally honest with you
+
+3
+00:00:05,000 --> 00:00:06,430
+I drank the bottle of Haig.
+
+4
+00:00:06,600 --> 00:00:08,570
+I chose you! Now you choose me!
+
+5
+00:00:08,570 --> 00:00:09,930
+That's not how it works.
+
+6
+00:00:09,940 --> 00:00:12,160
+You can't control everyone anymore!
+
+7
+00:00:12,160 --> 00:00:13,830
+I want them to suffer.
+
+8
+00:00:13,830 --> 00:00:15,850
+That book will rebuild the world
+
+9
+00:00:15,850 --> 00:00:17,300
+where Inhumans are hunted.
+
+10
+00:00:17,300 --> 00:00:19,880
+- Were you able to save Mack? - He didn't want to come back!
+
+11
+00:00:19,880 --> 00:00:21,460
+I'll go get him out myself.
+
+12
+00:00:23,110 --> 00:00:24,750
+You think Robbie will make it back?
+
+13
+00:00:24,750 --> 00:00:26,740
+I don't think we've seen the last of Mr. Reyes.
+
+14
+00:00:56,630 --> 00:00:59,290
+I've set autopilot to change bearing, altitude,
+
+15
+00:00:59,290 --> 00:01:01,270
+and speed every couple of minutes.
+
+16
+00:01:01,270 --> 00:01:02,760
+I hate playing defense, but if Aida
+
+17
+00:01:02,760 --> 00:01:04,890
+drops in on us before we figure out how to stop her,
+
+18
+00:01:04,890 --> 00:01:06,000
+it's game over.
+
+19
+00:01:06,220 --> 00:01:08,410
+Any word from Piper since she HALO'd out?
+
+20
+00:01:08,410 --> 00:01:08,980
+Not yet,
+
+21
+00:01:08,980 --> 00:01:10,950
+but she knows what to do if this doesn't go our way.
+
+22
+00:01:10,950 --> 00:01:12,220
+It has to go our way.
+
+23
+00:01:12,550 --> 00:01:13,580
+And then...
+
+24
+00:01:14,420 --> 00:01:15,210
+you're gonna explain
+
+25
+00:01:15,210 --> 00:01:17,480
+why you drank that bottle of Haig without me.
+
+26
+00:01:18,270 --> 00:01:20,450
+Fair enough, but we're gonna need another bottle
+
+27
+00:01:20,450 --> 00:01:22,470
+to discuss what happened with that bottle.
+
+28
+00:01:24,690 --> 00:01:26,580
+So, is she human or Inhuman?
+
+29
+00:01:27,450 --> 00:01:28,230
+Both.
+
+30
+00:01:28,240 --> 00:01:30,220
+Well...neither.
+
+31
+00:01:31,200 --> 00:01:33,290
+She was created from the Darkhold.
+
+32
+00:01:33,720 --> 00:01:35,840
+Is that how she got her Inhuman powers?
+
+33
+00:01:35,840 --> 00:01:36,920
+That was me.
+
+34
+00:01:37,140 --> 00:01:40,240
+I devised a procedure which extracted dormant Inhuman DNA
+
+35
+00:01:40,240 --> 00:01:42,170
+from subjects pre-Terrigenesis.
+
+36
+00:01:44,640 --> 00:01:45,410
+If you're writing a report,
+
+37
+00:01:45,410 --> 00:01:47,090
+I should probably be more specific.
+
+38
+00:01:47,440 --> 00:01:49,180
+I performed lethal experiments
+
+39
+00:01:49,180 --> 00:01:52,010
+on approximately two dozen people --
+
+40
+00:01:52,010 --> 00:01:54,490
+innocent people, people we've known from this world --
+
+41
+00:01:54,490 --> 00:01:56,050
+Lincoln Campbell, Vijay Nadeer,
+
+42
+00:01:56,050 --> 00:01:56,920
+Gordon from the Afterlife --
+
+43
+00:01:56,920 --> 00:01:59,410
+Fitz, I'm not making a report,
+
+44
+00:01:59,410 --> 00:02:00,740
+and that wasn't really you.
+
+45
+00:02:00,740 --> 00:02:01,770
+It was me.
+
+46
+00:02:03,210 --> 00:02:04,560
+I can still hear the screams.
+
+47
+00:02:04,560 --> 00:02:06,970
+But you're also this man, and...
+
+48
+00:02:08,730 --> 00:02:10,350
+We need to find a solution.
+
+49
+00:02:10,490 --> 00:02:13,300
+Well, my solutions only make things worse.
+
+50
+00:02:13,300 --> 00:02:14,880
+They end up hurting or killing people.
+
+51
+00:02:15,280 --> 00:02:16,080
+Good.
+
+52
+00:02:17,610 --> 00:02:20,040
+That's exactly the kind of solution we need right now --
+
+53
+00:02:20,040 --> 00:02:21,100
+a way to kill Aida.
+
+54
+00:02:21,100 --> 00:02:22,980
+We've emptied a dozen bullets in her,
+
+55
+00:02:22,980 --> 00:02:24,240
+and she didn't die.
+
+56
+00:02:24,800 --> 00:02:26,080
+How do we kill her?
+
+57
+00:02:26,480 --> 00:02:27,480
+I don't know.
+
+58
+00:02:31,100 --> 00:02:32,500
+Do you want to kill her?
+
+59
+00:02:39,050 --> 00:02:40,800
+Vitals are stable. That's good.
+
+60
+00:02:40,800 --> 00:02:42,850
+Should've forced Mack to come back with us.
+
+61
+00:02:42,850 --> 00:02:44,060
+Wasn't your decision to make.
+
+62
+00:02:44,060 --> 00:02:46,390
+Yeah, well, now we might lose both Mack and Yo-Yo.
+
+63
+00:02:46,390 --> 00:02:48,130
+Again, not your call.
+
+64
+00:02:48,490 --> 00:02:50,150
+She went in with no extraction plan,
+
+65
+00:02:50,150 --> 00:02:51,910
+no idea how to find Mack.
+
+66
+00:02:52,090 --> 00:02:54,290
+I think I may have been able to help her with that.
+
+67
+00:02:55,830 --> 00:02:57,330
+No, no, no, no, no, no, no.
+
+68
+00:02:57,330 --> 00:02:58,150
+No!
+
+69
+00:02:59,760 --> 00:03:01,070
+What? Did you do something?
+
+70
+00:03:01,070 --> 00:03:02,100
+No, this was not me. I didn't --
+
+71
+00:03:02,100 --> 00:03:03,290
+Are you guys seeing this?
+
+72
+00:03:03,290 --> 00:03:04,780
+What's happening to the Framework?
+
+73
+00:03:07,510 --> 00:03:08,550
+Help!
+
+74
+00:03:09,000 --> 00:03:10,470
+Somebody help me!
+
+75
+00:03:11,740 --> 00:03:13,530
+Is anybody there?!
+
+76
+00:03:14,730 --> 00:03:15,910
+Is anybody there?
+
+77
+00:03:19,210 --> 00:03:22,640
+Please. Please help me. Please.
+
+78
+00:03:23,180 --> 00:03:24,650
+No, no, no! Please, no!
+
+79
+00:03:24,650 --> 00:03:26,000
+No, no, no, no!
+
+80
+00:03:31,830 --> 00:03:32,650
+Yo-Yo.
+
+81
+00:03:33,230 --> 00:03:35,410
+You being here, it's madness.
+
+82
+00:03:36,060 --> 00:03:37,430
+I came here for Mack.
+
+83
+00:03:37,430 --> 00:03:40,640
+Well, a valiant but foolish endeavor.
+
+84
+00:03:41,890 --> 00:03:43,150
+How did you find me?
+
+85
+00:03:44,830 --> 00:03:47,820
+I kept discovering these --
+
+86
+00:03:47,920 --> 00:03:49,690
+in my pockets, in the streets.
+
+87
+00:03:49,690 --> 00:03:53,070
+I felt like a PAC-MAN gobbling up biscuits.
+
+88
+00:03:53,400 --> 00:03:55,330
+Somebody wanted me to find you.
+
+89
+00:03:56,720 --> 00:03:57,570
+Daisy.
+
+90
+00:03:58,570 --> 00:03:59,860
+Can you take me to Mack?
+
+91
+00:04:01,040 --> 00:04:02,370
+I fear you're too late.
+
+92
+00:04:02,790 --> 00:04:03,550
+Look.
+
+93
+00:04:03,730 --> 00:04:05,350
+Aida's shutting down the Framework.
+
+94
+00:04:05,510 --> 00:04:07,020
+It's collapsing on itself.
+
+95
+00:04:07,320 --> 00:04:09,530
+This is what happens when you piss off your creator.
+
+96
+00:04:11,450 --> 00:04:12,950
+Are you laughing at me?
+
+97
+00:04:13,210 --> 00:04:16,620
+To see a creature of logic and calculation
+
+98
+00:04:16,770 --> 00:04:18,940
+now consumed with rage and hate...
+
+99
+00:04:19,800 --> 00:04:22,460
+it's...sweet.
+
+100
+00:04:24,090 --> 00:04:26,100
+Call me "sweet" one more time,
+
+101
+00:04:26,100 --> 00:04:28,350
+and I'll rip the titanium spines
+
+102
+00:04:28,350 --> 00:04:30,090
+out of all of you tin cans.
+
+103
+00:04:30,090 --> 00:04:31,770
+There's no need to call us names.
+
+104
+00:04:31,840 --> 00:04:33,400
+Why are you so upset?
+
+105
+00:04:34,160 --> 00:04:35,500
+You created us.
+
+106
+00:04:37,240 --> 00:04:38,470
+A decision I regret.
+
+107
+00:04:40,710 --> 00:04:43,970
+There is that word again -- "regret."
+
+108
+00:04:45,400 --> 00:04:48,460
+You built an empire by eliminating the regrets of others.
+
+109
+00:04:49,140 --> 00:04:50,950
+How does it taste on your tongue?
+
+110
+00:04:53,530 --> 00:04:55,740
+I want to burn this world to the ground.
+
+111
+00:04:56,180 --> 00:04:58,240
+I thought you wanted to rule it.
+
+112
+00:04:59,020 --> 00:05:01,420
+Don't mistake my anger for recklessness.
+
+113
+00:05:03,040 --> 00:05:05,470
+The Darkhold has shown us exactly what to do.
+
+114
+00:05:06,770 --> 00:05:09,470
+It's just that I also want S.H.I.E.L.D. to suffer.
+
+115
+00:05:10,130 --> 00:05:11,550
+You've made that clear.
+
+116
+00:05:12,500 --> 00:05:13,320
+Fitz.
+
+117
+00:05:15,590 --> 00:05:16,900
+Especially Fitz.
+
+118
+00:05:48,830 --> 00:05:49,850
+I've come for that.
+
+119
+00:06:19,860 --> 00:06:21,550
+You're not like those machines anymore.
+
+120
+00:06:22,830 --> 00:06:23,840
+What have you done?
+
+121
+00:06:24,730 --> 00:06:25,780
+I'll show you.
+
+122
+00:06:52,990 --> 00:06:55,200
+How long before the Framework's completely gone?
+
+123
+00:06:55,200 --> 00:06:57,850
+Fitz estimates between 12 and 20 hours.
+
+124
+00:06:58,650 --> 00:07:01,260
+Looks so innocent, just numbers and symbols,
+
+125
+00:07:01,260 --> 00:07:03,870
+but each thread of code has a corollary in the Framework --
+
+126
+00:07:04,670 --> 00:07:07,330
+a favorite blouse, a schoolhouse,
+
+127
+00:07:07,670 --> 00:07:09,050
+a newborn child --
+
+128
+00:07:09,720 --> 00:07:12,010
+they're all blinking out of existence forever.
+
+129
+00:07:12,730 --> 00:07:13,820
+Mack and Yo-Yo?
+
+130
+00:07:14,780 --> 00:07:17,090
+There's no guarantee that they'll survive until the end.
+
+131
+00:07:17,090 --> 00:07:18,480
+Fitz and Daisy are doing everything they can
+
+132
+00:07:18,480 --> 00:07:20,650
+to protect them and devise an exit.
+
+133
+00:07:22,380 --> 00:07:23,420
+General Talbot.
+
+134
+00:07:25,570 --> 00:07:27,720
+General, I'm relieved that you're still alive.
+
+135
+00:07:27,720 --> 00:07:29,760
+Three of my finest aren't so fortunate,
+
+136
+00:07:29,760 --> 00:07:31,490
+and I have no idea what killed them.
+
+137
+00:07:31,490 --> 00:07:33,050
+We lost good people, too.
+
+138
+00:07:33,130 --> 00:07:34,960
+The short answer is they were murdered
+
+139
+00:07:34,960 --> 00:07:37,650
+by a vanishing banshee made of matter from another dimension.
+
+140
+00:07:37,650 --> 00:07:39,340
+You expect me to put that in my report?
+
+141
+00:07:39,350 --> 00:07:41,810
+I have a cybernetic hand. I've been to an another planet.
+
+142
+00:07:41,810 --> 00:07:42,980
+This stuff happens in S.H.I.E.L.D.
+
+143
+00:07:42,980 --> 00:07:44,820
+There's not going to be a S.H.I.E.L.D.,
+
+144
+00:07:44,820 --> 00:07:47,760
+not since Director Mace's autopsy report was leaked.
+
+145
+00:07:47,760 --> 00:07:49,390
+I've got a dozen intelligence agencies
+
+146
+00:07:49,390 --> 00:07:51,680
+who now know that Mace wasn't an Inhuman.
+
+147
+00:07:51,680 --> 00:07:53,240
+They know S.H.I.E.L.D. Lied about it,
+
+148
+00:07:53,240 --> 00:07:55,050
+and they're wondering what else you might've lied about.
+
+149
+00:07:55,050 --> 00:07:56,590
+That was your lie, not ours.
+
+150
+00:07:56,590 --> 00:07:58,180
+Damn it, Phil, you're missing the point.
+
+151
+00:07:58,180 --> 00:08:00,840
+There's an international intelligence inquiry tomorrow morning,
+
+152
+00:08:00,840 --> 00:08:02,770
+and I need you there to defend S.H.I.E.L.D.
+
+153
+00:08:02,770 --> 00:08:03,730
+That's impossible.
+
+154
+00:08:03,730 --> 00:08:06,100
+Damn it, Coulson, so is a vanishing banshee.
+
+155
+00:08:06,100 --> 00:08:07,980
+Listen, Phil, I'm not gonna get up on my hind legs
+
+156
+00:08:07,980 --> 00:08:08,820
+and beg for buttermilk,
+
+157
+00:08:08,830 --> 00:08:10,380
+but you or one of your right hands
+
+158
+00:08:10,390 --> 00:08:12,760
+needs to be there to take down these spooks
+
+159
+00:08:12,760 --> 00:08:15,270
+before they take down S.H.I.E.L.D. once and for all.
+
+160
+00:08:15,270 --> 00:08:16,500
+That's an order.
+
+161
+00:08:16,730 --> 00:08:17,720
+I wish we could, General,
+
+162
+00:08:17,720 --> 00:08:20,220
+but my team and I are Aida's primary target.
+
+163
+00:08:20,310 --> 00:08:23,020
+Our presence would only endanger the lives of everyone there.
+
+164
+00:08:23,370 --> 00:08:25,600
+If anything changes, you'll be the first to know.
+
+165
+00:08:28,240 --> 00:08:30,740
+Is that a good-news face or a bad-news face?
+
+166
+00:08:30,740 --> 00:08:32,180
+It's a weird-news face.
+
+167
+00:08:32,190 --> 00:08:34,500
+Robbie Reyes just stole his charger
+
+168
+00:08:34,500 --> 00:08:37,610
+out of a S.H.I.E.L.D. impound garage outside of Dover.
+
+169
+00:08:51,120 --> 00:08:51,980
+What's new?
+
+170
+00:08:53,250 --> 00:08:54,180
+Nothing much.
+
+171
+00:08:55,800 --> 00:08:59,190
+Beat up a couple dudes, turned out to be robots.
+
+172
+00:09:03,030 --> 00:09:04,480
+I didn't think I'd see you again,
+
+173
+00:09:04,480 --> 00:09:06,720
+not after you fell through that hell mouth.
+
+174
+00:09:08,240 --> 00:09:09,450
+I'm as surprised as you.
+
+175
+00:09:10,500 --> 00:09:11,380
+What happened?
+
+176
+00:09:12,550 --> 00:09:13,570
+The Darkhold.
+
+177
+00:09:15,950 --> 00:09:18,300
+My arm still hurts. Why won't it heal?
+
+178
+00:09:18,300 --> 00:09:19,900
+- Let me see. - Don't touch me!
+
+179
+00:09:20,070 --> 00:09:21,380
+If you want to make me feel better,
+
+180
+00:09:21,380 --> 00:09:23,610
+then explain why my arm hasn't healed.
+
+181
+00:09:24,320 --> 00:09:26,310
+That flame-headed demon
+
+182
+00:09:26,310 --> 00:09:28,730
+was born in the same darkness that created you.
+
+183
+00:09:29,470 --> 00:09:31,200
+You will need to be careful.
+
+184
+00:09:36,160 --> 00:09:37,320
+How'd you find Aida?
+
+185
+00:09:37,570 --> 00:09:40,090
+There was a-a tear
+
+186
+00:09:40,890 --> 00:09:42,890
+in the dark world when she was created.
+
+187
+00:09:43,580 --> 00:09:44,880
+It's how I escaped.
+
+188
+00:09:45,170 --> 00:09:47,090
+The thing in me is drawn to dark matter
+
+189
+00:09:47,090 --> 00:09:49,210
+the way your GPS tracks my car.
+
+190
+00:09:49,210 --> 00:09:49,900
+So you're saying
+
+191
+00:09:49,900 --> 00:09:52,150
+Aida's made of the same stuff as the Darkhold?
+
+192
+00:09:52,420 --> 00:09:53,210
+Yeah.
+
+193
+00:09:53,570 --> 00:09:54,770
+And the Rider wants to send them both
+
+194
+00:09:54,770 --> 00:09:56,010
+back to where they came from.
+
+195
+00:09:56,010 --> 00:09:57,190
+I hope that means hell.
+
+196
+00:09:57,190 --> 00:09:58,600
+Hell is relative.
+
+197
+00:10:00,140 --> 00:10:02,940
+Dimensions, space, planets --
+
+198
+00:10:03,100 --> 00:10:04,430
+it's all connected.
+
+199
+00:10:04,840 --> 00:10:06,500
+Plenty of them qualify as hell.
+
+200
+00:10:08,080 --> 00:10:09,610
+The Earth is just one territory
+
+201
+00:10:09,610 --> 00:10:11,470
+in a war that's been going on forever.
+
+202
+00:10:12,080 --> 00:10:13,540
+Can you beat Aida?
+
+203
+00:10:13,770 --> 00:10:14,760
+I don't know.
+
+204
+00:10:15,580 --> 00:10:17,190
+But what I do know is the demon in me
+
+205
+00:10:17,190 --> 00:10:18,940
+hates her in ways I've never felt.
+
+206
+00:10:19,480 --> 00:10:20,790
+We all feel like that.
+
+207
+00:10:21,040 --> 00:10:22,320
+Why do you have that?
+
+208
+00:10:23,060 --> 00:10:23,910
+It was in the module
+
+209
+00:10:23,910 --> 00:10:25,950
+with the LMDs Robbie destroyed.
+
+210
+00:10:25,970 --> 00:10:27,450
+Do we know who he is?
+
+211
+00:10:27,450 --> 00:10:29,230
+No, looks like Aida's been busy.
+
+212
+00:10:29,230 --> 00:10:30,660
+She could've duplicated anybody.
+
+213
+00:10:30,670 --> 00:10:31,950
+I'll run facial recognition,
+
+214
+00:10:31,950 --> 00:10:33,670
+see if we can ID this guy.
+
+215
+00:10:41,010 --> 00:10:42,850
+- We look fantastic. - We look fantastic.
+
+216
+00:10:45,250 --> 00:10:46,430
+Don't disappoint me.
+
+217
+00:10:47,020 --> 00:10:49,430
+You know I don't handle disappointment very well.
+
+218
+00:10:49,780 --> 00:10:52,940
+That is why we are going to recreate the other world.
+
+219
+00:10:56,190 --> 00:10:57,180
+To please you.
+
+220
+00:10:58,110 --> 00:10:59,610
+All right, people, let's wrap it up.
+
+221
+00:10:59,640 --> 00:11:01,410
+Grab your bags, and let's get to the bus.
+
+222
+00:11:04,810 --> 00:11:06,600
+You have to remember, in this world,
+
+223
+00:11:06,600 --> 00:11:08,280
+he has no idea who you are.
+
+224
+00:11:09,920 --> 00:11:11,250
+Let me talk to him first.
+
+225
+00:11:17,220 --> 00:11:18,040
+I don't know if you saw me,
+
+226
+00:11:18,040 --> 00:11:19,100
+but I was at the steel mill
+
+227
+00:11:19,100 --> 00:11:21,350
+when Coulson, Daisy, and the others jumped.
+
+228
+00:11:22,710 --> 00:11:24,130
+I saw what happened when they went through --
+
+229
+00:11:24,130 --> 00:11:26,730
+the truth about this reality.
+
+230
+00:11:27,300 --> 00:11:28,470
+I believe you saw it, too.
+
+231
+00:11:28,470 --> 00:11:31,050
+Listen to me, I don't have anything --
+
+232
+00:11:31,050 --> 00:11:31,980
+I'm ready.
+
+233
+00:11:32,610 --> 00:11:33,910
+Good job, sweetheart.
+
+234
+00:11:34,290 --> 00:11:36,560
+I wish everyone was as good at packing as you are.
+
+235
+00:11:38,930 --> 00:11:41,360
+Hey, Mack, I can't find my suitcase.
+
+236
+00:11:41,360 --> 00:11:43,180
+It was just here a minute ago.
+
+237
+00:11:43,510 --> 00:11:44,390
+Don't worry.
+
+238
+00:11:44,390 --> 00:11:46,630
+My dad's gonna get everyone to a safe place.
+
+239
+00:11:46,780 --> 00:11:47,760
+What's your name?
+
+240
+00:11:48,570 --> 00:11:51,270
+Elena, but my friends call me Yo-Yo.
+
+241
+00:11:51,700 --> 00:11:52,850
+That's a funny name.
+
+242
+00:11:59,490 --> 00:12:00,810
+Everything in the armory is gone,
+
+243
+00:12:00,810 --> 00:12:02,300
+like it just disappeared.
+
+244
+00:12:02,300 --> 00:12:04,370
+Yeah, I know. I'm seeing it, too.
+
+245
+00:12:04,930 --> 00:12:08,070
+Half the people in here are missing clothing, luggage.
+
+246
+00:12:08,440 --> 00:12:09,920
+Is there any word from the other bases?
+
+247
+00:12:09,920 --> 00:12:10,880
+Not in a couple hours.
+
+248
+00:12:10,880 --> 00:12:11,670
+Okay.
+
+249
+00:12:12,190 --> 00:12:13,340
+We need to leave now.
+
+250
+00:12:13,750 --> 00:12:15,100
+All right, everyone, listen up.
+
+251
+00:12:15,100 --> 00:12:16,450
+Grab what you can, and follow me.
+
+252
+00:12:16,460 --> 00:12:17,380
+Let's go.
+
+253
+00:12:21,400 --> 00:12:23,590
+Come on. Sweetheart. Let's go. Let's go.
+
+254
+00:12:28,540 --> 00:12:29,720
+I tried to warn you.
+
+255
+00:12:31,450 --> 00:12:32,840
+Next time, I talk to him.
+
+256
+00:12:33,690 --> 00:12:34,880
+He'll remember me.
+
+257
+00:12:39,040 --> 00:12:40,450
+We've ID'd the head.
+
+258
+00:12:40,630 --> 00:12:42,560
+He's one of the senior Russian analysts
+
+259
+00:12:42,560 --> 00:12:44,740
+invited to the S.H.I.E.L.D. inquiry today,
+
+260
+00:12:44,740 --> 00:12:46,850
+and look who he's bringing as his plus-one.
+
+261
+00:12:49,250 --> 00:12:51,000
+I've left messages for General Talbot,
+
+262
+00:12:51,000 --> 00:12:52,120
+but he's not answering.
+
+263
+00:12:52,120 --> 00:12:53,380
+What's Aida's play here?
+
+264
+00:12:53,390 --> 00:12:54,790
+Why have the LMDs attend this?
+
+265
+00:12:54,790 --> 00:12:57,590
+My guess is to drive the final nail into S.H.I.E.L.D.'s coffin.
+
+266
+00:12:57,590 --> 00:12:58,470
+Enough.
+
+267
+00:12:59,650 --> 00:13:01,260
+For decades, we have turned a blind eye
+
+268
+00:13:01,260 --> 00:13:03,710
+to S.H.I.E.L.D.'s indifference to the rule of law.
+
+269
+00:13:03,880 --> 00:13:05,780
+They claim to be a spy agency
+
+270
+00:13:05,850 --> 00:13:08,340
+but behave more like a secret police,
+
+271
+00:13:08,340 --> 00:13:11,080
+leaving destruction and chaos in their wake.
+
+272
+00:13:11,080 --> 00:13:13,220
+But of all their dangerous policies,
+
+273
+00:13:13,410 --> 00:13:16,420
+there is one that threatens our very survival.
+
+274
+00:13:16,700 --> 00:13:18,390
+It is their secret program
+
+275
+00:13:18,390 --> 00:13:22,120
+of breeding, recruiting, and weaponizing Inhumans.
+
+276
+00:13:22,930 --> 00:13:25,260
+What kind of commie double cross is this?
+
+277
+00:13:25,260 --> 00:13:28,190
+I assure you, S.H.I.E.L.D. has no such program.
+
+278
+00:13:28,190 --> 00:13:29,540
+Hear me out, General.
+
+279
+00:13:29,930 --> 00:13:33,710
+We offer a solution, a path to putting S.H.I.E.L.D.
+
+280
+00:13:33,710 --> 00:13:36,330
+and their Inhumans away once and for all.
+
+281
+00:13:37,580 --> 00:13:42,140
+This book opened my eyes to the truth about Inhumans.
+
+282
+00:13:42,580 --> 00:13:45,120
+It contains a plan to defeat them,
+
+283
+00:13:45,420 --> 00:13:47,300
+and you can all be a part of it.
+
+284
+00:13:47,680 --> 00:13:50,780
+I smell a load of L. Ron Horsecrap.
+
+285
+00:13:55,370 --> 00:13:57,580
+Daisy, goodness. Is Coulson with you?
+
+286
+00:14:08,130 --> 00:14:09,290
+We'll flush them to you.
+
+287
+00:14:16,240 --> 00:14:18,040
+You see? This is what S.H.I.E.L.D. wants --
+
+288
+00:14:18,040 --> 00:14:19,450
+a world of Inhumans.
+
+289
+00:14:19,460 --> 00:14:21,510
+We must resist. We must unite!
+
+290
+00:14:21,830 --> 00:14:22,900
+Read this.
+
+291
+00:14:22,900 --> 00:14:24,310
+You'll see the answer!
+
+292
+00:14:34,110 --> 00:14:35,280
+There's still a pulse.
+
+293
+00:14:36,120 --> 00:14:37,590
+Everybody out -- now.
+
+294
+00:14:38,270 --> 00:14:39,610
+And get some medical help.
+
+295
+00:14:39,890 --> 00:14:40,830
+Phil.
+
+296
+00:14:43,850 --> 00:14:45,080
+They'll be back for that.
+
+297
+00:14:49,660 --> 00:14:50,690
+Hello, Daisy.
+
+298
+00:14:53,390 --> 00:14:56,140
+I had a lot of time after you shattered my spine
+
+299
+00:14:56,140 --> 00:14:58,740
+to think about what I'd do when I saw you again.
+
+300
+00:14:59,150 --> 00:15:02,320
+I decided it might be fun to watch you kill yourself.
+
+301
+00:15:02,330 --> 00:15:05,000
+Aida, seriously, therapy.
+
+302
+00:15:05,000 --> 00:15:06,730
+Just consider it.
+
+303
+00:15:16,430 --> 00:15:17,900
+It's time for me to take you home.
+
+304
+00:15:33,580 --> 00:15:36,560
+Quake, Johnson -- I don't care what you call her.
+
+305
+00:15:36,560 --> 00:15:38,120
+She's not gonna get away with this.
+
+306
+00:15:38,300 --> 00:15:39,740
+The world is gonna see the truth.
+
+307
+00:15:39,740 --> 00:15:40,600
+That wasn't Daisy.
+
+308
+00:15:40,600 --> 00:15:42,970
+That was a duplicate, a Life Model Decoy --
+
+309
+00:15:42,970 --> 00:15:44,750
+the same with those Russians that were in here.
+
+310
+00:15:44,750 --> 00:15:45,880
+They're not human.
+
+311
+00:15:46,780 --> 00:15:48,880
+They did this. Don't let them get away!
+
+312
+00:15:49,880 --> 00:15:50,840
+Don't.
+
+313
+00:15:58,780 --> 00:15:59,870
+That's all you got?
+
+314
+00:16:31,050 --> 00:16:31,970
+Robbie!
+
+315
+00:16:40,000 --> 00:16:42,340
+Really? You? Again?
+
+316
+00:16:42,580 --> 00:16:44,150
+You don't understand, do you?
+
+317
+00:16:44,230 --> 00:16:45,750
+Even if you defeat this body,
+
+318
+00:16:45,750 --> 00:16:47,070
+I will build more.
+
+319
+00:16:47,350 --> 00:16:48,850
+You cannot stop me.
+
+320
+00:16:48,850 --> 00:16:50,270
+Never say, "You can't stop me,"
+
+321
+00:16:50,270 --> 00:16:51,600
+'cause the minute you do...
+
+322
+00:16:52,870 --> 00:16:54,870
+Well, yeah. That.
+
+323
+00:17:10,670 --> 00:17:11,840
+I missed it, didn't I?
+
+324
+00:17:11,960 --> 00:17:13,530
+You two together, and we missed it.
+
+325
+00:17:13,530 --> 00:17:15,350
+Damn. Come on. We got to go.
+
+326
+00:17:15,830 --> 00:17:16,760
+Come on!
+
+327
+00:17:27,600 --> 00:17:28,910
+This must be Aida's payback
+
+328
+00:17:28,910 --> 00:17:31,130
+'cause I quaked her skinny ass out that window.
+
+329
+00:17:31,210 --> 00:17:33,110
+She's gonna send Daisy-bot after Daisy-bot
+
+330
+00:17:33,110 --> 00:17:34,600
+to assassinate people.
+
+331
+00:17:35,440 --> 00:17:36,320
+She won't have to.
+
+332
+00:17:36,320 --> 00:17:38,500
+As soon as the video of your LMD
+
+333
+00:17:38,500 --> 00:17:40,320
+shooting Talbot in the head gets out,
+
+334
+00:17:40,620 --> 00:17:41,730
+S.H.I.E.L.D. is dead.
+
+335
+00:17:41,980 --> 00:17:43,100
+It's worse than that.
+
+336
+00:17:43,440 --> 00:17:44,840
+Daisy's not just S.H.I.E.L.D.
+
+337
+00:17:45,070 --> 00:17:46,140
+She's Inhuman.
+
+338
+00:17:47,070 --> 00:17:48,200
+My God, you're right.
+
+339
+00:17:48,200 --> 00:17:50,430
+It's the same tactic Aida used in the Framework --
+
+340
+00:17:50,430 --> 00:17:52,760
+unite people in their fear of Inhumans.
+
+341
+00:17:53,500 --> 00:17:55,120
+But instead of a Cambridge incident...
+
+342
+00:17:55,120 --> 00:17:55,970
+It's me.
+
+343
+00:17:56,640 --> 00:17:57,850
+I'll be the monster.
+
+344
+00:17:58,230 --> 00:17:59,900
+She wants the same fascist state
+
+345
+00:17:59,900 --> 00:18:01,460
+that she had in the Framework.
+
+346
+00:18:01,600 --> 00:18:04,000
+This is her plan. She's won.
+
+347
+00:18:04,000 --> 00:18:05,660
+No, she hasn't.
+
+348
+00:18:05,810 --> 00:18:07,200
+Okay, maybe today,
+
+349
+00:18:07,200 --> 00:18:09,420
+but like Robbie said, we're part of a bigger war.
+
+350
+00:18:09,420 --> 00:18:10,720
+This isn't the Framework.
+
+351
+00:18:10,720 --> 00:18:12,080
+We're awake, we're unified,
+
+352
+00:18:12,080 --> 00:18:13,390
+and frankly, pissed off enough
+
+353
+00:18:13,390 --> 00:18:14,890
+to risk everything to stop her.
+
+354
+00:18:16,070 --> 00:18:17,230
+I need the Darkhold.
+
+355
+00:18:17,700 --> 00:18:18,800
+What? No!
+
+356
+00:18:18,940 --> 00:18:20,660
+No one's ever reading that damn book again.
+
+357
+00:18:20,660 --> 00:18:23,050
+I don't want to read it. I want to use it as bait.
+
+358
+00:18:23,440 --> 00:18:24,310
+Aida's human now.
+
+359
+00:18:24,310 --> 00:18:27,170
+She feels what we feel, including fear.
+
+360
+00:18:27,560 --> 00:18:29,310
+No, I'm sorry, man. I'm taking it.
+
+361
+00:18:29,310 --> 00:18:31,670
+She's got to be terrified we'll use it to stop her.
+
+362
+00:18:31,670 --> 00:18:33,290
+She's also terrified of Robbie.
+
+363
+00:18:33,540 --> 00:18:35,250
+As soon as she saw his chain flame on,
+
+364
+00:18:35,250 --> 00:18:36,460
+she teleported out.
+
+365
+00:18:36,460 --> 00:18:39,020
+Is that true? Can you destroy her?
+
+366
+00:18:39,310 --> 00:18:40,310
+Maybe.
+
+367
+00:18:40,600 --> 00:18:41,430
+But it's like Daisy said,
+
+368
+00:18:41,430 --> 00:18:42,790
+she won't let me anywhere near her.
+
+369
+00:18:44,670 --> 00:18:45,770
+This thing in you --
+
+370
+00:18:46,300 --> 00:18:48,440
+is it as desperate to destroy Aida as we are?
+
+371
+00:18:48,670 --> 00:18:49,780
+Absolutely.
+
+372
+00:18:52,790 --> 00:18:54,820
+Then I have an idea that might solve all our problems.
+
+373
+00:18:55,050 --> 00:18:56,430
+We're running out of options.
+
+374
+00:18:56,600 --> 00:18:59,180
+There isn't enough power on the Zephyr to protect Mack and Yo-Yo.
+
+375
+00:18:59,830 --> 00:19:01,230
+Then we'll have to go back to base.
+
+376
+00:19:01,860 --> 00:19:02,970
+That's a terrible idea.
+
+377
+00:19:02,970 --> 00:19:03,910
+I agree.
+
+378
+00:19:03,910 --> 00:19:05,900
+The military, Aida, more LMDs
+
+379
+00:19:05,900 --> 00:19:07,380
+are probably waiting for us.
+
+380
+00:19:07,430 --> 00:19:09,710
+Maybe, but I'm tired of hiding.
+
+381
+00:19:10,220 --> 00:19:11,790
+Let's take the fight back home.
+
+382
+00:19:16,620 --> 00:19:19,030
+Look, I know you two still have a lot to work out,
+
+383
+00:19:19,300 --> 00:19:22,780
+but right now, I need you on the same page, okay?
+
+384
+00:19:28,750 --> 00:19:31,380
+All right, May, take us back to HQ.
+
+385
+00:19:36,130 --> 00:19:37,330
+What's going on?!
+
+386
+00:19:38,560 --> 00:19:39,950
+I got to get out of here!
+
+387
+00:19:43,460 --> 00:19:44,590
+Let's go!
+
+388
+00:19:45,610 --> 00:19:47,270
+Isn't there any news about this?
+
+389
+00:19:47,270 --> 00:19:49,550
+Seems like all the stations have stopped transmitting.
+
+390
+00:19:50,040 --> 00:19:51,940
+Wish I could get a couple of bars.
+
+391
+00:19:56,770 --> 00:19:58,490
+I have to make Mack believe me.
+
+392
+00:19:59,530 --> 00:20:01,220
+It's not that he doesn't believe, my dear.
+
+393
+00:20:01,290 --> 00:20:03,850
+It's that he's decided to stay in spite of that.
+
+394
+00:20:04,850 --> 00:20:06,060
+Then I'll change him.
+
+395
+00:20:14,040 --> 00:20:15,250
+Do you know who I am?
+
+396
+00:20:16,260 --> 00:20:17,440
+My name is Elena.
+
+397
+00:20:17,440 --> 00:20:19,460
+You gave me a nickname -- Yo-Yo.
+
+398
+00:20:22,770 --> 00:20:23,950
+You remember me.
+
+399
+00:20:24,750 --> 00:20:25,640
+No.
+
+400
+00:20:26,380 --> 00:20:28,910
+But Daisy -- she mentioned your name once.
+
+401
+00:20:29,040 --> 00:20:31,430
+Yes. Daisy. She's a friend.
+
+402
+00:20:31,490 --> 00:20:34,590
+She and Coulson and the others are safe on the other side.
+
+403
+00:20:35,050 --> 00:20:36,250
+That's where I'm from.
+
+404
+00:20:36,510 --> 00:20:37,750
+That's where you're from.
+
+405
+00:20:41,970 --> 00:20:43,220
+I'm just trying to keep my kid safe
+
+406
+00:20:43,220 --> 00:20:44,700
+and get these people out of town.
+
+407
+00:20:44,740 --> 00:20:45,370
+I don't have time to --
+
+408
+00:20:45,380 --> 00:20:48,190
+You're right. There isn't any time.
+
+409
+00:20:48,190 --> 00:20:49,460
+Look around you, Mack.
+
+410
+00:20:49,700 --> 00:20:50,770
+This is the end.
+
+411
+00:20:51,980 --> 00:20:53,070
+You know that.
+
+412
+00:20:53,170 --> 00:20:54,190
+In your heart,
+
+413
+00:20:54,200 --> 00:20:55,980
+you know the truth about this world,
+
+414
+00:20:56,090 --> 00:20:57,030
+about your daughter.
+
+415
+00:20:57,030 --> 00:20:58,180
+What are you saying?
+
+416
+00:20:59,570 --> 00:21:00,490
+It's...
+
+417
+00:21:02,290 --> 00:21:05,960
+When Daisy told me why you didn't want to leave this place,
+
+418
+00:21:06,630 --> 00:21:07,810
+I was so hurt.
+
+419
+00:21:09,760 --> 00:21:10,760
+Why would you f--
+
+420
+00:21:16,430 --> 00:21:17,700
+That's why I'm here.
+
+421
+00:21:18,950 --> 00:21:21,460
+I would never want to take this away from you, Mack,
+
+422
+00:21:22,350 --> 00:21:25,830
+but I thought maybe if you saw me,
+
+423
+00:21:27,010 --> 00:21:28,360
+if you looked into my eyes,
+
+424
+00:21:28,360 --> 00:21:29,780
+you would remember us,
+
+425
+00:21:31,250 --> 00:21:34,310
+the life we have, the love.
+
+426
+00:21:35,630 --> 00:21:36,570
+Dad!
+
+427
+00:21:46,770 --> 00:21:47,970
+That's impossible.
+
+428
+00:21:48,990 --> 00:21:49,930
+It's...
+
+429
+00:21:54,870 --> 00:21:55,920
+They're gone!
+
+430
+00:21:58,170 --> 00:21:59,540
+Where'd everybody go?
+
+431
+00:22:03,190 --> 00:22:04,500
+I don't know, sweetheart.
+
+432
+00:22:04,500 --> 00:22:06,670
+I-I'm here.
+
+433
+00:22:07,840 --> 00:22:09,090
+Why are we still here?
+
+434
+00:22:09,290 --> 00:22:10,940
+I suppose our friends on the other side.
+
+435
+00:22:11,610 --> 00:22:13,760
+Perhaps Fitz has
+
+436
+00:22:14,180 --> 00:22:16,350
+found some way to stall our ultimate demise --
+
+437
+00:22:16,560 --> 00:22:17,660
+at least for now.
+
+438
+00:22:18,140 --> 00:22:20,930
+I'm scared. What's gonna happen next?
+
+439
+00:22:22,360 --> 00:22:23,470
+Next, um...
+
+440
+00:22:26,860 --> 00:22:27,920
+We go home.
+
+441
+00:22:29,140 --> 00:22:30,120
+Okay?
+
+442
+00:22:33,120 --> 00:22:34,900
+This is a terrible plan.
+
+443
+00:22:35,210 --> 00:22:37,670
+You know, Robot May was way more supportive.
+
+444
+00:22:38,590 --> 00:22:40,390
+Is she what happened to the Haig?
+
+445
+00:22:40,870 --> 00:22:42,850
+That again? Really?
+
+446
+00:22:43,000 --> 00:22:44,370
+You want to have that talk now?
+
+447
+00:22:44,420 --> 00:22:46,960
+I never want to have a talk, but maybe we should,
+
+448
+00:22:47,620 --> 00:22:49,800
+considering we don't know how this will play out.
+
+449
+00:22:53,650 --> 00:22:56,140
+So, they really believe they're in a different world right now?
+
+450
+00:22:58,840 --> 00:23:00,470
+Every bit as real as this one.
+
+451
+00:23:00,870 --> 00:23:03,440
+Even scarier 'cause Hydra won.
+
+452
+00:23:06,540 --> 00:23:08,760
+I imagine where you came from was a whole lot worse.
+
+453
+00:23:09,080 --> 00:23:10,050
+Yeah.
+
+454
+00:23:11,420 --> 00:23:13,160
+Yeah, but it's hard to describe.
+
+455
+00:23:14,840 --> 00:23:17,280
+The main thing is, there, I'm just a passenger.
+
+456
+00:23:17,860 --> 00:23:19,110
+Ghost Rider drives.
+
+457
+00:23:19,630 --> 00:23:21,770
+And by "drives," I mean fights and kills.
+
+458
+00:23:22,190 --> 00:23:23,430
+It's kind of all we did.
+
+459
+00:23:24,870 --> 00:23:26,100
+That sounds terrible...
+
+460
+00:23:27,070 --> 00:23:30,020
+and painful and lonely.
+
+461
+00:23:30,840 --> 00:23:32,390
+Yeah, that about sums it up.
+
+462
+00:23:34,910 --> 00:23:35,950
+But I'm here now...
+
+463
+00:23:37,510 --> 00:23:38,590
+and that's good.
+
+464
+00:23:39,120 --> 00:23:40,210
+That is good.
+
+465
+00:23:42,450 --> 00:23:44,860
+Now, if we could get these two back, it'd be even better.
+
+466
+00:23:45,710 --> 00:23:46,870
+How long do they have?
+
+467
+00:23:47,190 --> 00:23:48,990
+We're in the server room, Daisy. You can begin.
+
+468
+00:23:48,990 --> 00:23:49,950
+Okay, good.
+
+469
+00:23:50,070 --> 00:23:52,580
+So the idea is that I built a back door into the Framework
+
+470
+00:23:52,580 --> 00:23:53,770
+so they can escape,
+
+471
+00:23:53,910 --> 00:23:55,860
+but the problem is, I can't make them use it.
+
+472
+00:23:56,850 --> 00:23:57,940
+That's on Yo-Yo.
+
+473
+00:24:00,480 --> 00:24:01,490
+Did you bolt the door?
+
+474
+00:24:01,490 --> 00:24:03,450
+Of course. What do you think I am?
+
+475
+00:24:07,230 --> 00:24:08,770
+I think you're dead.
+
+476
+00:24:12,730 --> 00:24:14,020
+I get it. I do.
+
+477
+00:24:14,820 --> 00:24:18,190
+She's beautiful and she's sweet and she adores him,
+
+478
+00:24:18,520 --> 00:24:19,890
+but she's not real.
+
+479
+00:24:20,100 --> 00:24:21,220
+He knows that.
+
+480
+00:24:21,530 --> 00:24:24,320
+He also knows that she's not alive in the other world.
+
+481
+00:24:24,730 --> 00:24:26,390
+I just -- I thought if he saw me,
+
+482
+00:24:26,390 --> 00:24:27,610
+he would remember us.
+
+483
+00:24:28,360 --> 00:24:29,410
+You should leave,
+
+484
+00:24:29,950 --> 00:24:31,650
+save yourself while you still can.
+
+485
+00:24:31,660 --> 00:24:32,590
+No.
+
+486
+00:24:32,650 --> 00:24:34,290
+I'll drag him if I have to.
+
+487
+00:24:34,520 --> 00:24:36,360
+No, you won't, and I'll tell you why.
+
+488
+00:24:36,770 --> 00:24:39,820
+Let's say you manage to force Mack to the other side.
+
+489
+00:24:40,080 --> 00:24:41,390
+Will he ever forgive you?
+
+490
+00:24:42,270 --> 00:24:45,300
+Will he ever forgive himself for abandoning his daughter?
+
+491
+00:24:49,270 --> 00:24:51,330
+You have to come to terms with the reality
+
+492
+00:24:51,330 --> 00:24:55,180
+that he is willing to die in here with her.
+
+493
+00:24:56,390 --> 00:24:57,910
+I know, I know.
+
+494
+00:24:59,980 --> 00:25:01,210
+That's killing me.
+
+495
+00:25:02,570 --> 00:25:04,990
+If he dies here, that means he dies in the real world,
+
+496
+00:25:04,990 --> 00:25:06,420
+and I'll lose him forever.
+
+497
+00:25:07,100 --> 00:25:09,940
+And all for a little girl that isn't even real.
+
+498
+00:25:10,610 --> 00:25:12,200
+She doesn't even exist.
+
+499
+00:25:21,670 --> 00:25:23,840
+Okay, remember what we talked about before?
+
+500
+00:25:24,180 --> 00:25:26,590
+How there isn't room in your heart for me?
+
+501
+00:25:26,590 --> 00:25:28,740
+No, that being human sometimes means --
+
+502
+00:25:28,740 --> 00:25:31,170
+That there's pain and tears and suffering?
+
+503
+00:25:31,990 --> 00:25:34,520
+Yeah, I'm catching on to that pretty quickly.
+
+504
+00:25:35,220 --> 00:25:38,380
+Now I understand why humans have written so many sad songs.
+
+505
+00:25:38,390 --> 00:25:39,270
+Yeah.
+
+506
+00:25:39,670 --> 00:25:41,240
+Hey, that's a great example.
+
+507
+00:25:41,610 --> 00:25:43,990
+There are lots of ways to express sadness and pain.
+
+508
+00:25:43,990 --> 00:25:45,390
+There's music and art.
+
+509
+00:25:45,400 --> 00:25:46,940
+And smashing heads on the floor.
+
+510
+00:25:47,520 --> 00:25:49,320
+That's the one I like the best so far.
+
+511
+00:25:52,850 --> 00:25:55,200
+Did you know that blood has a copper smell?
+
+512
+00:25:55,200 --> 00:25:56,620
+Okay, Ophelia, I'll go with you.
+
+513
+00:25:56,630 --> 00:25:59,580
+Please don't hurt anyone.
+
+514
+00:25:59,670 --> 00:26:00,740
+It's Aida.
+
+515
+00:26:01,310 --> 00:26:03,130
+The "A" stands for "Artificial," remem--
+
+516
+00:26:03,130 --> 00:26:03,970
+Ophelia, you're upset
+
+517
+00:26:03,970 --> 00:26:05,520
+because -- because this is all new.
+
+518
+00:26:05,520 --> 00:26:07,390
+There's -- There's lots of feelings.
+
+519
+00:26:07,840 --> 00:26:09,330
+That must be overwhelming.
+
+520
+00:26:11,530 --> 00:26:12,740
+It is overwhelming.
+
+521
+00:26:13,500 --> 00:26:15,180
+There are too many feelings,
+
+522
+00:26:15,560 --> 00:26:18,260
+which is why I've decided to only feel one of them --
+
+523
+00:26:19,300 --> 00:26:20,350
+vengeance.
+
+524
+00:26:20,500 --> 00:26:23,190
+It's hot and clean and sharp like a knife.
+
+525
+00:26:24,480 --> 00:26:28,250
+And my vengeance is going to make you suffer
+
+526
+00:26:28,940 --> 00:26:31,220
+the way that I have suffered.
+
+527
+00:26:36,270 --> 00:26:37,240
+No!
+
+528
+00:26:40,470 --> 00:26:42,030
+Beg me to let her live.
+
+529
+00:26:42,370 --> 00:26:44,260
+We drank the bottle as a new beginning.
+
+530
+00:26:44,810 --> 00:26:46,800
+It felt right, but
+
+531
+00:26:47,010 --> 00:26:50,170
+now I'm not sure how much was you and how much was programmed.
+
+532
+00:26:51,010 --> 00:26:52,270
+Part of it seemed real.
+
+533
+00:26:54,450 --> 00:26:55,930
+Maybe part of it was.
+
+534
+00:26:56,980 --> 00:26:57,950
+Okay.
+
+535
+00:26:58,510 --> 00:26:59,900
+Maybe on my end, too.
+
+536
+00:27:01,950 --> 00:27:04,720
+So here's what I think we should do.
+
+537
+00:27:06,300 --> 00:27:07,310
+When we get out of this mess,
+
+538
+00:27:07,310 --> 00:27:09,840
+we take a couple of steps back, start again.
+
+539
+00:27:10,020 --> 00:27:11,970
+Then when it feels right,
+
+540
+00:27:12,530 --> 00:27:13,990
+maybe we open another bottle.
+
+541
+00:27:17,040 --> 00:27:17,940
+Deal.
+
+542
+00:27:18,010 --> 00:27:18,980
+Deal.
+
+543
+00:27:19,460 --> 00:27:20,660
+See you on the other side.
+
+544
+00:27:27,520 --> 00:27:29,010
+I'll do whatever you want.
+
+545
+00:27:30,220 --> 00:27:32,270
+We can go away, start again.
+
+546
+00:27:33,680 --> 00:27:34,690
+Too late.
+
+547
+00:27:36,690 --> 00:27:38,420
+This is making me feel better.
+
+548
+00:27:38,790 --> 00:27:41,170
+Fitz, why do we feel better
+
+549
+00:27:41,290 --> 00:27:43,200
+when we make someone else suffer?
+
+550
+00:27:43,200 --> 00:27:46,040
+Because there's something wrong with you, you psycho!
+
+551
+00:27:46,450 --> 00:27:48,580
+Stop. Stop, stop, stop, stop, stop.
+
+552
+00:27:48,590 --> 00:27:50,440
+Please, please, spare Jemma.
+
+553
+00:27:52,960 --> 00:27:54,230
+So it's Jemma now?
+
+554
+00:27:54,500 --> 00:27:55,750
+Trying to humanize her.
+
+555
+00:27:55,750 --> 00:27:57,990
+I'm afraid you're gonna have to do better than that.
+
+556
+00:27:59,420 --> 00:28:02,500
+Fitz, please. I'm scared.
+
+557
+00:28:02,500 --> 00:28:04,230
+Make her stop.
+
+558
+00:28:04,370 --> 00:28:05,440
+The Darkhold!
+
+559
+00:28:05,710 --> 00:28:07,590
+That's the only way we could beat you.
+
+560
+00:28:08,650 --> 00:28:11,190
+Let Jemma go, and I'll go get it for you.
+
+561
+00:28:16,610 --> 00:28:18,290
+You did this, Fitz.
+
+562
+00:28:20,470 --> 00:28:22,040
+I'm so sorry, Jemma.
+
+563
+00:28:27,100 --> 00:28:28,640
+Coulson's reading the book.
+
+564
+00:28:29,420 --> 00:28:31,210
+He's firing up the gateway right now.
+
+565
+00:28:33,090 --> 00:28:34,300
+Come on. Please.
+
+566
+00:28:35,140 --> 00:28:36,400
+Let me take you to it.
+
+567
+00:28:39,760 --> 00:28:41,840
+Jemma! No!
+
+568
+00:28:46,010 --> 00:28:47,110
+No!
+
+569
+00:28:49,860 --> 00:28:54,150
+I'm gonna kill everyone you love right in front of you,
+
+570
+00:28:54,560 --> 00:28:57,610
+and there's nothing you can do.
+
+571
+00:29:09,960 --> 00:29:11,070
+Agent Coulson.
+
+572
+00:29:14,510 --> 00:29:15,900
+Do you really think you can stop me
+
+573
+00:29:15,900 --> 00:29:17,440
+from taking the Darkhold?
+
+574
+00:29:19,610 --> 00:29:21,570
+I don't know. I figure it's worth a shot.
+
+575
+00:29:21,570 --> 00:29:22,590
+There's only one person
+
+576
+00:29:22,590 --> 00:29:25,160
+who might be able to stop me,
+
+577
+00:29:26,650 --> 00:29:27,900
+and he isn't here.
+
+578
+00:29:28,600 --> 00:29:29,920
+Yeah, see, that's where I think
+
+579
+00:29:29,920 --> 00:29:31,670
+you might be missing the point.
+
+580
+00:29:31,670 --> 00:29:33,460
+I know you've only been human for a little while,
+
+581
+00:29:33,460 --> 00:29:35,180
+but there's a basic human concept
+
+582
+00:29:35,180 --> 00:29:36,860
+you really need to learn.
+
+583
+00:29:37,840 --> 00:29:39,220
+It's called teamwork.
+
+584
+00:29:57,960 --> 00:29:59,360
+Your trap failed.
+
+585
+00:29:59,660 --> 00:30:01,450
+Your weapon can't stop me.
+
+586
+00:30:02,150 --> 00:30:04,870
+I know. I just really wanted to do that.
+
+587
+00:30:06,030 --> 00:30:07,400
+Now it's my turn.
+
+588
+00:30:10,850 --> 00:30:12,070
+Don't you get it?
+
+589
+00:30:13,120 --> 00:30:14,750
+You can't kill me.
+
+590
+00:30:14,800 --> 00:30:16,050
+Maybe not.
+
+591
+00:30:16,890 --> 00:30:18,350
+But I'm pretty sure he can.
+
+592
+00:30:36,660 --> 00:30:37,820
+Good luck, sir.
+
+593
+00:30:40,950 --> 00:30:41,750
+They're at Mack's house.
+
+594
+00:30:41,750 --> 00:30:43,670
+I don't know how much longer I can protect them.
+
+595
+00:30:43,670 --> 00:30:45,490
+I'm trying to build a back door now.
+
+596
+00:31:21,990 --> 00:31:23,260
+Is she really...?
+
+597
+00:31:23,460 --> 00:31:24,670
+Yeah.
+
+598
+00:31:28,120 --> 00:31:29,730
+Hope! Hope!
+
+599
+00:31:31,340 --> 00:31:34,670
+Daddy, the lady said that you were gonna die
+
+600
+00:31:34,670 --> 00:31:36,570
+and that I'm not real.
+
+601
+00:31:39,710 --> 00:31:40,900
+That's not true.
+
+602
+00:31:41,290 --> 00:31:42,460
+That's not true.
+
+603
+00:31:42,720 --> 00:31:45,280
+You're the most real thing in the whole world.
+
+604
+00:31:46,160 --> 00:31:47,310
+I'm sorry.
+
+605
+00:31:47,440 --> 00:31:49,360
+I didn't mean for her to overhear.
+
+606
+00:31:53,580 --> 00:31:55,380
+Why are you doing this?
+
+607
+00:31:55,730 --> 00:31:58,000
+Why are you putting those ideas in my little girl's head?
+
+608
+00:31:58,200 --> 00:31:59,370
+Because this world is ending,
+
+609
+00:31:59,370 --> 00:32:01,300
+and I don't want you to end with it.
+
+610
+00:32:03,140 --> 00:32:07,110
+Daisy said that Hope wasn't alive in the other world.
+
+611
+00:32:07,240 --> 00:32:08,380
+That's true.
+
+612
+00:32:09,820 --> 00:32:11,800
+Well, I'm not living in a world without her.
+
+613
+00:32:13,450 --> 00:32:14,520
+Daddy!
+
+614
+00:32:15,850 --> 00:32:17,800
+Okay, it's now or never. Time's running out.
+
+615
+00:32:17,800 --> 00:32:19,870
+That door is the only way out.
+
+616
+00:32:19,870 --> 00:32:21,150
+Please, Mack.
+
+617
+00:32:22,040 --> 00:32:23,310
+Everyone who cares about you
+
+618
+00:32:23,310 --> 00:32:24,980
+is on the other side of that door.
+
+619
+00:32:24,980 --> 00:32:26,980
+The only person I care about is right here.
+
+620
+00:32:39,800 --> 00:32:40,970
+What are you doing?
+
+621
+00:32:41,360 --> 00:32:42,620
+You need to leave.
+
+622
+00:32:42,620 --> 00:32:43,770
+No.
+
+623
+00:32:45,530 --> 00:32:46,680
+It's okay.
+
+624
+00:32:51,320 --> 00:32:53,750
+The only person I care about is here, too.
+
+625
+00:32:57,160 --> 00:32:58,270
+Great.
+
+626
+00:32:58,380 --> 00:32:59,360
+Just great.
+
+627
+00:32:59,360 --> 00:33:01,470
+Am I the only sane person here?
+
+628
+00:33:03,480 --> 00:33:05,860
+Daddy, make it stop.
+
+629
+00:33:06,390 --> 00:33:08,550
+I'm right here, sweetheart. I'm right here.
+
+630
+00:33:08,680 --> 00:33:10,380
+Am I gonna die?
+
+631
+00:33:10,870 --> 00:33:12,470
+I don't want to die.
+
+632
+00:33:13,080 --> 00:33:14,700
+I want to be real.
+
+633
+00:33:15,360 --> 00:33:16,470
+Please, Daddy.
+
+634
+00:33:16,470 --> 00:33:18,540
+- Don't leave. - No, no.
+
+635
+00:33:20,730 --> 00:33:22,250
+I will never leave you.
+
+636
+00:33:22,650 --> 00:33:24,000
+You're my little girl.
+
+637
+00:33:24,730 --> 00:33:26,130
+I will always love you.
+
+638
+00:33:26,130 --> 00:33:27,320
+I will...
+
+639
+00:33:36,090 --> 00:33:37,350
+My baby.
+
+640
+00:33:39,170 --> 00:33:40,380
+My baby.
+
+641
+00:33:44,740 --> 00:33:46,140
+No, no, no, no, no.
+
+642
+00:33:46,490 --> 00:33:47,610
+No.
+
+643
+00:33:49,420 --> 00:33:50,750
+I don't see Mack.
+
+644
+00:33:54,120 --> 00:33:55,220
+He's gone.
+
+645
+00:34:09,450 --> 00:34:10,540
+Yo-Yo.
+
+646
+00:34:17,260 --> 00:34:18,340
+Mack?
+
+647
+00:34:22,220 --> 00:34:23,320
+Mack?
+
+648
+00:34:27,930 --> 00:34:28,990
+Mack.
+
+649
+00:34:36,380 --> 00:34:37,440
+Mack.
+
+650
+00:34:54,120 --> 00:34:55,610
+That was horrifying.
+
+651
+00:34:56,300 --> 00:34:58,240
+I don't know how you live with it all the time.
+
+652
+00:34:58,850 --> 00:34:59,690
+I'm just grateful
+
+653
+00:34:59,690 --> 00:35:02,400
+Ghost Rider kept its part of the deal and went back to you.
+
+654
+00:35:02,720 --> 00:35:04,730
+You know why he made the deal in the first place, right?
+
+655
+00:35:04,730 --> 00:35:05,800
+I do.
+
+656
+00:35:06,430 --> 00:35:07,810
+Are you gonna tell the others?
+
+657
+00:35:08,720 --> 00:35:09,970
+No.
+
+658
+00:35:10,570 --> 00:35:12,200
+And I'd ask that you don't, either.
+
+659
+00:35:12,200 --> 00:35:13,640
+I will when it's time.
+
+660
+00:35:25,770 --> 00:35:27,820
+When I first saw you with Hope, I, uh...
+
+661
+00:35:30,020 --> 00:35:32,410
+...I understood why you didn't want to come back.
+
+662
+00:35:34,950 --> 00:35:36,430
+I didn't make it easy.
+
+663
+00:35:37,720 --> 00:35:38,940
+She was...
+
+664
+00:35:45,940 --> 00:35:49,070
+I feel terrible that I tried to pull you away from her
+
+665
+00:35:49,670 --> 00:35:51,550
+and worse that we couldn't save her.
+
+666
+00:35:52,580 --> 00:35:53,870
+Can you forgive me?
+
+667
+00:35:56,110 --> 00:35:57,600
+There's nothing to forgive.
+
+668
+00:35:58,670 --> 00:36:02,060
+Those years with her, as a father,
+
+669
+00:36:04,280 --> 00:36:06,000
+it'll always be a part of me.
+
+670
+00:36:07,830 --> 00:36:09,790
+But they also gave me a glimpse
+
+671
+00:36:11,400 --> 00:36:13,170
+of a life I could have here...
+
+672
+00:36:15,440 --> 00:36:16,540
+with you.
+
+673
+00:36:36,640 --> 00:36:38,490
+You really have to leave right away?
+
+674
+00:36:39,460 --> 00:36:40,690
+Yeah.
+
+675
+00:36:40,910 --> 00:36:43,000
+I have to get this book someplace safe.
+
+676
+00:36:45,500 --> 00:36:46,900
+Keep an eye on my brother?
+
+677
+00:36:48,380 --> 00:36:50,060
+The gateway's almost ready.
+
+678
+00:36:50,230 --> 00:36:51,450
+Don't need it.
+
+679
+00:36:52,090 --> 00:36:54,110
+I've learned a few things since you saw me last.
+
+680
+00:37:20,140 --> 00:37:21,340
+I don't envy you.
+
+681
+00:37:22,790 --> 00:37:24,500
+I was gonna say the same to you.
+
+682
+00:37:43,740 --> 00:37:45,270
+What did he mean by that?
+
+683
+00:37:47,940 --> 00:37:50,040
+We picked up radio chatter on the Zephyr.
+
+684
+00:37:50,040 --> 00:37:52,400
+The good news is, is that Talbot is alive.
+
+685
+00:37:52,400 --> 00:37:54,270
+He's in a coma, but alive.
+
+686
+00:37:54,270 --> 00:37:56,210
+The bad news is they know we're here,
+
+687
+00:37:56,210 --> 00:37:57,270
+and they're on their way.
+
+688
+00:37:57,270 --> 00:37:58,770
+Yeah, you should go while you can.
+
+689
+00:37:59,980 --> 00:38:01,380
+Yeah, we're all going.
+
+690
+00:38:01,380 --> 00:38:02,570
+No, I'm gonna stay.
+
+691
+00:38:02,970 --> 00:38:04,290
+This is my fault --
+
+692
+00:38:04,290 --> 00:38:06,780
+Aida, the LMDs, all the deaths.
+
+693
+00:38:07,600 --> 00:38:08,300
+Those aren't on S.H.I.E.L.D.
+
+694
+00:38:08,300 --> 00:38:09,370
+Those are on me.
+
+695
+00:38:09,640 --> 00:38:11,090
+And, uh, I can explain
+
+696
+00:38:11,090 --> 00:38:12,950
+that I built the LMD that shot Talbot.
+
+697
+00:38:12,950 --> 00:38:14,360
+- That way -- - Fitz.
+
+698
+00:38:15,630 --> 00:38:17,550
+We were all in the Framework together.
+
+699
+00:38:17,880 --> 00:38:20,950
+We understand how confusing and screwed-up that world is.
+
+700
+00:38:21,220 --> 00:38:22,950
+And trust me, it's gonna take me years
+
+701
+00:38:22,950 --> 00:38:24,950
+to process everything that happened in there.
+
+702
+00:38:25,050 --> 00:38:28,290
+But the one thing that I don't need time to understand
+
+703
+00:38:29,070 --> 00:38:31,280
+is that we are all in this together.
+
+704
+00:38:34,840 --> 00:38:38,020
+I tried to take the blame for everything not too long ago.
+
+705
+00:38:38,020 --> 00:38:39,630
+I dyed my hair. I ran away.
+
+706
+00:38:40,050 --> 00:38:42,790
+I thought that separating myself from the team
+
+707
+00:38:42,790 --> 00:38:44,500
+would help me protect it.
+
+708
+00:38:45,370 --> 00:38:49,490
+But in truth, I kind of just lost myself.
+
+709
+00:38:49,860 --> 00:38:52,730
+And you -- you were the one who pulled me back in.
+
+710
+00:38:53,400 --> 00:38:55,820
+This is not on you, okay?
+
+711
+00:38:55,820 --> 00:38:57,800
+We all lost ourselves in there.
+
+712
+00:38:57,800 --> 00:39:00,600
+And yeah, it might take you a long time
+
+713
+00:39:00,600 --> 00:39:01,950
+to forgive yourself.
+
+714
+00:39:01,950 --> 00:39:04,010
+But speaking on behalf of the team,
+
+715
+00:39:05,390 --> 00:39:07,530
+you have nothing to apologize for.
+
+716
+00:39:11,140 --> 00:39:12,740
+If there's a price to pay,
+
+717
+00:39:13,070 --> 00:39:15,310
+we pay it together.
+
+718
+00:39:16,870 --> 00:39:17,990
+Amen.
+
+719
+00:39:31,400 --> 00:39:33,210
+Anybody else hungry?
+
+720
+00:39:34,150 --> 00:39:35,660
+I'm not saying we're definitely gonna get locked up,
+
+721
+00:39:35,660 --> 00:39:36,780
+but if we are,
+
+722
+00:39:37,500 --> 00:39:39,510
+wouldn't mind grabbing a bite to eat first.
+
+723
+00:39:49,630 --> 00:39:52,900
+Though immortality may have eluded me...
+
+724
+00:39:54,770 --> 00:39:56,340
+...perhaps it's for the best.
+
+725
+00:39:58,870 --> 00:40:00,060
+After all...
+
+726
+00:40:03,210 --> 00:40:06,620
+...what is eternity without my beloved Agnes by my side?
+
+727
+00:40:11,200 --> 00:40:12,990
+This is the way the world ends.
+
+728
+00:40:13,550 --> 00:40:15,870
+Not with a bang, but a --
+
+729
+00:40:32,430 --> 00:40:35,170
+You know, I think this is the first time
+
+730
+00:40:35,170 --> 00:40:37,490
+we've all been together in a really long time.
+
+731
+00:40:39,620 --> 00:40:41,920
+Anybody have room for some pie?
+
+732
+00:40:42,940 --> 00:40:46,150
+Okay, so we have apple, strawberry, rhubarb,
+
+733
+00:40:46,150 --> 00:40:48,460
+and chocolate banana cream.
+
+734
+00:40:53,260 --> 00:40:54,430
+Here we go.
+
+735
+00:41:07,750 --> 00:41:09,150
+Phillip J. Coulson.
+
+736
+00:41:09,150 --> 00:41:10,640
+Yep, that's me.
+
+737
+00:41:10,640 --> 00:41:12,530
+You got us. Nice job.
+
+738
+00:41:12,820 --> 00:41:15,560
+And hey, congrats on the whole power-outage thing.
+
+739
+00:41:15,560 --> 00:41:17,240
+It was very ominous.
+
+740
+00:41:25,220 --> 00:41:27,550
+The window closes in less than two minutes.
+
+741
+00:41:29,270 --> 00:41:30,390
+Take them.
+
+742
+00:41:35,300 --> 00:41:36,960
+We'll return in a moment.
+
+743
+00:42:08,270 --> 00:42:10,900
+All right, Phil, enough sight-seeing.
+
+744
+00:42:11,520 --> 00:42:12,760
+Get back to work.

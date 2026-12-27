@@ -1,0 +1,5303 @@
+1
+00:00:02,320 --> 00:00:04,630
+Previously on "Marvel's Agents of S.H.I.E.L.D."...
+
+2
+00:00:04,660 --> 00:00:06,320
+We were all in the Framework together.
+
+3
+00:00:06,350 --> 00:00:08,370
+We all lost ourselves in there.
+
+4
+00:00:08,400 --> 00:00:09,620
+No, this is my fault...
+
+5
+00:00:09,650 --> 00:00:11,940
+Aida, the LMDs, all the deaths.
+
+6
+00:00:12,010 --> 00:00:13,640
+Those aren't on S.H.I.E.L.D.
+Those are on me.
+
+7
+00:00:13,670 --> 00:00:15,260
+If there's a price to pay,
+
+8
+00:00:15,290 --> 00:00:17,450
+we pay it together.
+
+9
+00:00:17,480 --> 00:00:18,480
+Amen.
+
+10
+00:00:18,830 --> 00:00:20,370
+Anybody else hungry?
+
+11
+00:00:20,400 --> 00:00:21,970
+I'm not saying we're definitely
+gonna get locked up,
+
+12
+00:00:22,000 --> 00:00:22,770
+but if we are,
+
+13
+00:00:22,800 --> 00:00:24,580
+wouldn't mind grabbing a bite to eat first.
+
+14
+00:00:28,620 --> 00:00:30,610
+- Phillip J. Coulson.
+- Yep.
+
+15
+00:00:32,860 --> 00:00:34,850
+The window closes in less than two minutes.
+
+16
+00:00:34,880 --> 00:00:35,880
+Take them.
+
+17
+00:04:15,990 --> 00:04:17,660
+Haven't done one of these in a while.
+
+18
+00:04:19,480 --> 00:04:20,480
+You?
+
+19
+00:04:22,290 --> 00:04:22,950
+My wife thinks
+
+20
+00:04:22,980 --> 00:04:25,560
+that I'm at a friend's house
+for our fantasy draft.
+
+21
+00:04:27,440 --> 00:04:28,940
+Doesn't even occur to her
+
+22
+00:04:28,970 --> 00:04:30,550
+that we're in the middle of the season.
+
+23
+00:04:33,070 --> 00:04:34,570
+Doesn't even occur her.
+
+24
+00:04:41,730 --> 00:04:43,260
+We left one sitting at the counter, sir.
+
+25
+00:04:43,290 --> 00:04:45,520
+Yeah. Not on the list.
+
+26
+00:05:12,800 --> 00:05:15,160
+And the coat pockets. Clean it up, please.
+
+27
+00:05:17,640 --> 00:05:18,760
+Watch the clock.
+
+28
+00:05:19,660 --> 00:05:21,720
+The moment is fast approaching, everybody.
+
+29
+00:05:29,000 --> 00:05:30,040
+Is everyone all right?
+
+30
+00:05:31,690 --> 00:05:33,490
+Yeah, I think so.
+
+31
+00:06:54,780 --> 00:06:55,780
+Are you out of your skull?
+
+32
+00:06:55,810 --> 00:06:57,740
+What the hell are you doing,
+blowing the damn window?
+
+33
+00:06:57,770 --> 00:06:59,860
+I... It's called improvisation.
+
+34
+00:06:59,890 --> 00:07:01,760
+You suicidal? Do you want to be a vacancy?
+
+35
+00:07:01,790 --> 00:07:03,670
+I couldn't see another
+way to kill that thing.
+
+36
+00:07:04,060 --> 00:07:06,600
+We're safe now, okay? Quit howling.
+
+37
+00:07:06,630 --> 00:07:07,930
+The other guy I hired isn't safe.
+
+38
+00:07:07,960 --> 00:07:09,610
+He's frozen in the vacuum of space.
+
+39
+00:07:09,640 --> 00:07:11,690
+Yeah, well, I'll take his cut, too.
+
+40
+00:07:12,070 --> 00:07:13,760
+Relax. You can keep his rations.
+
+41
+00:07:14,970 --> 00:07:15,610
+What in the hell?!
+
+42
+00:07:15,640 --> 00:07:16,880
+Don't shoot. Thanks.
+
+43
+00:07:17,980 --> 00:07:19,150
+Oh, my God.
+
+44
+00:07:20,300 --> 00:07:21,680
+My God, you're here.
+
+45
+00:07:21,870 --> 00:07:23,080
+That I'm slowly figuring out.
+
+46
+00:07:23,110 --> 00:07:25,030
+Sorry, I-I think I might be
+a little confused.
+
+47
+00:07:25,060 --> 00:07:27,340
+Disoriented, of course.
+It's quite a journey.
+
+48
+00:07:27,430 --> 00:07:28,440
+I didn't know how you traveled here,
+
+49
+00:07:28,470 --> 00:07:30,750
+but I knew it wasn't gonna be first class.
+
+50
+00:07:33,230 --> 00:07:35,800
+You're here. Agent Coulson of S.H.I.E.L.D.
+
+51
+00:07:36,240 --> 00:07:37,350
+You've come to save us.
+
+52
+00:07:37,380 --> 00:07:38,600
+Yeah, just to clarify,
+
+53
+00:07:38,630 --> 00:07:41,170
+where is here, who is us, and from what?
+
+54
+00:07:43,840 --> 00:07:45,000
+Move! Let's go!
+
+55
+00:07:45,030 --> 00:07:46,130
+Is this the whole shipment, Vir...
+
+56
+00:07:46,160 --> 00:07:47,060
+Wait, wait, wait, wait, wait!
+
+57
+00:07:47,090 --> 00:07:48,690
+- No!
+- Where are the others?! Wait!
+
+58
+00:07:48,840 --> 00:07:49,350
+Where are the others?
+
+59
+00:07:49,380 --> 00:07:50,830
+You weren't the only one to
+travel through, were you?
+
+60
+00:07:50,860 --> 00:07:52,690
+I don't think so. Um,
+I'm sorry, what was that?
+
+61
+00:07:52,720 --> 00:07:54,600
+Ack, the gravitational flux
+must've messed with your entry.
+
+62
+00:07:54,630 --> 00:07:55,860
+We got to wait - for the rest of them, okay?
+
+63
+00:07:55,890 --> 00:07:58,580
+You'll have to triple my tokens
+to get me to stay a minute longer.
+
+64
+00:07:58,850 --> 00:07:59,990
+One of those Roaches gets us,
+
+65
+00:08:00,020 --> 00:08:01,810
+you'll pay me to shoot you in the head.
+
+66
+00:08:09,970 --> 00:08:11,410
+Get back. Stay back. Shh!
+
+67
+00:08:12,430 --> 00:08:14,080
+All right, all right, that's enough.
+
+68
+00:08:14,110 --> 00:08:16,090
+Can we... I'd like to know,
+if you don't mind,
+
+69
+00:08:16,120 --> 00:08:17,940
+what is happening here, please.
+
+70
+00:08:18,010 --> 00:08:19,690
+Okay. Yeah. Sorry.
+
+71
+00:08:19,720 --> 00:08:20,830
+I-I didn't know how much you would know
+
+72
+00:08:20,860 --> 00:08:22,260
+about our current situation coming in.
+
+73
+00:08:22,290 --> 00:08:23,050
+Zero.
+
+74
+00:08:23,080 --> 00:08:24,590
+Walk me through it like I'm a child,
+
+75
+00:08:24,620 --> 00:08:25,950
+like I'm a foreign child.
+
+76
+00:08:25,980 --> 00:08:26,980
+What was that thing?
+
+77
+00:08:27,010 --> 00:08:29,250
+Right. Right. That was a Vrell Nexian.
+
+78
+00:08:29,280 --> 00:08:30,310
+We call them Roaches.
+
+79
+00:08:30,340 --> 00:08:31,640
+They can surf gravity storms
+
+80
+00:08:31,670 --> 00:08:33,860
+so they'd be able to
+breach a few years back.
+
+81
+00:08:34,120 --> 00:08:36,220
+This level's been sealed up ever since then.
+
+82
+00:08:36,540 --> 00:08:37,950
+It's my first time here.
+
+83
+00:08:38,010 --> 00:08:39,060
+And who are you?
+
+84
+00:08:39,860 --> 00:08:41,460
+Right, sorry. Stupid me.
+
+85
+00:08:41,490 --> 00:08:43,120
+My name is Virgil.
+
+86
+00:08:43,150 --> 00:08:45,320
+I'm the greeting party and a fan.
+
+87
+00:08:45,510 --> 00:08:46,630
+Great to have a name, Virgil,
+
+88
+00:08:46,660 --> 00:08:48,040
+but looking for big picture, here.
+
+89
+00:08:48,070 --> 00:08:49,760
+I mean, who are you?
+
+90
+00:08:49,800 --> 00:08:51,260
+I'm one of the true believers.
+
+91
+00:08:51,680 --> 00:08:52,800
+Believers in what?
+
+92
+00:08:53,750 --> 00:08:54,750
+In you.
+
+93
+00:08:58,420 --> 00:08:59,420
+Mack.
+
+94
+00:09:00,420 --> 00:09:01,460
+You okay?
+
+95
+00:09:01,500 --> 00:09:02,740
+What the hell is going on?
+
+96
+00:09:02,880 --> 00:09:04,150
+I was about to find out.
+
+97
+00:09:04,760 --> 00:09:05,570
+Oh, my bad.
+
+98
+00:09:05,600 --> 00:09:06,590
+I see a dirty-looking dude
+
+99
+00:09:06,620 --> 00:09:08,390
+hovering over you with a crazy-looking gun.
+
+100
+00:09:08,420 --> 00:09:09,680
+I acted on impulse.
+
+101
+00:09:10,730 --> 00:09:12,060
+Where'd that rock send us?
+
+102
+00:09:12,320 --> 00:09:14,830
+Well, I don't have many details,
+but I do know we're in space.
+
+103
+00:09:16,760 --> 00:09:18,240
+Yeah, that makes sense.
+
+104
+00:09:18,270 --> 00:09:19,910
+That's the one thing we haven't done yet.
+
+105
+00:09:21,890 --> 00:09:24,550
+All right, so, where's everyone else?
+
+106
+00:09:37,250 --> 00:09:38,340
+Wait. Yo-Yo...
+
+107
+00:09:41,590 --> 00:09:42,930
+No, no, Yo-Yo, wait!
+
+108
+00:09:42,980 --> 00:09:44,610
+- It's me.
+- Simmons?
+
+109
+00:09:46,540 --> 00:09:47,730
+What on Earth are you...
+
+110
+00:09:47,920 --> 00:09:49,060
+I'm lucky there were no knives.
+
+111
+00:09:49,090 --> 00:09:50,650
+What the hell were you doing with that mask,
+
+112
+00:09:50,680 --> 00:09:52,240
+trying to give me a heart attack?
+
+113
+00:09:52,280 --> 00:09:54,890
+Well, I wasn't sure the
+air was safe in here.
+
+114
+00:09:58,570 --> 00:09:59,550
+They were trying to get out.
+
+115
+00:09:59,580 --> 00:10:00,680
+I thought maybe it was for air
+
+116
+00:10:00,710 --> 00:10:01,960
+when I saw this mask on the ground,
+
+117
+00:10:01,990 --> 00:10:03,360
+but I guess not.
+
+118
+00:10:08,570 --> 00:10:12,030
+- Do you really...
+- Is that the smartest thing?
+
+119
+00:10:12,070 --> 00:10:14,140
+They're already dead.
+There's nothing to be scared of.
+
+120
+00:10:14,170 --> 00:10:15,280
+No. Of course not.
+
+121
+00:10:19,500 --> 00:10:21,490
+Oh, that looks like
+- Momia Juanita from the Incan...
+
+122
+00:10:21,520 --> 00:10:22,930
+The Incan mummies, yeah.
+
+123
+00:10:24,340 --> 00:10:25,830
+These people have been
+dead for a long while,
+
+124
+00:10:25,860 --> 00:10:29,080
+but their bodies seem absent
+all interstitial fluid.
+
+125
+00:10:29,110 --> 00:10:33,150
+It's completely dehydrated
+them, preserving them.
+
+126
+00:10:34,180 --> 00:10:36,750
+Dehydrated how? Frozen?
+
+127
+00:10:37,960 --> 00:10:38,960
+No.
+
+128
+00:10:40,100 --> 00:10:41,120
+Drained.
+
+129
+00:10:43,380 --> 00:10:44,250
+"They're already dead.
+
+130
+00:10:44,280 --> 00:10:45,340
+There's nothing to be scared of."
+
+131
+00:10:45,370 --> 00:10:46,120
+Really?
+
+132
+00:10:46,150 --> 00:10:47,310
+What sucks a human dry?
+
+133
+00:10:47,340 --> 00:10:48,430
+Aliens.
+
+134
+00:10:50,900 --> 00:10:51,900
+Mack.
+
+135
+00:10:55,270 --> 00:10:58,140
+I'm happy to see you, too,
+but I'm not happy you're here.
+
+136
+00:10:59,260 --> 00:11:00,270
+Aliens.
+
+137
+00:11:00,720 --> 00:11:01,720
+Yep.
+
+138
+00:11:02,070 --> 00:11:04,780
+Coulson's 99 percent sure we're in space.
+
+139
+00:11:05,500 --> 00:11:06,510
+Not again.
+
+140
+00:11:07,730 --> 00:11:08,610
+All right.
+
+141
+00:11:08,640 --> 00:11:10,810
+Any idea which part of space we're in?
+
+142
+00:11:11,840 --> 00:11:12,840
+Uh, outer?
+
+143
+00:11:13,540 --> 00:11:14,950
+And you saw an alien?
+
+144
+00:11:15,410 --> 00:11:16,690
+No. We saw what they can do.
+
+145
+00:11:16,720 --> 00:11:18,400
+So we have no idea what kind of creature
+
+146
+00:11:18,430 --> 00:11:20,240
+these people are trying to get away from.
+
+147
+00:11:20,320 --> 00:11:23,590
+Question I'm asking is, who locked them in?
+
+148
+00:12:46,550 --> 00:12:48,280
+'Cause this wasn't fun enough.
+
+149
+00:13:17,510 --> 00:13:19,120
+It's stupid. Just stupid.
+
+150
+00:13:19,150 --> 00:13:20,040
+All right. I get it.
+
+151
+00:13:20,070 --> 00:13:21,130
+Look, I'm just saying,
+
+152
+00:13:21,160 --> 00:13:22,900
+what good is it having
+a state-of-the-art robotic hand
+
+153
+00:13:22,930 --> 00:13:23,770
+if you don't have it on you
+
+154
+00:13:23,800 --> 00:13:24,960
+when you're kidnapped by Martians?
+
+155
+00:13:24,990 --> 00:13:26,790
+Looks like he's got both hands to me.
+
+156
+00:13:27,640 --> 00:13:28,360
+Ah, that's his civvy hand.
+
+157
+00:13:28,390 --> 00:13:30,930
+It's just a prosthetic without
+all the cool doodads.
+
+158
+00:13:31,660 --> 00:13:32,740
+It should've been a hook.
+
+159
+00:13:32,770 --> 00:13:34,000
+At least you can stab things with a hook.
+
+160
+00:13:34,030 --> 00:13:35,050
+Thought I was gonna be arrested.
+
+161
+00:13:35,080 --> 00:13:37,120
+So, wait, that one doesn't
+have the blowtorch
+
+162
+00:13:37,150 --> 00:13:38,310
+or the laser gun or anything?
+
+163
+00:13:40,210 --> 00:13:40,740
+And second of all,
+
+164
+00:13:40,770 --> 00:13:42,650
+the authorities would've confiscated it.
+
+165
+00:13:42,960 --> 00:13:44,840
+Prison's bad enough without
+being down an appendage.
+
+166
+00:13:44,870 --> 00:13:48,160
+First rule of Boy Scouts
+is always come prepared.
+
+167
+00:13:48,190 --> 00:13:50,450
+How were we supposed to
+prepare for this, Mack?
+
+168
+00:13:50,480 --> 00:13:51,520
+I don't know.
+
+169
+00:13:51,580 --> 00:13:53,950
+I mean, we got to be prepared
+for everything, apparently.
+
+170
+00:13:53,980 --> 00:13:55,430
+Look, not a day ago, I was trapped inside
+
+171
+00:13:55,460 --> 00:13:58,300
+a-a computer-generated
+mind prison, and now...
+
+172
+00:13:58,330 --> 00:13:59,610
+You know what? You know what, Coulson?
+
+173
+00:13:59,640 --> 00:14:01,120
+I'm out. I'm out.
+
+174
+00:14:01,160 --> 00:14:03,480
+We get through this, I am packing it in.
+
+175
+00:14:03,510 --> 00:14:05,320
+Sorry, Mack. You already quit years ago.
+
+176
+00:14:05,350 --> 00:14:06,680
+Yeah, well, I didn't quit hard enough.
+
+177
+00:14:06,710 --> 00:14:08,590
+Look, I am not comfortable
+at the pace at which we deal
+
+178
+00:14:08,620 --> 00:14:09,760
+with new trials and tribulations.
+
+179
+00:14:09,790 --> 00:14:12,020
+Believe it or not, Mack,
+this isn't new for me.
+
+180
+00:14:12,050 --> 00:14:14,140
+I've been hurled through
+space by a monolith before.
+
+181
+00:14:14,170 --> 00:14:16,890
+Best we can do is keep our heads
+and apply the scientific method.
+
+182
+00:14:16,920 --> 00:14:17,700
+That's right.
+
+183
+00:14:17,730 --> 00:14:19,830
+Learn what we can about our circumstances.
+
+184
+00:14:20,140 --> 00:14:21,400
+So, are these people human?
+
+185
+00:14:21,430 --> 00:14:22,460
+Humanoid, at least.
+
+186
+00:14:22,490 --> 00:14:23,560
+Means we aren't the first ones here.
+
+187
+00:14:23,590 --> 00:14:25,020
+- That's good.
+- Is it?
+
+188
+00:14:25,460 --> 00:14:27,160
+We don't exactly want to
+follow in their footsteps.
+
+189
+00:14:27,190 --> 00:14:28,530
+They've got no I.D.S.
+
+190
+00:14:28,850 --> 00:14:30,100
+Fury never said anything
+
+191
+00:14:30,130 --> 00:14:32,480
+about deep-space outposts
+being developed, did he?
+
+192
+00:14:32,510 --> 00:14:34,400
+There was nothing like
+this in his black box.
+
+193
+00:14:34,660 --> 00:14:37,140
+So, wait, S.H.I.E.L.D. doesn't
+have a space division
+
+194
+00:14:37,170 --> 00:14:38,740
+called S.P.E.A.R. or something?
+
+195
+00:14:40,080 --> 00:14:41,080
+Really?
+
+196
+00:14:41,150 --> 00:14:43,580
+I always thought you guys had
+people hiding on the moon.
+
+197
+00:14:44,280 --> 00:14:45,280
+Wake up!
+
+198
+00:14:45,480 --> 00:14:47,870
+Geez, Mack, how hard did you hit him?
+
+199
+00:14:48,980 --> 00:14:49,980
+What do you mean?
+
+200
+00:14:50,080 --> 00:14:51,980
+As hard as I possibly could.
+
+201
+00:14:52,440 --> 00:14:54,120
+Look, I-I don't half-hit people.
+
+202
+00:14:54,150 --> 00:14:55,740
+It's a punch. That's why
+it's called a punch.
+
+203
+00:14:55,770 --> 00:14:57,270
+What did he say before that?
+
+204
+00:14:57,300 --> 00:15:00,050
+He said that we were coming
+here to serve a purpose.
+
+205
+00:15:00,140 --> 00:15:01,120
+As food?
+
+206
+00:15:01,160 --> 00:15:02,160
+No.
+
+207
+00:15:02,240 --> 00:15:03,840
+He said we were here to save them.
+
+208
+00:15:04,540 --> 00:15:05,800
+Any idea what that is?
+
+209
+00:15:06,830 --> 00:15:07,830
+No.
+
+210
+00:15:11,270 --> 00:15:12,290
+Here we go.
+
+211
+00:15:14,520 --> 00:15:15,520
+Well...
+
+212
+00:15:16,270 --> 00:15:17,290
+looks like he's from Earth.
+
+213
+00:15:17,320 --> 00:15:18,860
+Or he ate someone from Earth.
+
+214
+00:15:18,890 --> 00:15:20,340
+So it is a human outpost.
+
+215
+00:15:20,370 --> 00:15:22,480
+Yeah, and, of course, it's being overrun
+
+216
+00:15:22,510 --> 00:15:24,940
+by creatures that suck out your innards.
+
+217
+00:15:25,430 --> 00:15:26,890
+I should've been a fireman.
+
+218
+00:16:11,630 --> 00:16:13,240
+How long have I been out?
+
+219
+00:16:13,520 --> 00:16:15,590
+We can't... We can't linger here.
+
+220
+00:16:16,590 --> 00:16:17,680
+Yeah, sorry.
+
+221
+00:16:17,710 --> 00:16:19,420
+Mack thought you were an imminent threat.
+
+222
+00:16:22,820 --> 00:16:24,950
+Alphonso "Mack" Mackenzie.
+
+223
+00:16:26,730 --> 00:16:28,000
+Oh, it's good to meet you.
+
+224
+00:16:28,770 --> 00:16:29,900
+How do you know me?
+
+225
+00:16:30,330 --> 00:16:31,720
+Oh, I know all of you.
+
+226
+00:16:32,640 --> 00:16:33,870
+Yo-Yo Rodriguez.
+
+227
+00:16:34,550 --> 00:16:36,150
+Is it okay if I call you Yo-Yo?
+
+228
+00:16:36,670 --> 00:16:37,670
+No.
+
+229
+00:16:37,710 --> 00:16:38,710
+Okay.
+
+230
+00:16:40,330 --> 00:16:42,100
+Jemma Simmons... biochemistry.
+
+231
+00:16:42,480 --> 00:16:44,210
+I'm sorry Fitz didn't get to make the trip,
+
+232
+00:16:44,240 --> 00:16:46,240
+but he is thinking of you.
+
+233
+00:16:47,370 --> 00:16:48,600
+Hey! How do you know us?
+
+234
+00:16:49,330 --> 00:16:52,490
+I've been studying you
+for years, your history.
+
+235
+00:16:53,030 --> 00:16:54,870
+I mean, I always believed.
+
+236
+00:16:55,250 --> 00:16:58,430
+I mean, I had moments, but they...
+
+237
+00:16:59,140 --> 00:17:01,620
+They tried to take that
+last bit away from me,
+
+238
+00:17:01,650 --> 00:17:03,640
+but I always believed the stories were true.
+
+239
+00:17:03,670 --> 00:17:04,800
+What stories?
+
+240
+00:17:05,970 --> 00:17:06,510
+This one...
+
+241
+00:17:06,540 --> 00:17:08,180
+That you would... you would come.
+
+242
+00:17:08,210 --> 00:17:11,190
+To save you, Virgil, from those
+aliens that were attacking?
+
+243
+00:17:11,220 --> 00:17:13,350
+No, those... No. The...
+The Roaches are an anomaly,
+
+244
+00:17:13,380 --> 00:17:14,650
+a glitch in the plan.
+
+245
+00:17:15,010 --> 00:17:15,550
+Don't be crazy.
+
+246
+00:17:15,580 --> 00:17:17,280
+You're not here to save me.
+
+247
+00:17:17,310 --> 00:17:18,320
+Who, then?
+
+248
+00:17:19,770 --> 00:17:20,890
+Humanity.
+
+249
+00:17:23,210 --> 00:17:25,430
+W-W... I'm sorry.
+
+250
+00:17:25,460 --> 00:17:26,490
+This is a lot to dump on your plate,
+
+251
+00:17:26,520 --> 00:17:28,650
+but how do you eat an elephant, right?
+
+252
+00:17:31,270 --> 00:17:33,270
+This will make a lot more
+sense once I show you...
+
+253
+00:17:37,670 --> 00:17:39,560
+Got to let that guy finish his sentence.
+
+254
+00:17:51,930 --> 00:17:52,930
+Go.
+
+255
+00:18:16,720 --> 00:18:17,720
+Right?
+
+256
+00:18:18,160 --> 00:18:22,050
+Yes, that was right, and not the only one.
+
+257
+00:19:38,610 --> 00:19:39,980
+I've been looking for you.
+
+258
+00:19:52,940 --> 00:19:53,900
+You know, I didn't want to hurt you,
+
+259
+00:19:53,930 --> 00:19:55,880
+but the idea is starting to grow on me.
+
+260
+00:20:00,420 --> 00:20:01,830
+I deserve better than this.
+
+261
+00:20:01,960 --> 00:20:03,520
+Tell that to the corpses.
+
+262
+00:20:23,050 --> 00:20:24,050
+Damn.
+
+263
+00:20:25,880 --> 00:20:28,140
+I was not prepared for that, I got to admit.
+
+264
+00:20:29,660 --> 00:20:32,550
+You pack a big punch for
+such a small package.
+
+265
+00:20:33,510 --> 00:20:35,280
+I got to read the fine print next time.
+
+266
+00:20:38,220 --> 00:20:40,100
+I hate wasting the charge on that thing.
+
+267
+00:20:40,940 --> 00:20:42,770
+Honestly, I wasn't trying to hurt you,
+
+268
+00:20:43,270 --> 00:20:45,470
+but you had a lead pipe
+at the ready, and I can't ri...
+
+269
+00:20:50,270 --> 00:20:51,270
+Okay.
+
+270
+00:20:51,760 --> 00:20:53,660
+I guess we'll stick with
+the first impression.
+
+271
+00:20:57,270 --> 00:20:59,780
+I don't know what you did to these people
+
+272
+00:20:59,830 --> 00:21:01,720
+or why I was dragged here, but...
+
+273
+00:21:03,870 --> 00:21:04,870
+Save it.
+
+274
+00:21:05,290 --> 00:21:06,750
+The less I know, the better.
+
+275
+00:21:13,450 --> 00:21:16,350
+So, is there anything you want
+to fill us in on, Coulson?
+
+276
+00:21:16,810 --> 00:21:18,020
+'Cause now's the time.
+
+277
+00:21:18,510 --> 00:21:19,600
+You know what I know.
+
+278
+00:21:19,860 --> 00:21:21,140
+This doesn't have anything to do
+
+279
+00:21:21,170 --> 00:21:23,240
+with the little bargain that
+you made with the Ghost Rider?
+
+280
+00:21:23,270 --> 00:21:24,360
+Yeah, that thing doesn't ride for free.
+
+281
+00:21:24,390 --> 00:21:25,470
+There has to be some price.
+
+282
+00:21:25,500 --> 00:21:26,810
+Nope. This is all new to me.
+
+283
+00:21:26,840 --> 00:21:29,260
+Sorry. It's... That's just the reality.
+
+284
+00:21:29,400 --> 00:21:31,490
+Well, maybe this isn't reality.
+
+285
+00:21:33,520 --> 00:21:35,340
+Maybe someone put us back in the Framework
+
+286
+00:21:35,370 --> 00:21:36,970
+- and this is a simulation.
+- Please, we have to shut up about that.
+
+287
+00:21:37,000 --> 00:21:39,070
+- Don't even got there.
+- My God, if I even think about that,
+
+288
+00:21:39,100 --> 00:21:40,330
+my brain will explode.
+
+289
+00:21:40,360 --> 00:21:41,710
+Again, let's not just postulate.
+
+290
+00:21:41,740 --> 00:21:43,140
+Let's apply scientific principles
+
+291
+00:21:43,170 --> 00:21:44,490
+and consider the evidence we have.
+
+292
+00:21:44,520 --> 00:21:45,630
+Look, this is magic, okay?
+
+293
+00:21:45,660 --> 00:21:47,070
+Can we all agree
+- there's some magic at play?
+
+294
+00:21:47,100 --> 00:21:49,470
+Magic is just science
+we don't understand yet.
+
+295
+00:21:49,630 --> 00:21:50,380
+Ah, please.
+
+296
+00:21:50,410 --> 00:21:52,460
+We just got zapped through
+space by Stonehenge,
+
+297
+00:21:52,490 --> 00:21:53,820
+and we're trying to rule out the involvement
+
+298
+00:21:53,850 --> 00:21:55,930
+of a flame-headed demon from east L.A.?
+
+299
+00:21:56,270 --> 00:21:57,860
+Science my ass.
+
+300
+00:21:57,920 --> 00:21:58,760
+Now, let me see that gun.
+
+301
+00:21:58,790 --> 00:22:00,130
+Maybe I can try to get it working.
+
+302
+00:22:00,160 --> 00:22:02,530
+Fitz would agree, but,
+apparently, he didn't get taken.
+
+303
+00:22:02,560 --> 00:22:05,000
+No. At least, he wasn't
+in the room with the monolith.
+
+304
+00:22:05,030 --> 00:22:06,960
+I was the last to go through. I saw it all.
+
+305
+00:22:07,410 --> 00:22:09,030
+Well, that's some relief.
+
+306
+00:22:09,850 --> 00:22:11,950
+He's safe from this, better off than we are.
+
+307
+00:22:11,980 --> 00:22:12,980
+Yeah.
+
+308
+00:22:13,580 --> 00:22:14,580
+You okay?
+
+309
+00:22:14,760 --> 00:22:15,760
+Fine.
+
+310
+00:22:16,350 --> 00:22:18,230
+What, do you think he isn't better off?
+He has to be.
+
+311
+00:22:18,260 --> 00:22:18,980
+No, that's not what I'm saying.
+
+312
+00:22:19,010 --> 00:22:19,810
+Or that he did something drastic?
+
+313
+00:22:19,840 --> 00:22:21,800
+He wouldn't do that. He was right
+there with us at the diner.
+
+314
+00:22:21,830 --> 00:22:22,830
+No, I'm not saying any of that.
+
+315
+00:22:22,860 --> 00:22:25,720
+It's just you guys are
+constantly torn apart.
+
+316
+00:22:25,750 --> 00:22:27,310
+Cursed, as he would say.
+
+317
+00:22:27,750 --> 00:22:29,660
+Well, I'm not afraid that he isn't here.
+
+318
+00:22:29,690 --> 00:22:30,800
+I'm thrilled.
+
+319
+00:22:30,830 --> 00:22:32,870
+He's no doubt working this problem,
+
+320
+00:22:32,900 --> 00:22:34,730
+probably trying to get a
+message to us right now.
+
+321
+00:22:34,760 --> 00:22:36,270
+Better for everyone he isn't here.
+
+322
+00:22:36,300 --> 00:22:38,190
+Yeah, well, May did get pulled through.
+
+323
+00:22:38,220 --> 00:22:40,230
+I saw it. So we should find her.
+
+324
+00:22:40,260 --> 00:22:41,340
+We should split up.
+
+325
+00:22:41,370 --> 00:22:42,290
+- Aw, hell, no. No, no.
+- Yeah, let's not do that.
+
+326
+00:22:42,320 --> 00:22:44,140
+We are sticking together 100 percent.
+
+327
+00:22:44,170 --> 00:22:45,490
+Haven't you ever seen an alien movie?
+
+328
+00:22:45,520 --> 00:22:47,560
+Mack, it's the best way
+to cover the most ground.
+
+329
+00:22:47,590 --> 00:22:50,160
+Okay, you see, you see,
+that's exactly what they say
+
+330
+00:22:50,190 --> 00:22:52,070
+before they get picked off one by one,
+
+331
+00:22:52,100 --> 00:22:53,940
+and you know who the first one will be.
+
+332
+00:22:56,290 --> 00:22:57,900
+It's your call, boss.
+
+333
+00:23:04,020 --> 00:23:06,220
+This has to be the coolest
+we've ever looked.
+
+334
+00:23:22,770 --> 00:23:24,860
+That should keep
+the Roaches away for a while.
+
+335
+00:23:24,890 --> 00:23:26,580
+Smell drives them nuts, I think.
+
+336
+00:23:27,900 --> 00:23:29,540
+But you kick me again,
+
+337
+00:23:29,580 --> 00:23:31,650
+and I'm gonna leave you to be their dessert.
+
+338
+00:23:39,070 --> 00:23:40,780
+Now, this is gonna hurt like hell,
+
+339
+00:23:40,810 --> 00:23:44,200
+but it's better than the
+other way we can do it.
+
+340
+00:23:55,670 --> 00:23:57,140
+I don't know where you flushed out of,
+
+341
+00:23:57,170 --> 00:24:00,010
+but in this sector, you can't
+go 10 feet without a Metric.
+
+342
+00:24:03,330 --> 00:24:04,480
+Don't move.
+
+343
+00:24:04,930 --> 00:24:07,470
+One inch the wrong way,
+and you're a vacancy.
+
+344
+00:24:27,390 --> 00:24:29,830
+Yo-Yo, you want to scout up ahead?
+
+345
+00:24:33,090 --> 00:24:34,840
+All clear for now.
+
+346
+00:24:38,870 --> 00:24:39,720
+Seems like it's just a lot of work
+
+347
+00:24:39,750 --> 00:24:41,200
+just to keep this place afloat.
+
+348
+00:24:41,230 --> 00:24:43,420
+But it's designed for humans to survive...
+
+349
+00:24:43,450 --> 00:24:45,070
+Atmosphere and simulated gravity...
+
+350
+00:24:45,100 --> 00:24:47,600
+And the machinery seemed to be
+for reclaiming water, I think.
+
+351
+00:24:47,630 --> 00:24:49,200
+Yeah, it looks man-made.
+
+352
+00:24:50,050 --> 00:24:51,670
+Could possibly be a colony?
+
+353
+00:24:51,700 --> 00:24:53,250
+Moving mankind to the stars?
+
+354
+00:24:53,280 --> 00:24:55,160
+Maybe that's what
+Virgil meant by "Humanity."
+
+355
+00:24:55,190 --> 00:24:57,150
+I don't know.
+That plasma gun wasn't man-made,
+
+356
+00:24:57,180 --> 00:24:58,630
+and I don't think
+- they could've built this place
+
+357
+00:24:58,660 --> 00:25:00,310
+without some outside help.
+
+358
+00:25:00,800 --> 00:25:02,510
+Got some serious miles on it.
+
+359
+00:25:02,540 --> 00:25:04,320
+Decades by the look of it.
+
+360
+00:25:04,780 --> 00:25:06,850
+Means this program would've
+had to have been started
+
+361
+00:25:06,880 --> 00:25:09,740
+back in the, what, '80s with Howard Stark?
+
+362
+00:25:10,010 --> 00:25:11,350
+That doesn't feel right.
+
+363
+00:25:13,500 --> 00:25:14,800
+Yo-Yo found something.
+
+364
+00:25:41,550 --> 00:25:42,550
+Nothing.
+
+365
+00:25:43,350 --> 00:25:44,500
+Nothing alive.
+
+366
+00:25:58,220 --> 00:25:59,640
+They didn't get to her, did they?
+
+367
+00:25:59,850 --> 00:26:01,330
+May would've put up a fight.
+
+368
+00:26:01,530 --> 00:26:03,310
+And they left the other bodies here.
+
+369
+00:26:04,400 --> 00:26:05,740
+"Water reclamation."
+
+370
+00:26:06,500 --> 00:26:07,870
+You were right, Jemma.
+
+371
+00:26:09,290 --> 00:26:10,750
+I figured it out using magic.
+
+372
+00:26:12,860 --> 00:26:16,730
+I can try and find a layout and track May.
+
+373
+00:26:17,660 --> 00:26:18,780
+It's in English.
+
+374
+00:26:18,830 --> 00:26:22,260
+They're tracking debris fields
+called "frozen oceans."
+
+375
+00:26:24,950 --> 00:26:26,710
+They're collecting water from ice in space.
+
+376
+00:26:26,740 --> 00:26:27,570
+This is a colony.
+
+377
+00:26:27,600 --> 00:26:29,640
+Which means unless they all
+came through a monolith...
+
+378
+00:26:29,670 --> 00:26:32,290
+Then we're close enough to Earth
+for people to travel here.
+
+379
+00:26:32,320 --> 00:26:33,190
+And we can get home.
+
+380
+00:26:33,220 --> 00:26:34,900
+Yes, but just as important,
+
+381
+00:26:34,930 --> 00:26:37,030
+collecting ice means they have a spacecraft,
+
+382
+00:26:37,060 --> 00:26:38,680
+and if they have
+a spacecraft, they must have
+
+383
+00:26:38,710 --> 00:26:40,620
+a laser-based rapid-transmission system.
+
+384
+00:26:40,650 --> 00:26:42,880
+If we can find the ship and
+fly above the debris field...
+
+385
+00:26:42,910 --> 00:26:43,480
+We can send a message.
+
+386
+00:26:43,510 --> 00:26:45,090
+...we can send a message
+to Fitz back on Earth.
+
+387
+00:26:45,120 --> 00:26:47,050
+Okay, okay, so if I can find a layout,
+
+388
+00:26:47,080 --> 00:26:50,150
+find a ship, find May, it's a start.
+
+389
+00:26:51,520 --> 00:26:54,510
+This interface looks similar to...
+
+390
+00:26:58,810 --> 00:27:00,550
+Coulson, do you recognize this language?
+
+391
+00:27:02,660 --> 00:27:03,660
+No.
+
+392
+00:27:04,940 --> 00:27:07,300
+I don't think humans are
+running this place after all.
+
+393
+00:27:34,530 --> 00:27:37,060
+Mack? Yo-Yo?
+
+394
+00:27:50,180 --> 00:27:51,740
+What are you gonna do with our friends?
+
+395
+00:27:52,450 --> 00:27:53,970
+Whatever we want.
+
+396
+00:27:54,000 --> 00:27:55,410
+Experiment.
+
+397
+00:27:55,870 --> 00:27:58,070
+They knew the rule, and they broke it.
+
+398
+00:27:59,560 --> 00:28:01,280
+They're not gonna make it easy for you.
+
+399
+00:28:06,200 --> 00:28:07,200
+No.
+
+400
+00:28:07,450 --> 00:28:11,210
+They'll beg for their lives
+as you humans always do.
+
+401
+00:28:11,400 --> 00:28:12,660
+I've done 22 rotations,
+
+402
+00:28:12,690 --> 00:28:15,850
+and I have never observed anything else.
+
+403
+00:28:26,040 --> 00:28:27,480
+It's great to get some alone time with you,
+
+404
+00:28:27,510 --> 00:28:29,960
+but I really wish
+
+405
+00:28:29,990 --> 00:28:32,700
+you had run away - with
+your super-speed instead.
+
+406
+00:28:33,220 --> 00:28:36,790
+Yeah, you forget I snap
+back to where I started.
+
+407
+00:28:36,970 --> 00:28:38,600
+Sometimes it's very useful,
+
+408
+00:28:38,970 --> 00:28:41,030
+but other times, it's super annoying.
+
+409
+00:28:50,200 --> 00:28:51,370
+You speak English?
+
+410
+00:28:52,610 --> 00:28:53,610
+Of course.
+
+411
+00:28:55,750 --> 00:28:56,810
+Let her go.
+
+412
+00:28:58,410 --> 00:28:59,610
+She didn't do anything.
+
+413
+00:29:11,950 --> 00:29:13,830
+I said we speak English.
+
+414
+00:29:13,890 --> 00:29:15,940
+That doesn't mean I want to hear it.
+
+415
+00:29:28,620 --> 00:29:30,190
+Okay. New theory.
+
+416
+00:29:30,220 --> 00:29:33,670
+The Kree have been abducting
+humans to this outpost for years.
+
+417
+00:29:33,700 --> 00:29:35,000
+Running experiments?
+
+418
+00:29:35,030 --> 00:29:37,550
+Well, their genetic work in
+creating Inhumans is well-known.
+
+419
+00:29:37,580 --> 00:29:38,780
+Maybe they're doing more of the same.
+
+420
+00:29:38,810 --> 00:29:40,500
+Yeah, well, I'm not gonna
+wait around to find out.
+
+421
+00:29:40,530 --> 00:29:41,530
+So...
+
+422
+00:29:44,790 --> 00:29:45,790
+May.
+
+423
+00:29:49,850 --> 00:29:51,700
+Buddy! Just go with it.
+
+424
+00:29:51,730 --> 00:29:53,670
+I've been looking everywhere for you guys.
+
+425
+00:29:53,700 --> 00:29:57,120
+Man, what a mess back there, huh?
+
+426
+00:29:57,920 --> 00:29:59,240
+These poor suckers.
+
+427
+00:29:59,310 --> 00:30:00,740
+Virgil... you know, from R&R?
+
+428
+00:30:00,770 --> 00:30:03,210
+He was trying to scam these
+guys out of some tokens.
+
+429
+00:30:03,270 --> 00:30:06,500
+This one came running
+to me begging for help,
+
+430
+00:30:06,980 --> 00:30:08,170
+the poor thing.
+
+431
+00:30:08,200 --> 00:30:09,680
+When I get my hands on that no-good louse,
+
+432
+00:30:09,710 --> 00:30:11,040
+he's gonna have some explaining to do.
+
+433
+00:30:11,070 --> 00:30:12,640
+So where is Virgil, anyway?
+
+434
+00:30:12,670 --> 00:30:13,780
+He's dead.
+
+435
+00:30:14,870 --> 00:30:15,930
+Good.
+
+436
+00:30:17,710 --> 00:30:18,820
+Good.
+
+437
+00:30:18,990 --> 00:30:20,950
+Got what he deserved, then, didn't he,
+
+438
+00:30:21,150 --> 00:30:23,930
+for trying to drag these poor transfers
+
+439
+00:30:23,960 --> 00:30:25,780
+up from processing into the wet works
+
+440
+00:30:25,810 --> 00:30:27,420
+just to steal their Metrics.
+
+441
+00:30:28,360 --> 00:30:30,660
+So he's just Roach food then, huh?
+
+442
+00:30:30,690 --> 00:30:31,760
+Oh, yeah.
+
+443
+00:30:31,990 --> 00:30:33,550
+One more vacancy, right?
+
+444
+00:30:33,780 --> 00:30:35,120
+That's what I was gonna say.
+
+445
+00:30:35,150 --> 00:30:36,070
+Guys,
+
+446
+00:30:36,100 --> 00:30:39,490
+what did I say - about trusting Virgil, huh?
+
+447
+00:30:39,520 --> 00:30:41,110
+We went over this. What did I say?
+
+448
+00:30:42,120 --> 00:30:43,660
+- Don't trust Virgil.
+- Not to trust him.
+
+449
+00:30:43,690 --> 00:30:45,520
+God, you repeated it back to me,
+
+450
+00:30:45,550 --> 00:30:48,280
+and we said back... it was
+like a pass-and-catch thing.
+
+451
+00:30:48,410 --> 00:30:50,370
+Look, I really appreciate
+your help with these guys,
+
+452
+00:30:50,400 --> 00:30:51,660
+but I can take them off your hands,
+
+453
+00:30:51,690 --> 00:30:54,050
+and then I'll slip you a few
+extra tokens for your trouble.
+
+454
+00:30:57,380 --> 00:30:59,420
+Listen, I'll be... I'll be honest with you,
+
+455
+00:30:59,450 --> 00:31:02,250
+man to... more than a man.
+
+456
+00:31:02,280 --> 00:31:05,630
+If I can't get these guys back
+to processing at warp speed,
+
+457
+00:31:05,660 --> 00:31:07,270
+I am gonna be in some pretty hot water.
+
+458
+00:31:07,300 --> 00:31:09,140
+So I know it's not ideal, but...
+
+459
+00:31:11,380 --> 00:31:12,530
+Look, if you...
+
+460
+00:31:13,260 --> 00:31:16,180
+İf you come by the gallery
+for an hour or two,
+
+461
+00:31:16,730 --> 00:31:18,530
+I'll make it worth your while, all right?
+
+462
+00:31:26,020 --> 00:31:29,400
+All good, gang. So, single file.
+
+463
+00:32:32,560 --> 00:32:33,950
+We'll spare you
+
+464
+00:32:34,570 --> 00:32:36,700
+to provide us greater satisfaction
+
+465
+00:32:36,730 --> 00:32:38,530
+than killing you would bring.
+
+466
+00:32:59,590 --> 00:33:01,940
+She'll pay that price for you.
+
+467
+00:33:04,770 --> 00:33:06,940
+Stop! Stop!
+
+468
+00:33:07,920 --> 00:33:10,570
+No! No!
+
+469
+00:33:15,500 --> 00:33:16,550
+You good?
+
+470
+00:33:17,080 --> 00:33:18,550
+Mm-hmm. Banged up but okay.
+
+471
+00:33:19,230 --> 00:33:20,410
+We in space?
+
+472
+00:33:20,440 --> 00:33:21,570
+That's affirmative.
+
+473
+00:33:21,600 --> 00:33:22,860
+Copy that.
+
+474
+00:33:27,180 --> 00:33:28,610
+What the hell happened to Virgil?
+
+475
+00:33:28,640 --> 00:33:29,560
+The Roaches get him?
+
+476
+00:33:29,590 --> 00:33:32,000
+Sorry to say. Was he a friend?
+
+477
+00:33:32,940 --> 00:33:34,130
+Acquaintance.
+
+478
+00:33:34,160 --> 00:33:36,400
+He owed me a ton of tokens for this job.
+
+479
+00:33:36,580 --> 00:33:37,720
+Job?
+
+480
+00:33:37,880 --> 00:33:40,120
+All he said was that he
+wanted to hide some people.
+
+481
+00:33:40,150 --> 00:33:41,170
+That's not unheard of.
+
+482
+00:33:41,200 --> 00:33:43,200
+So I was hired to supply the
+Metrics and swap them out,
+
+483
+00:33:43,230 --> 00:33:44,610
+but you guys don't even have Metrics,
+
+484
+00:33:44,640 --> 00:33:46,230
+which means that you don't have the tokens
+
+485
+00:33:46,260 --> 00:33:48,080
+to cover Virgil's end, so have fun.
+
+486
+00:33:48,110 --> 00:33:50,180
+Hey, wait, wait. We need your help.
+
+487
+00:33:51,330 --> 00:33:52,880
+We need to find our friends.
+
+488
+00:33:54,620 --> 00:33:55,740
+Your friends?
+
+489
+00:33:57,140 --> 00:33:59,010
+Your friends attacked a Kreeper.
+
+490
+00:33:59,400 --> 00:34:00,850
+They're as good as gone.
+
+491
+00:34:01,140 --> 00:34:02,240
+Those blues are bred to kill,
+
+492
+00:34:02,270 --> 00:34:03,970
+so you just... you make your peace with it.
+
+493
+00:34:04,000 --> 00:34:05,420
+We'll take our chances.
+
+494
+00:34:06,080 --> 00:34:08,510
+Listen, if you could just help us find them
+
+495
+00:34:08,540 --> 00:34:09,300
+and then get to the spacecraft...
+
+496
+00:34:09,330 --> 00:34:12,400
+You mean the Trawler? To do what?
+
+497
+00:34:13,140 --> 00:34:15,240
+The only pilot I knew was Virgil,
+
+498
+00:34:15,270 --> 00:34:17,560
+may he rest in peace, apparently.
+
+499
+00:34:17,610 --> 00:34:21,000
+So best of luck to all you guys,
+but mine's running out.
+
+500
+00:34:21,030 --> 00:34:22,140
+You got a name?
+
+501
+00:34:24,670 --> 00:34:25,740
+Deke.
+
+502
+00:34:25,770 --> 00:34:28,510
+Well, Deke, we just wanted pie,
+
+503
+00:34:28,810 --> 00:34:31,180
+and now we don't know where
+we are or what's going on,
+
+504
+00:34:31,210 --> 00:34:32,650
+and we finally found someone who does,
+
+505
+00:34:32,680 --> 00:34:34,640
+so you're not walking away.
+
+506
+00:34:40,360 --> 00:34:41,610
+Where's the Trawler?
+
+507
+00:34:44,820 --> 00:34:47,530
+Take a lift down to level nine.
+You can't miss it.
+
+508
+00:34:48,160 --> 00:34:49,140
+May, take Simmons.
+
+509
+00:34:49,170 --> 00:34:52,100
+Get that spacecraft in the air.
+Send out the signal.
+
+510
+00:34:52,650 --> 00:34:54,390
+Daisy and I will find Mack and Yo-Yo.
+
+511
+00:34:54,460 --> 00:34:56,290
+No, no, wait. You stay here.
+
+512
+00:34:56,370 --> 00:34:56,870
+What?
+
+513
+00:34:56,900 --> 00:34:58,180
+I've got two good fighters down there
+
+514
+00:34:58,210 --> 00:34:59,040
+once I get the restraints off.
+
+515
+00:34:59,070 --> 00:35:01,220
+I'll be fine.
+We can't lose our leader again.
+
+516
+00:35:01,250 --> 00:35:02,530
+We need answers.
+
+517
+00:35:02,990 --> 00:35:04,410
+You want me to stay here and grill this guy?
+
+518
+00:35:04,440 --> 00:35:07,990
+Find out where the hell
+and what the hell... sir.
+
+519
+00:35:12,040 --> 00:35:13,110
+Good plan.
+
+520
+00:35:14,480 --> 00:35:16,070
+What do the Kree want with us, Deke?
+
+521
+00:35:17,070 --> 00:35:18,530
+All they ever want...
+
+522
+00:35:20,220 --> 00:35:21,340
+Submission.
+
+523
+00:35:37,650 --> 00:35:39,350
+How many Kree live here?
+
+524
+00:35:39,920 --> 00:35:41,060
+Too many.
+
+525
+00:35:45,280 --> 00:35:46,620
+Think about it.
+
+526
+00:35:47,170 --> 00:35:48,890
+The Kree have been
+studying humans for years,
+
+527
+00:35:48,920 --> 00:35:50,780
+moving here in large numbers.
+
+528
+00:35:51,360 --> 00:35:52,750
+Kree who were bred to kill.
+
+529
+00:35:52,780 --> 00:35:55,940
+Bred to kill and living within
+striking distance of Earth.
+
+530
+00:35:57,880 --> 00:35:59,680
+This isn't an outpost, May.
+
+531
+00:36:00,140 --> 00:36:01,600
+It's a staging ground.
+
+532
+00:36:02,500 --> 00:36:04,070
+They're planning an invasion.
+
+533
+00:36:47,330 --> 00:36:48,750
+What do you mean "submission"?
+
+534
+00:36:48,820 --> 00:36:50,420
+Are the Kree planning some sort of attack?
+
+535
+00:36:50,450 --> 00:36:52,080
+Attack on whom exactly?
+
+536
+00:36:52,110 --> 00:36:53,250
+Humans.
+
+537
+00:36:53,280 --> 00:36:54,900
+Why would they do that?
+
+538
+00:36:55,640 --> 00:36:56,380
+Stop!
+
+539
+00:36:56,410 --> 00:36:58,030
+Please! I'll do anything! Just stop!
+
+540
+00:36:58,060 --> 00:37:00,880
+Quiet, or we'll change our minds about you.
+
+541
+00:37:24,870 --> 00:37:26,340
+Can you start her up?
+
+542
+00:37:30,140 --> 00:37:31,410
+That's the ignition port, I think,
+
+543
+00:37:31,440 --> 00:37:34,210
+but, uh, we obviously don't have the key.
+
+544
+00:37:34,370 --> 00:37:36,360
+What are the chances of
+them leaving it in here?
+
+545
+00:37:37,520 --> 00:37:38,640
+Wait.
+
+546
+00:37:51,380 --> 00:37:53,620
+Well, that worked out.
+
+547
+00:37:53,650 --> 00:37:55,330
+Have you ever flown a spaceship?
+
+548
+00:37:56,310 --> 00:37:58,070
+You know the answer to that question.
+
+549
+00:38:24,410 --> 00:38:28,560
+I... have no words.
+
+550
+00:38:29,140 --> 00:38:30,330
+Don't need them.
+
+551
+00:38:34,580 --> 00:38:36,360
+So, then why did the Kree build this place?
+
+552
+00:38:36,390 --> 00:38:38,480
+They didn't build the bunker. Humans did.
+
+553
+00:38:38,510 --> 00:38:40,370
+Why don't you know these things?
+
+554
+00:38:40,400 --> 00:38:42,480
+Even in waste processing,
+they know the history...
+
+555
+00:38:44,650 --> 00:38:46,200
+You're not from processing, are you?
+
+556
+00:38:46,230 --> 00:38:47,210
+No.
+
+557
+00:38:47,240 --> 00:38:48,140
+I was enjoying a meal,
+
+558
+00:38:48,170 --> 00:38:49,910
+and then I was taken and
+zapped to this place.
+
+559
+00:38:49,940 --> 00:38:50,710
+I'm from Earth.
+
+560
+00:38:50,740 --> 00:38:54,470
+Yeah, well, that would be the one
+thing that I do know, wing nut.
+
+561
+00:38:54,500 --> 00:38:56,270
+But from where? What area?
+
+562
+00:38:56,340 --> 00:38:57,960
+Manitowoc, Wisconsin.
+
+563
+00:38:59,310 --> 00:39:01,810
+Are you high on something? Can I have some?
+
+564
+00:39:26,810 --> 00:39:27,870
+You okay?
+
+565
+00:39:28,020 --> 00:39:30,140
+Thought you were gonna lose
+these for a second there.
+
+566
+00:39:30,470 --> 00:39:32,930
+I was starting to picture
+myself with two hooks.
+
+567
+00:39:35,940 --> 00:39:37,130
+Wait. Wait.
+
+568
+00:39:41,260 --> 00:39:43,100
+Yeah, help me get him up.
+
+569
+00:39:43,300 --> 00:39:44,870
+We can gain access now,
+
+570
+00:39:45,030 --> 00:39:47,740
+maybe talk to the Trawler ship,
+find their location.
+
+571
+00:39:53,640 --> 00:39:55,180
+We need to get up off this debris field
+
+572
+00:39:55,210 --> 00:39:56,630
+if we want a clear signal.
+
+573
+00:39:56,660 --> 00:39:58,700
+Yeah, if I can figure out how to send one.
+
+574
+00:39:58,800 --> 00:39:59,840
+I mean, the good news is,
+
+575
+00:39:59,870 --> 00:40:02,050
+I-I recognize some of these constellations,
+
+576
+00:40:02,080 --> 00:40:04,720
+so we're... we're at
+least in our own galaxy.
+
+577
+00:40:06,170 --> 00:40:07,560
+That doesn't make sense.
+
+578
+00:40:07,590 --> 00:40:09,070
+How long ago did they build this place,
+
+579
+00:40:09,100 --> 00:40:10,250
+and when did you first come here?
+
+580
+00:40:10,280 --> 00:40:10,810
+I don't know.
+
+581
+00:40:10,840 --> 00:40:14,220
+They built it 90-some-odd
+years ago, minimum.
+
+582
+00:40:14,250 --> 00:40:15,880
+But I... what do you mean "come here?"
+
+583
+00:40:15,910 --> 00:40:17,130
+I was born here.
+
+584
+00:40:18,510 --> 00:40:19,860
+Que pasa, Mack?
+
+585
+00:40:19,940 --> 00:40:23,240
+These... These filtration systems,
+
+586
+00:40:23,390 --> 00:40:25,000
+they weren't designed for this.
+
+587
+00:40:25,030 --> 00:40:26,380
+They've been repurposed.
+
+588
+00:40:26,560 --> 00:40:30,110
+Yeah, I feel like this machine's
+out of its element, too.
+
+589
+00:40:30,190 --> 00:40:31,660
+I found the coordinates to this place,
+
+590
+00:40:31,690 --> 00:40:34,940
+but it's listing our location
+in longitude and latitude.
+
+591
+00:40:37,350 --> 00:40:38,550
+The postcard.
+
+592
+00:40:48,230 --> 00:40:50,730
+90 years ago? That... That's impossible.
+
+593
+00:40:50,760 --> 00:40:53,980
+The tech in here couldn't have
+been developed in the '20s.
+
+594
+00:40:54,450 --> 00:40:55,610
+Wait.
+
+595
+00:40:56,810 --> 00:40:58,810
+No Metrics, no scars,
+
+596
+00:40:59,200 --> 00:41:01,730
+Wisconsin, pie.
+
+597
+00:41:05,280 --> 00:41:07,170
+Tell me again about when you were taken.
+
+598
+00:41:07,640 --> 00:41:09,970
+We were... We were sitting
+in our favorite diner
+
+599
+00:41:10,000 --> 00:41:11,120
+just off Columbus Drive.
+
+600
+00:41:11,150 --> 00:41:12,710
+No, not... not where.
+
+601
+00:41:13,890 --> 00:41:15,030
+When?
+
+602
+00:41:17,770 --> 00:41:18,900
+What year?
+
+603
+00:41:20,910 --> 00:41:22,870
+That Monolith was different, wasn't it?
+
+604
+00:41:23,960 --> 00:41:25,930
+We didn't travel through space.
+
+605
+00:41:26,250 --> 00:41:27,930
+Are you seeing what I'm seeing?
+
+606
+00:41:27,960 --> 00:41:29,110
+I know, May.
+
+607
+00:41:30,910 --> 00:41:33,670
+I recognize - all of these constellations.
+
+608
+00:41:34,660 --> 00:41:35,900
+I meant that.
+
+609
+00:41:50,780 --> 00:41:53,280
+No reason to send a message back to Earth.
+
+610
+00:42:12,660 --> 00:42:14,210
+We're already here.
+
+611
+00:42:17,790 --> 00:42:21,350
+An all-new episode of
+"Agents Of S.H.I.E.L.D." starts now.
+
+612
+00:42:37,270 --> 00:42:38,430
+It's gone.
+
+613
+00:42:38,910 --> 00:42:41,060
+Ever... Every...
+
+614
+00:42:41,090 --> 00:42:42,170
+Everyone.
+
+615
+00:42:43,870 --> 00:42:44,740
+What was that?
+
+616
+00:42:44,770 --> 00:42:47,380
+Let's hope this ship is
+designed to take a few hits.
+
+617
+00:42:52,610 --> 00:42:53,710
+Hold on!
+
+618
+00:42:54,440 --> 00:42:55,990
+Thrusters are misfiring!
+
+619
+00:42:56,200 --> 00:42:58,650
+- Talk to me... what do we do?
+- You're the pilot!
+
+620
+00:42:59,480 --> 00:43:01,370
+It knocked something out of alignment.
+
+621
+00:43:01,400 --> 00:43:03,110
+Nothing's working properly.
+
+622
+00:43:03,410 --> 00:43:04,600
+Simmons...
+
+623
+00:43:04,630 --> 00:43:06,110
+we don't want to hit that.
+
+624
+00:43:10,480 --> 00:43:11,540
+Are you trying to kill us?
+
+625
+00:43:11,570 --> 00:43:13,050
+First rule of I.T....
+
+626
+00:43:13,080 --> 00:43:15,230
+Turn it off and turn it back on again.
+
+627
+00:43:18,680 --> 00:43:20,070
+No, this should be working.
+
+628
+00:43:20,100 --> 00:43:22,410
+- No!
+- Come on!
+
+629
+00:43:24,450 --> 00:43:25,690
+Hang on.
+
+630
+00:43:46,930 --> 00:43:48,570
+- This is Earth.
+- We're in the future!
+
+631
+00:43:48,600 --> 00:43:51,160
+It's all destroyed. Coulson,
+please, tell me it's impossible.
+
+632
+00:43:51,190 --> 00:43:53,790
+I think we can all agree at this
+point that anything is possible.
+
+633
+00:43:53,870 --> 00:43:55,100
+Glad you're all right.
+
+634
+00:43:55,720 --> 00:43:58,740
+Your guy, Virgil... he didn't
+tell you anything else about his plan
+
+635
+00:43:58,770 --> 00:44:00,040
+to bring us back from the past?
+
+636
+00:44:00,070 --> 00:44:02,400
+I'm just still trying to fit all
+these ideas inside my skull.
+
+637
+00:44:02,430 --> 00:44:04,680
+And you haven't heard
+anything about a gateway?
+
+638
+00:44:04,710 --> 00:44:06,430
+A rock that transports people?
+
+639
+00:44:06,460 --> 00:44:07,840
+If I had, do you think I'd still be here?
+
+640
+00:44:07,870 --> 00:44:10,310
+There was no second monolith
+when I landed on Maveth.
+
+641
+00:44:10,340 --> 00:44:12,530
+So we'll have to find our own way back.
+
+642
+00:44:14,060 --> 00:44:17,010
+Well, I'm a biologist, but sure,
+I can invent time travel.
+
+643
+00:44:17,040 --> 00:44:18,330
+Just give me a minute.
+
+644
+00:44:18,610 --> 00:44:21,220
+Well, without some miracle,
+then we're stuck here,
+
+645
+00:44:21,590 --> 00:44:23,040
+and we need to stay alive.
+
+646
+00:44:24,340 --> 00:44:26,140
+Oh, and you... you...
+
+647
+00:44:26,170 --> 00:44:28,960
+You all want me to help you with that, yeah.
+
+648
+00:44:29,110 --> 00:44:30,170
+Well, that's a big surprise.
+
+649
+00:44:30,200 --> 00:44:32,300
+Well, all I can offer you is these.
+
+650
+00:44:32,330 --> 00:44:32,850
+Who's first?
+
+651
+00:44:32,880 --> 00:44:34,930
+You think I'm gonna let you
+do that to anyone else?!
+
+652
+00:44:34,960 --> 00:44:36,880
+You are lucky that I am even offering.
+
+653
+00:44:37,540 --> 00:44:40,190
+The only way to not die is
+to blend in and work hard,
+
+654
+00:44:40,220 --> 00:44:42,890
+and you can't do either of
+those things without these.
+
+655
+00:44:47,080 --> 00:44:48,700
+Come on. Keep moving.
+
+656
+00:44:48,900 --> 00:44:50,760
+What do they do? Track us?
+
+657
+00:44:50,790 --> 00:44:51,800
+I don't think we want that.
+
+658
+00:44:51,830 --> 00:44:53,090
+I don't think you have a choice.
+
+659
+00:44:53,120 --> 00:44:54,300
+Deke?!
+
+660
+00:44:54,920 --> 00:44:55,980
+Tess, yeah, sure, join the fray.
+
+661
+00:44:56,010 --> 00:44:57,910
+You took out the damn trawler?
+Where's Virgil?
+
+662
+00:44:57,940 --> 00:44:59,990
+If you lifted off in that thing without...
+
+663
+00:45:00,540 --> 00:45:02,720
+- What?
+- What's wrong with your face?
+
+664
+00:45:02,840 --> 00:45:04,020
+I'm sorry.
+
+665
+00:45:04,670 --> 00:45:05,880
+Virgil's gone.
+
+666
+00:45:09,990 --> 00:45:11,050
+Deke...
+
+667
+00:45:12,240 --> 00:45:13,390
+this true?
+
+668
+00:45:14,680 --> 00:45:16,220
+Roaches got him on three.
+
+669
+00:45:18,780 --> 00:45:20,430
+What was he doing on three, Deke?
+
+670
+00:45:20,460 --> 00:45:22,190
+- That's a sealed-off level.
+- This wasn't my...
+
+671
+00:45:22,220 --> 00:45:23,860
+- What did you get him into?!
+- I... He hired me.
+
+672
+00:45:23,890 --> 00:45:25,120
+- What...
+- Listen!
+
+673
+00:45:26,750 --> 00:45:29,020
+He hired me to hide these people.
+
+674
+00:45:30,840 --> 00:45:31,540
+From where?
+
+675
+00:45:31,570 --> 00:45:32,840
+Well, that's the thing.
+
+676
+00:45:33,550 --> 00:45:34,720
+Remember all that deranged garbage
+
+677
+00:45:34,750 --> 00:45:35,840
+that Virgil was always spouting
+
+678
+00:45:35,870 --> 00:45:37,820
+about people arriving from the past?
+
+679
+00:45:38,050 --> 00:45:39,550
+I think you're looking at them.
+
+680
+00:45:41,400 --> 00:45:42,750
+That's insane.
+
+681
+00:45:43,230 --> 00:45:44,480
+Doesn't mean it's not true.
+
+682
+00:45:44,510 --> 00:45:47,840
+We came through a gateway,
+some sort of temporal shift.
+
+683
+00:45:47,870 --> 00:45:49,030
+I don't want to believe it, either,
+
+684
+00:45:49,060 --> 00:45:50,500
+but look at their clothes.
+
+685
+00:45:50,850 --> 00:45:52,410
+They got matching buttons.
+
+686
+00:45:52,670 --> 00:45:53,890
+Not exactly locals.
+
+687
+00:45:53,920 --> 00:45:55,490
+How can we prove it to you?
+
+688
+00:45:58,700 --> 00:46:01,730
+Here. It's from last year.
+
+689
+00:46:01,760 --> 00:46:02,930
+Still shiny.
+
+690
+00:46:05,090 --> 00:46:06,510
+You don't have a Metric.
+
+691
+00:46:07,720 --> 00:46:08,830
+Never did.
+
+692
+00:46:11,560 --> 00:46:14,240
+That's... too weird.
+
+693
+00:46:18,400 --> 00:46:19,930
+Virgil said you'd be Agents of...
+
+694
+00:46:19,960 --> 00:46:22,730
+S.H.I.E.L.D. Pleased to meet you.
+
+695
+00:46:23,930 --> 00:46:25,700
+Then there should be more of you.
+
+696
+00:46:25,730 --> 00:46:27,600
+There's one girl that went
+to go pry the others away
+
+697
+00:46:27,630 --> 00:46:28,430
+from the Kree guards.
+
+698
+00:46:28,460 --> 00:46:29,730
+You let them go face the Blues?
+
+699
+00:46:29,760 --> 00:46:31,190
+I didn't let them d...
+
+700
+00:46:31,510 --> 00:46:33,190
+They do whatever they want!
+
+701
+00:46:33,220 --> 00:46:33,980
+It's like herding rats.
+
+702
+00:46:34,010 --> 00:46:35,810
+- Just go get them.
+- Me?
+
+703
+00:46:36,190 --> 00:46:37,380
+No!
+
+704
+00:46:37,770 --> 00:46:39,530
+No. Think again.
+
+705
+00:46:39,600 --> 00:46:41,420
+They are radioactive.
+
+706
+00:46:41,450 --> 00:46:42,980
+Virgil already got himself wasted.
+
+707
+00:46:43,010 --> 00:46:45,090
+I intend to learn something
+from his vacancy.
+
+708
+00:46:47,420 --> 00:46:48,730
+I'll double his price.
+
+709
+00:46:52,820 --> 00:46:55,250
+You don't even know the number
+that you just agreed to.
+
+710
+00:46:57,180 --> 00:46:58,420
+All right, fine.
+
+711
+00:46:58,570 --> 00:47:00,460
+You stash these people,
+you make them blend in.
+
+712
+00:47:00,490 --> 00:47:01,900
+I'll see if I can...
+
+713
+00:47:02,460 --> 00:47:04,420
+talk the others out of certain death.
+
+714
+00:47:10,560 --> 00:47:12,210
+I just... I can't believe this.
+
+715
+00:47:12,240 --> 00:47:13,390
+Me neither.
+
+716
+00:47:18,230 --> 00:47:18,830
+No, no, no, no!
+
+717
+00:47:18,860 --> 00:47:20,110
+He's all right. He's all right.
+
+718
+00:47:22,700 --> 00:47:24,610
+How did you get that Kreeper's axe?
+
+719
+00:47:26,050 --> 00:47:28,010
+Please tell me he was sweet on you.
+
+720
+00:47:30,220 --> 00:47:31,490
+You killed a Kree?
+
+721
+00:47:31,820 --> 00:47:32,810
+It was us or them.
+
+722
+00:47:32,840 --> 00:47:34,220
+Well, you made the wrong choice.
+
+723
+00:47:34,250 --> 00:47:35,580
+Is that gonna be a problem?
+
+724
+00:47:37,450 --> 00:47:38,090
+Two?
+
+725
+00:47:38,120 --> 00:47:39,260
+You killed two?
+
+726
+00:47:39,290 --> 00:47:41,170
+It's only a problem for the herd of people
+
+727
+00:47:41,200 --> 00:47:43,070
+they will kill in retaliation.
+
+728
+00:47:43,510 --> 00:47:44,460
+We got to cover this up.
+
+729
+00:47:44,490 --> 00:47:45,400
+What do you think we're doing?
+
+730
+00:47:45,430 --> 00:47:46,900
+We could just make it look like an accident.
+
+731
+00:47:46,930 --> 00:47:48,170
+- Shut up! Just let me think.
+- Wait a minute.
+
+732
+00:47:48,200 --> 00:47:50,690
+What if we leave them upstairs
+with the other bodies?
+
+733
+00:47:51,450 --> 00:47:52,690
+Use the elevator?
+
+734
+00:47:55,930 --> 00:47:57,410
+We can't exactly be seen in the lift
+
+735
+00:47:57,440 --> 00:47:58,880
+with a pair of dead guards.
+
+736
+00:47:58,910 --> 00:48:01,090
+Well, maybe we don't put
+them in the elevator.
+
+737
+00:48:02,520 --> 00:48:05,160
+All right, well, I hope you saved
+some of your energy there, Tiny.
+
+738
+00:48:08,770 --> 00:48:10,150
+What happened to the Earth?
+
+739
+00:48:12,760 --> 00:48:13,890
+Good question.
+
+740
+00:48:13,990 --> 00:48:15,870
+Ask anyone, they'll give a different story.
+
+741
+00:48:15,900 --> 00:48:16,970
+What's yours?
+
+742
+00:48:18,190 --> 00:48:21,220
+All we really know - is the
+planet was torn apart...
+
+743
+00:48:21,250 --> 00:48:22,710
+Some cataclysmic event.
+
+744
+00:48:23,150 --> 00:48:25,850
+And the Blues showed up, restored order,
+
+745
+00:48:25,890 --> 00:48:27,680
+but destroyed all historical data...
+
+746
+00:48:27,710 --> 00:48:29,220
+Files, books.
+
+747
+00:48:29,570 --> 00:48:31,670
+Said it would keep us focused on the future.
+
+748
+00:48:32,270 --> 00:48:33,990
+Now they oversee everything that's left.
+
+749
+00:48:34,020 --> 00:48:36,380
+What is left? What do people do here?
+
+750
+00:48:37,940 --> 00:48:39,160
+We survive.
+
+751
+00:48:58,130 --> 00:48:59,890
+Welcome to the end of the world.
+
+752
+00:49:05,830 --> 00:49:07,240
+It's called the Lighthouse.
+
+753
+00:49:07,780 --> 00:49:08,550
+Back when Earth was round,
+
+754
+00:49:08,580 --> 00:49:10,530
+this was an underground survival bunker.
+
+755
+00:49:11,640 --> 00:49:13,050
+This is the Exchange.
+
+756
+00:49:14,090 --> 00:49:15,270
+Need anything...
+
+757
+00:49:15,840 --> 00:49:17,250
+this is where you get it.
+
+758
+00:49:18,690 --> 00:49:21,030
+Virgil mentioned stories... about us.
+
+759
+00:49:21,060 --> 00:49:22,610
+Stories from when we were kids.
+
+760
+00:49:22,700 --> 00:49:24,640
+Some of the elders swore that
+a group called S.H.I.E.L.D.
+
+761
+00:49:24,670 --> 00:49:26,490
+would come from the past to help us.
+
+762
+00:49:26,820 --> 00:49:28,230
+Can we talk to these elders?
+
+763
+00:49:28,260 --> 00:49:30,190
+That would be nice, but the Blues got rid
+
+764
+00:49:30,220 --> 00:49:31,790
+of anyone who believed in the movement.
+
+765
+00:49:31,820 --> 00:49:32,800
+Fed them to the roaches.
+
+766
+00:49:32,830 --> 00:49:34,760
+- Kill the belief.
+- And it worked.
+
+767
+00:49:34,790 --> 00:49:36,030
+Only Virgil held out hope,
+
+768
+00:49:36,060 --> 00:49:38,470
+and everybody thought
+that he was a crackpot.
+
+769
+00:49:38,880 --> 00:49:40,080
+I'd like to see where he lived,
+
+770
+00:49:40,110 --> 00:49:43,100
+see if we can find any clues as
+to what his plan for us was.
+
+771
+00:49:43,130 --> 00:49:45,480
+I can take one of you there. Sure.
+
+772
+00:49:54,070 --> 00:49:55,240
+Why don't you fight them?
+
+773
+00:49:55,270 --> 00:49:56,480
+We depend on them to survive.
+
+774
+00:49:56,510 --> 00:49:57,740
+That can't be true.
+
+775
+00:49:57,860 --> 00:49:59,960
+It's not right, but it's true.
+
+776
+00:49:59,990 --> 00:50:00,800
+That's a lot of pressure
+
+777
+00:50:00,830 --> 00:50:03,040
+to carry the fate of
+humanity on your shoulders.
+
+778
+00:50:03,960 --> 00:50:05,710
+It's taught us the value of a life.
+
+779
+00:50:06,300 --> 00:50:08,000
+Everyone has a role to play
+
+780
+00:50:08,030 --> 00:50:10,000
+to keep the Lighthouse from falling apart.
+
+781
+00:50:10,030 --> 00:50:11,170
+What's her role?
+
+782
+00:50:15,310 --> 00:50:18,290
+Sometimes the Kree take humans
+to their levels to serve.
+
+783
+00:50:18,320 --> 00:50:19,630
+Call it an honor.
+
+784
+00:50:19,880 --> 00:50:22,610
+But when they visit, they don't talk much.
+
+785
+00:50:22,640 --> 00:50:24,860
+I don't see many guards.
+We've got the numbers.
+
+786
+00:50:24,890 --> 00:50:26,390
+And they've got the weapons.
+
+787
+00:50:26,420 --> 00:50:28,530
+We're not exactly military-trained.
+
+788
+00:50:28,800 --> 00:50:29,940
+We are.
+
+789
+00:50:30,800 --> 00:50:33,580
+Maybe it's how Virgil
+thought we could help...
+
+790
+00:50:33,610 --> 00:50:35,160
+- to fight.
+- Keep it down.
+
+791
+00:50:36,020 --> 00:50:38,100
+Deke was right. You have to blend in.
+
+792
+00:50:38,170 --> 00:50:39,340
+Hear me?
+
+793
+00:50:40,770 --> 00:50:42,230
+- Coulson, right?
+- Yeah.
+
+794
+00:50:42,260 --> 00:50:43,660
+I'll take you to Virgil's room.
+
+795
+00:50:43,690 --> 00:50:44,960
+You two gonna be good?
+
+796
+00:50:45,230 --> 00:50:46,710
+We'll get the lay of the land.
+
+797
+00:50:47,900 --> 00:50:48,990
+Okay.
+
+798
+00:50:49,210 --> 00:50:51,570
+Keep your head down, do what the others do,
+
+799
+00:50:51,600 --> 00:50:52,710
+you'll be fine.
+
+800
+00:50:59,320 --> 00:51:00,370
+Great.
+
+801
+00:51:00,700 --> 00:51:02,540
+You couldn't have told us
+there was a skylight?
+
+802
+00:51:02,570 --> 00:51:03,980
+What's a skylight?
+
+803
+00:51:05,190 --> 00:51:06,250
+Oh, boy.
+
+804
+00:51:06,910 --> 00:51:08,410
+It is what it is.
+
+805
+00:51:09,580 --> 00:51:12,620
+I just can't picture somewhere so... open.
+
+806
+00:51:12,700 --> 00:51:14,250
+How did you make that much air?
+
+807
+00:51:14,280 --> 00:51:16,380
+We didn't make it. It was just there.
+
+808
+00:51:16,770 --> 00:51:20,120
+You've never been in a place
+without four walls, have you?
+
+809
+00:51:20,490 --> 00:51:21,900
+Do spacewalks count?
+
+810
+00:51:21,930 --> 00:51:23,020
+Definitely.
+
+811
+00:51:23,720 --> 00:51:24,820
+What about all the dangers...
+
+812
+00:51:24,850 --> 00:51:26,740
+Earthquakes, floods, sharknados?
+
+813
+00:51:26,770 --> 00:51:28,400
+Feels safer inside, no?
+
+814
+00:51:28,430 --> 00:51:29,490
+Okay, hold up.
+
+815
+00:51:30,140 --> 00:51:31,690
+The whole sharknado thing...
+
+816
+00:51:32,250 --> 00:51:33,340
+that's just entertainment.
+
+817
+00:51:33,370 --> 00:51:35,090
+Who would put a shark inside a tornado?
+
+818
+00:51:35,120 --> 00:51:37,700
+They wouldn't. It's fiction. A movie.
+
+819
+00:51:39,070 --> 00:51:41,600
+L-Like I said, we have pieces.
+
+820
+00:51:42,940 --> 00:51:45,840
+It... It seems like it was nice.
+
+821
+00:51:46,200 --> 00:51:47,300
+You would've liked it.
+
+822
+00:51:47,440 --> 00:51:48,510
+Quit howling!
+
+823
+00:51:48,540 --> 00:51:50,350
+Look, I did the grind.
+I should get my share!
+
+824
+00:51:50,380 --> 00:51:52,670
+You were docked for insubordination.
+
+825
+00:51:52,760 --> 00:51:54,080
+Now piss off.
+
+826
+00:51:55,930 --> 00:51:57,000
+Tess!
+
+827
+00:51:58,150 --> 00:52:00,360
+Trawler went out, but I didn't get a drop.
+
+828
+00:52:01,020 --> 00:52:02,470
+You hauling for somebody else?
+
+829
+00:52:03,170 --> 00:52:04,060
+No, Grill.
+
+830
+00:52:04,070 --> 00:52:05,800
+We were training a new pilot.
+
+831
+00:52:05,830 --> 00:52:06,990
+Virgil's dead.
+
+832
+00:52:07,420 --> 00:52:08,590
+Really?
+
+833
+00:52:09,200 --> 00:52:10,350
+Damn.
+
+834
+00:52:12,630 --> 00:52:14,350
+You the one filling his seat?
+
+835
+00:52:14,380 --> 00:52:15,540
+No.
+
+836
+00:52:15,860 --> 00:52:17,350
+I'm just passing through.
+
+837
+00:52:19,470 --> 00:52:21,000
+That's a shame about Virgil.
+
+838
+00:52:21,030 --> 00:52:22,410
+I didn't trust that head case,
+
+839
+00:52:22,440 --> 00:52:23,560
+but I liked him.
+
+840
+00:52:23,790 --> 00:52:24,890
+Well...
+
+841
+00:52:25,360 --> 00:52:27,120
+vacancy or no, next time...
+
+842
+00:52:27,690 --> 00:52:28,880
+you owe double.
+
+843
+00:52:29,560 --> 00:52:30,660
+Tess!
+
+844
+00:52:31,050 --> 00:52:32,090
+What did I just say?
+
+845
+00:52:32,120 --> 00:52:34,330
+Double. Got it.
+
+846
+00:52:37,490 --> 00:52:38,830
+Avuncular fellow.
+
+847
+00:52:38,950 --> 00:52:40,410
+Just like anyone else.
+
+848
+00:52:40,780 --> 00:52:42,600
+Makes trouble if you make trouble.
+
+849
+00:52:44,520 --> 00:52:46,190
+We got to come up with a system,
+
+850
+00:52:46,360 --> 00:52:48,650
+'cause I'm not doing this every time
+we take out a Kree!
+
+851
+00:52:48,680 --> 00:52:50,710
+The system is, "No more dead Kree"!
+
+852
+00:52:50,740 --> 00:52:52,470
+We're two past maximum!
+
+853
+00:52:52,520 --> 00:52:54,070
+Hopefully, the bodies are still warm enough
+
+854
+00:52:54,100 --> 00:52:55,310
+for the roaches to take 'em.
+
+855
+00:52:55,340 --> 00:52:56,840
+Here, right here. That's the door.
+
+856
+00:53:09,720 --> 00:53:10,830
+Daisy, the door.
+
+857
+00:53:12,550 --> 00:53:13,670
+Daisy?
+
+858
+00:53:13,940 --> 00:53:15,660
+Pretty name. Like the flower?
+
+859
+00:53:15,850 --> 00:53:17,520
+Does that line work in the future?
+
+860
+00:53:19,140 --> 00:53:20,260
+I guess not.
+
+861
+00:53:35,430 --> 00:53:37,120
+Virgil loved his artifacts.
+
+862
+00:53:37,150 --> 00:53:38,570
+You should've seen my office.
+
+863
+00:53:45,870 --> 00:53:48,310
+Don't suppose you ever saw
+"Singin' in the Rain."
+
+864
+00:53:51,750 --> 00:53:54,090
+What about just plain old rain?
+
+865
+00:53:57,190 --> 00:53:59,190
+Only drips from reclamation pipes.
+
+866
+00:53:59,220 --> 00:54:00,880
+But you fear sharknados.
+
+867
+00:54:02,240 --> 00:54:03,570
+We need to fix everything.
+
+868
+00:54:04,420 --> 00:54:06,260
+What about the surface of the planet?
+
+869
+00:54:07,190 --> 00:54:08,700
+Will it ever be livable again?
+
+870
+00:54:08,760 --> 00:54:11,220
+For humans? No.
+
+871
+00:54:12,040 --> 00:54:13,580
+Land of the roaches now.
+
+872
+00:54:25,120 --> 00:54:27,050
+Virgil always kept this in the trawler.
+
+873
+00:54:28,260 --> 00:54:30,610
+Said the world might look
+this way again someday.
+
+874
+00:54:31,020 --> 00:54:32,080
+Crazy, right?
+
+875
+00:54:32,190 --> 00:54:34,990
+But he was right about you guys, so...
+
+876
+00:54:40,920 --> 00:54:42,530
+- You two were close?
+- Yeah.
+
+877
+00:54:42,560 --> 00:54:44,200
+Not as close as he would've liked, but...
+
+878
+00:54:46,030 --> 00:54:48,040
+He was crazy Virgil, you know?
+
+879
+00:54:49,430 --> 00:54:51,480
+Could never take him too seriously.
+
+880
+00:54:51,960 --> 00:54:53,580
+I'm sure he knew you cared.
+
+881
+00:54:55,630 --> 00:54:56,630
+Yeah.
+
+882
+00:54:57,500 --> 00:54:58,850
+You know anything about this?
+
+883
+00:55:01,890 --> 00:55:03,290
+Maybe a flight log?
+
+884
+00:55:04,180 --> 00:55:05,210
+Think it's important?
+
+885
+00:55:05,240 --> 00:55:06,690
+Important enough to hide.
+
+886
+00:55:06,720 --> 00:55:08,530
+Virgil's the only one who had answers.
+
+887
+00:55:08,560 --> 00:55:10,600
+I just wish we'd spent more time with him.
+
+888
+00:55:11,360 --> 00:55:12,360
+Me, too.
+
+889
+00:55:21,160 --> 00:55:23,270
+That's the first piece of
+tech I've seen on this floor.
+
+890
+00:55:23,300 --> 00:55:25,060
+They keep people in the Dark Ages here...
+
+891
+00:55:25,090 --> 00:55:27,000
+No progress, no innovation.
+
+892
+00:55:27,030 --> 00:55:29,460
+Meanwhile, the aliens are so advanced...
+
+893
+00:55:29,960 --> 00:55:31,800
+Fitz would be going out of his mind.
+
+894
+00:55:35,090 --> 00:55:36,670
+Time is strange.
+
+895
+00:55:37,210 --> 00:55:39,540
+Somewhere out there, he's still fighting.
+
+896
+00:55:40,250 --> 00:55:42,770
+But from our reference point,
+he's lived his life.
+
+897
+00:55:44,600 --> 00:55:45,600
+Or not.
+
+898
+00:55:51,630 --> 00:55:52,990
+Something is going down.
+
+899
+00:56:11,910 --> 00:56:14,330
+Today, Kasius has seen fit
+
+900
+00:56:14,360 --> 00:56:16,860
+to feed the most vulnerable amongst us.
+
+901
+00:56:16,890 --> 00:56:19,840
+We've hit the North-Korean-dictator
+level of creepy.
+
+902
+00:56:22,370 --> 00:56:23,440
+Food! Get some!
+
+903
+00:56:26,420 --> 00:56:27,420
+Move over!
+
+904
+00:56:28,510 --> 00:56:30,390
+- Give it to me! Get out of my way!
+- Me first!
+
+905
+00:56:30,490 --> 00:56:32,920
+- Out of my way!
+- Me first!
+
+906
+00:56:33,370 --> 00:56:34,260
+Give me that!
+
+907
+00:56:34,290 --> 00:56:35,850
+You got your share!
+
+908
+00:56:38,590 --> 00:56:39,590
+Come on!
+
+909
+00:56:40,970 --> 00:56:41,970
+It's a knife.
+
+910
+00:57:13,380 --> 00:57:14,890
+I need to cauterize his wound.
+
+911
+00:57:14,920 --> 00:57:16,160
+What's she doing? Who's that?
+
+912
+00:57:16,190 --> 00:57:18,730
+- She's crazy.
+- What is that? What's she doing?
+
+913
+00:57:24,670 --> 00:57:25,440
+Okay.
+
+914
+00:57:25,670 --> 00:57:27,500
+I'm very sorry about this next part.
+
+915
+00:57:41,960 --> 00:57:43,880
+No, no. You can't move him.
+
+916
+00:57:43,910 --> 00:57:45,130
+No, don't move him!
+
+917
+00:57:45,160 --> 00:57:46,160
+You can't...
+
+918
+00:58:30,670 --> 00:58:32,880
+- At least you're okay.
+- What do you mean?
+
+919
+00:58:33,670 --> 00:58:34,810
+Wait, where's Simmons?
+
+920
+00:58:35,770 --> 00:58:36,530
+The Kree took her.
+
+921
+00:58:36,560 --> 00:58:37,480
+- What?
+- How?
+
+922
+00:58:37,510 --> 00:58:39,110
+Can I talk to you for a second?
+
+923
+00:58:40,120 --> 00:58:41,810
+This is not exactly flying under the radar.
+
+924
+00:58:41,840 --> 00:58:42,950
+What the hell happened to her?
+
+925
+00:58:42,980 --> 00:58:45,150
+A servant got stabbed, was bleeding out.
+
+926
+00:58:45,180 --> 00:58:46,510
+The girl saved him.
+
+927
+00:58:46,730 --> 00:58:48,470
+She thought she was doing a good thing.
+
+928
+00:58:49,010 --> 00:58:50,490
+These people... they're...
+
+929
+00:58:50,740 --> 00:58:52,080
+they're not like us.
+
+930
+00:58:52,110 --> 00:58:53,110
+No, they're frickin' hazardous.
+
+931
+00:58:53,140 --> 00:58:54,710
+They'll get us all killed.
+
+932
+00:58:54,740 --> 00:58:55,750
+Maybe not.
+
+933
+00:58:56,100 --> 00:58:57,260
+Maybe Virgil was right...
+
+934
+00:58:57,290 --> 00:58:58,770
+Just... Just stop it.
+
+935
+00:58:58,910 --> 00:59:00,430
+Just the fairy tale was toxic.
+
+936
+00:59:00,460 --> 00:59:02,720
+The morons that believed
+it were eaten alive.
+
+937
+00:59:02,750 --> 00:59:03,740
+I know, Deke.
+
+938
+00:59:03,770 --> 00:59:05,320
+Okay, I know what you lost.
+
+939
+00:59:05,690 --> 00:59:07,520
+But maybe they didn't die in vain.
+
+940
+00:59:07,550 --> 00:59:08,520
+Maybe it's real.
+
+941
+00:59:08,550 --> 00:59:09,860
+And that's worse.
+
+942
+00:59:10,820 --> 00:59:11,850
+If it's real...
+
+943
+00:59:12,750 --> 00:59:14,130
+it'll be a massacre.
+
+944
+00:59:15,430 --> 00:59:16,600
+We have to get Simmons.
+
+945
+00:59:16,630 --> 00:59:18,670
+Hit them hard and fast and
+get up to the surface.
+
+946
+00:59:18,700 --> 00:59:20,730
+There's barely any surface left, Daisy.
+
+947
+00:59:20,760 --> 00:59:22,310
+The planet's been blown apart.
+
+948
+00:59:22,340 --> 00:59:23,970
+And what's there is uninhabitable.
+
+949
+00:59:24,000 --> 00:59:26,000
+So out, not an option.
+
+950
+00:59:26,240 --> 00:59:27,080
+As far as in here...
+
+951
+00:59:27,110 --> 00:59:29,150
+We get Simmons. I'll do it.
+
+952
+00:59:29,180 --> 00:59:30,970
+- They won't know what hit them.
+- Hey, hold up.
+
+953
+00:59:31,000 --> 00:59:33,830
+No one knows you two have abilities,
+so let's keep it that way.
+
+954
+00:59:33,950 --> 00:59:35,090
+For the moment.
+
+955
+00:59:35,160 --> 00:59:37,640
+But right now... at this moment,
+
+956
+00:59:37,670 --> 00:59:39,130
+we don't know jack squat about anything.
+
+957
+00:59:39,160 --> 00:59:40,740
+Including where Simmons is being held.
+
+958
+00:59:42,730 --> 00:59:43,380
+Deke.
+
+959
+00:59:43,410 --> 00:59:45,490
+He seems to have this place dialed in.
+He might know.
+
+960
+00:59:45,520 --> 00:59:47,270
+He's too afraid to make noises.
+
+961
+00:59:47,300 --> 00:59:48,620
+Yeah, but that's 'cause
+he's protecting himself.
+
+962
+00:59:48,650 --> 00:59:50,020
+He has a scam up and running.
+
+963
+00:59:50,050 --> 00:59:51,440
+He's afraid we're gonna blow it for him.
+
+964
+00:59:51,470 --> 00:59:52,130
+I agree.
+
+965
+00:59:52,160 --> 00:59:55,090
+I'll tail him, dig up some dirt,
+encourage him to help us.
+
+966
+00:59:56,430 --> 00:59:58,240
+Those tablets... could have intel.
+
+967
+00:59:58,270 --> 01:00:01,040
+Hello? Yo-Yo, master thief.
+
+968
+01:00:01,920 --> 01:00:04,240
+I am not gonna tell you this again.
+
+969
+01:00:05,360 --> 01:00:08,090
+Get them to blend in.
+
+970
+01:00:14,460 --> 01:00:16,150
+That's my ride. Wish me luck.
+
+971
+01:00:16,180 --> 01:00:17,610
+We'll meet back here, yeah?
+
+972
+01:00:22,220 --> 01:00:24,580
+You really don't know where
+they might've taken our friend?
+
+973
+01:00:24,810 --> 01:00:26,790
+Someplace I've never been.
+
+974
+01:00:37,550 --> 01:00:39,910
+Kasius welcomes you to his suites.
+
+975
+01:00:40,960 --> 01:00:41,720
+Someone who talks.
+
+976
+01:00:41,750 --> 01:00:44,260
+Please, tell me how the
+injured man is doing.
+
+977
+01:00:45,430 --> 01:00:48,880
+Please take this opportunity
+to undress and clean yourself.
+
+978
+01:01:44,240 --> 01:01:47,820
+Even Hala doesn't have a view like this.
+
+979
+01:01:50,960 --> 01:01:51,960
+So...
+
+980
+01:01:53,610 --> 01:01:55,680
+you're the one who saved a life.
+
+981
+01:03:30,160 --> 01:03:31,490
+So, all this talk about protecting people,
+
+982
+01:03:31,520 --> 01:03:33,230
+you were worried about your speakeasy.
+
+983
+01:04:07,930 --> 01:04:09,690
+I'm in a Framework program.
+
+984
+01:04:10,270 --> 01:04:11,270
+Oh, no.
+
+985
+01:04:20,780 --> 01:04:23,960
+She must feel like she's
+stepped into a new world.
+
+986
+01:04:28,350 --> 01:04:29,350
+Pretty.
+
+987
+01:04:29,680 --> 01:04:33,070
+But she appears more dormouse
+than medical practitioner.
+
+988
+01:04:33,120 --> 01:04:35,490
+Your actions caused quite the stir.
+
+989
+01:04:35,520 --> 01:04:37,690
+I was only trying to save a man's life.
+
+990
+01:04:37,720 --> 01:04:39,840
+By rather elaborate means.
+
+991
+01:04:41,440 --> 01:04:42,440
+Do you have a name?
+
+992
+01:04:42,570 --> 01:04:43,570
+Jemma.
+
+993
+01:04:43,890 --> 01:04:46,200
+And where are you from, Jemma?
+
+994
+01:04:48,560 --> 01:04:49,750
+Processing.
+
+995
+01:04:50,430 --> 01:04:51,680
+Processing.
+
+996
+01:04:52,000 --> 01:04:53,590
+Good we had you bathe.
+
+997
+01:04:53,780 --> 01:04:55,320
+So, tell me, Jemma,
+
+998
+01:04:55,660 --> 01:04:59,990
+how does one learn such
+specific curative skills
+
+999
+01:05:00,090 --> 01:05:02,150
+working in sewage all day?
+
+1000
+01:05:04,110 --> 01:05:05,620
+My mother taught me.
+
+1001
+01:05:08,530 --> 01:05:10,140
+How resourceful.
+
+1002
+01:05:12,090 --> 01:05:13,720
+Did she also teach you the cost
+
+1003
+01:05:13,750 --> 01:05:15,200
+of interfering in my affairs?
+
+1004
+01:05:15,230 --> 01:05:16,440
+The man would've died.
+
+1005
+01:05:16,470 --> 01:05:18,850
+A life spent, a life earned, yes?
+
+1006
+01:05:21,350 --> 01:05:24,440
+You thought this law did not apply?
+
+1007
+01:05:26,880 --> 01:05:30,230
+I only did what I thought would
+make you happiest in the end.
+
+1008
+01:05:34,040 --> 01:05:37,330
+That is the superior answer...
+
+1009
+01:05:37,790 --> 01:05:39,530
+To any question, really.
+
+1010
+01:05:41,130 --> 01:05:43,010
+This was a fight over food, Sinara?
+
+1011
+01:05:43,710 --> 01:05:45,660
+The pressure must be building up there.
+
+1012
+01:05:47,150 --> 01:05:49,140
+Tell the guards to give
+them some breathing room,
+
+1013
+01:05:49,170 --> 01:05:50,780
+for mercy's sake.
+
+1014
+01:05:51,170 --> 01:05:53,270
+A renewal will do them some good.
+
+1015
+01:05:57,090 --> 01:05:59,160
+Life is a fragile thing.
+
+1016
+01:05:59,590 --> 01:06:01,660
+We must cultivate the beauty...
+
+1017
+01:06:03,080 --> 01:06:05,080
+and prune back the rest.
+
+1018
+01:06:09,350 --> 01:06:12,800
+I always found humans to
+be inelegant creatures,
+
+1019
+01:06:12,830 --> 01:06:13,880
+but you...
+
+1020
+01:06:28,720 --> 01:06:30,350
+Your Metric... it's gone.
+
+1021
+01:06:30,640 --> 01:06:32,970
+I removed it. I'm sorry.
+
+1022
+01:06:35,670 --> 01:06:36,880
+No scar.
+
+1023
+01:06:36,960 --> 01:06:38,710
+Not even a scratch.
+
+1024
+01:06:39,400 --> 01:06:42,110
+Just a pristine canvas.
+
+1025
+01:06:47,000 --> 01:06:48,400
+Such marvels make me wonder
+
+1026
+01:06:48,430 --> 01:06:53,220
+if you're even from a place
+as tough as Processing.
+
+1027
+01:06:59,390 --> 01:07:01,780
+I think I would like to
+see how my Servitor fared
+
+1028
+01:07:01,810 --> 01:07:03,190
+under your handiwork,
+
+1029
+01:07:03,340 --> 01:07:05,600
+and if your wrist is any indication...
+
+1030
+01:07:06,190 --> 01:07:07,800
+I should be quite pleased.
+
+1031
+01:07:10,830 --> 01:07:12,440
+They keep the tablets in there.
+
+1032
+01:07:12,470 --> 01:07:15,240
+Once May gets Tess out of
+the picture, we'll go.
+
+1033
+01:07:26,350 --> 01:07:27,210
+I rustled up some grub.
+
+1034
+01:07:27,240 --> 01:07:28,870
+- Pre-packaged, but it's decent.
+- Oh, great.
+
+1035
+01:07:28,900 --> 01:07:31,320
+Listen, Tess, is there somewhere
+I could change my bandage?
+
+1036
+01:07:31,350 --> 01:07:32,350
+Sure.
+
+1037
+01:07:33,110 --> 01:07:35,340
+How sure are you that's
+actually a steam pipe?
+
+1038
+01:07:35,740 --> 01:07:37,020
+Say 50/50.
+
+1039
+01:07:37,050 --> 01:07:39,730
+Either Coulson's gonna
+release hot steam or...
+
+1040
+01:07:40,210 --> 01:07:41,210
+raw sewage.
+
+1041
+01:07:41,240 --> 01:07:42,810
+Either way, it'll get attention.
+
+1042
+01:07:53,830 --> 01:07:55,810
+Ready, and go.
+
+1043
+01:07:57,430 --> 01:07:59,990
+You should see go-face in slow-motion.
+
+1044
+01:08:00,190 --> 01:08:01,240
+Classic.
+
+1045
+01:08:02,140 --> 01:08:03,410
+You're showing off.
+
+1046
+01:08:03,700 --> 01:08:05,420
+If you got it, flaunt it.
+
+1047
+01:08:08,960 --> 01:08:10,420
+They'll never know what happened.
+
+1048
+01:08:11,180 --> 01:08:12,180
+Let's hope not.
+
+1049
+01:08:16,650 --> 01:08:18,230
+Remove the children.
+
+1050
+01:08:19,210 --> 01:08:20,210
+You heard him.
+
+1051
+01:08:25,040 --> 01:08:27,200
+Line up and present your Metrics.
+
+1052
+01:08:33,970 --> 01:08:35,650
+This is not a good thing.
+
+1053
+01:08:36,010 --> 01:08:37,640
+So far, any new development in this place
+
+1054
+01:08:37,670 --> 01:08:38,640
+is not a good thing.
+
+1055
+01:08:38,670 --> 01:08:40,150
+Why don't we put those on?
+
+1056
+01:08:40,180 --> 01:08:41,650
+Because they go through your damn wrist!
+
+1057
+01:08:41,680 --> 01:08:43,460
+But without them, who knows?
+
+1058
+01:08:51,710 --> 01:08:52,850
+I want to make a trade.
+
+1059
+01:08:52,910 --> 01:08:54,230
+Not the time.
+
+1060
+01:08:58,440 --> 01:08:59,970
+I think it's exactly the time.
+
+1061
+01:09:00,810 --> 01:09:02,300
+Okay.
+
+1062
+01:09:02,570 --> 01:09:05,970
+So much for "passing through."
+What do you want?
+
+1063
+01:09:06,170 --> 01:09:08,080
+I have a working Kree tablet.
+
+1064
+01:09:08,410 --> 01:09:10,580
+I'll trade it for three Metrics installed.
+
+1065
+01:09:10,610 --> 01:09:13,320
+I was right to be suspicious of you.
+
+1066
+01:09:15,240 --> 01:09:17,140
+A tablet's not worth three Metrics.
+
+1067
+01:09:18,040 --> 01:09:20,270
+But anyone who can steal it is, so...
+
+1068
+01:09:20,790 --> 01:09:21,950
+I'll get you hooked up.
+
+1069
+01:09:22,190 --> 01:09:23,140
+Thank you.
+
+1070
+01:09:23,170 --> 01:09:25,620
+But you'll work for it, and it won't be fun.
+
+1071
+01:09:25,920 --> 01:09:27,200
+Line up and present!
+
+1072
+01:09:30,090 --> 01:09:31,250
+We can work. We're in.
+
+1073
+01:09:31,360 --> 01:09:32,370
+Get inside.
+
+1074
+01:09:44,740 --> 01:09:45,260
+Where is it?
+
+1075
+01:09:45,290 --> 01:09:46,610
+Did you throw out the old papers?
+
+1076
+01:09:46,640 --> 01:09:47,730
+Yeah, it was a mess.
+
+1077
+01:09:47,760 --> 01:09:49,620
+Stop doing that. You're always cleaning.
+
+1078
+01:09:49,650 --> 01:09:51,300
+Yeah, you programmed me to.
+
+1079
+01:09:51,330 --> 01:09:53,670
+Really? Because I don't
+remember programming you
+
+1080
+01:09:53,700 --> 01:09:54,830
+to talk back to me.
+
+1081
+01:09:55,550 --> 01:09:56,810
+It was a joke, because I...
+
+1082
+01:09:56,840 --> 01:09:58,540
+I did program you to talk...
+
+1083
+01:09:58,630 --> 01:10:01,840
+Just will you find the papers, please?
+
+1084
+01:10:05,540 --> 01:10:07,570
+You may as well pull up a
+stool and have a beer.
+
+1085
+01:10:11,440 --> 01:10:12,930
+Clearly, you're a talented pusher,
+
+1086
+01:10:12,960 --> 01:10:15,110
+but I will pass, thanks.
+
+1087
+01:10:15,410 --> 01:10:16,360
+It's probably for the best,
+
+1088
+01:10:16,390 --> 01:10:18,860
+because I have no idea what
+actual beer tasted like.
+
+1089
+01:10:22,460 --> 01:10:23,810
+You want to tell me where I am?
+
+1090
+01:10:23,840 --> 01:10:26,280
+You're passed out at my place of business.
+
+1091
+01:10:26,390 --> 01:10:28,200
+You got too close to my transmitters
+
+1092
+01:10:28,230 --> 01:10:29,930
+when you were stalking me.
+
+1093
+01:10:30,690 --> 01:10:32,040
+So this is your racket?
+
+1094
+01:10:32,070 --> 01:10:34,380
+You're... You're pimping out the Framework?
+
+1095
+01:10:36,550 --> 01:10:38,360
+I never called it that, but yeah.
+
+1096
+01:10:39,810 --> 01:10:42,380
+That's the technology
+the hardware interface is based on.
+
+1097
+01:10:44,210 --> 01:10:46,500
+I-I had to rebuild the software from scratch
+
+1098
+01:10:46,530 --> 01:10:49,200
+because Kasius had
+the historical archives erased.
+
+1099
+01:10:50,540 --> 01:10:52,380
+But I was able to get
+my hands on the servers.
+
+1100
+01:10:52,410 --> 01:10:54,330
+I gathered bits of data
+here and there, and...
+
+1101
+01:10:55,900 --> 01:10:56,870
+the rest is guesswork.
+
+1102
+01:10:56,900 --> 01:10:58,610
+But your customers don't
+know the difference.
+
+1103
+01:10:58,640 --> 01:11:01,050
+You've got them addicted
+to Earth-as-it-was scenarios.
+
+1104
+01:11:01,080 --> 01:11:02,310
+Among other simulations, yes.
+
+1105
+01:11:02,340 --> 01:11:04,710
+So this is the business
+that you're protecting?
+
+1106
+01:11:04,740 --> 01:11:07,770
+Your creepy opium den of fantasy?
+
+1107
+01:11:07,800 --> 01:11:10,820
+Well, I can't get real opium, so...
+
+1108
+01:11:11,320 --> 01:11:12,670
+I'm selling escape.
+
+1109
+01:11:13,250 --> 01:11:15,000
+The only other way out of
+here is the final exit.
+
+1110
+01:11:15,030 --> 01:11:17,120
+They're trading one prison for another.
+
+1111
+01:11:20,790 --> 01:11:23,500
+You think the Lighthouse is a prison?
+
+1112
+01:11:24,830 --> 01:11:25,850
+Sweetheart...
+
+1113
+01:11:28,300 --> 01:11:29,620
+prison would be nice.
+
+1114
+01:11:46,680 --> 01:11:47,680
+No.
+
+1115
+01:11:48,240 --> 01:11:49,460
+Is this about my team?
+
+1116
+01:11:50,320 --> 01:11:51,590
+It's much worse.
+
+1117
+01:11:52,470 --> 01:11:53,600
+It's a renewal.
+
+1118
+01:12:06,700 --> 01:12:08,460
+I feel less good about this.
+
+1119
+01:12:26,400 --> 01:12:27,510
+What's a renewal?
+
+1120
+01:12:28,080 --> 01:12:30,010
+A low-earner will be selected.
+
+1121
+01:12:30,040 --> 01:12:31,430
+Their Metric will turn red.
+
+1122
+01:12:31,760 --> 01:12:33,030
+Then they owe a life...
+
+1123
+01:12:33,490 --> 01:12:35,690
+Their own or someone else's.
+
+1124
+01:12:39,970 --> 01:12:41,080
+A life spent...
+
+1125
+01:12:41,310 --> 01:12:43,230
+- A life earned! A life earned!
+- A life earned!
+
+1126
+01:13:04,510 --> 01:13:06,230
+Let's go. Come on!
+
+1127
+01:13:30,610 --> 01:13:31,610
+What's going on?
+
+1128
+01:13:32,200 --> 01:13:33,910
+It sounds like people are dying out there.
+
+1129
+01:13:34,310 --> 01:13:35,490
+A life is owed.
+
+1130
+01:13:37,070 --> 01:13:41,140
+Now, we stay safe in here,
+but if that fails...
+
+1131
+01:13:44,260 --> 01:13:46,410
+...we make sure they find you first.
+
+1132
+01:13:57,900 --> 01:13:58,900
+Oh, thank God.
+
+1133
+01:13:59,050 --> 01:14:00,050
+Thank God.
+
+1134
+01:14:08,440 --> 01:14:09,780
+You gonna leave us here to die?!
+
+1135
+01:14:09,880 --> 01:14:11,960
+- That's the hope.
+- If we don't,
+
+1136
+01:14:12,460 --> 01:14:14,370
+you and me are gonna have a conversation.
+
+1137
+01:14:18,670 --> 01:14:20,160
+Where's an axe when you need one, huh?
+
+1138
+01:14:20,190 --> 01:14:22,390
+- Still too soon.
+- That's not something to joke about.
+
+1139
+01:14:27,830 --> 01:14:28,830
+Where's Grill?
+
+1140
+01:14:32,210 --> 01:14:33,240
+Grill!
+
+1141
+01:14:35,310 --> 01:14:37,500
+My tab was low 'cause you didn't pay me!
+
+1142
+01:14:37,580 --> 01:14:39,090
+Now you owe me a life!
+
+1143
+01:14:40,400 --> 01:14:42,640
+I left you three out there.
+
+1144
+01:14:47,160 --> 01:14:48,840
+Grill's the one you want. Don't forget that.
+
+1145
+01:14:48,870 --> 01:14:50,490
+He's got to come out sometime, right?
+
+1146
+01:14:50,910 --> 01:14:52,230
+He strung you up for me?
+
+1147
+01:14:53,680 --> 01:14:54,770
+That's twisted.
+
+1148
+01:15:24,030 --> 01:15:25,030
+I'm sorry.
+
+1149
+01:15:25,170 --> 01:15:26,300
+I owe a life.
+
+1150
+01:15:35,980 --> 01:15:37,270
+He didn't have to die.
+
+1151
+01:15:38,750 --> 01:15:39,940
+Somebody did.
+
+1152
+01:15:50,210 --> 01:15:51,430
+Is this the last life owed?
+
+1153
+01:15:51,460 --> 01:15:52,840
+Yes, Commander.
+
+1154
+01:16:04,730 --> 01:16:06,230
+This is unformatted. Who are you?
+
+1155
+01:16:06,360 --> 01:16:08,850
+I've been recalibrating
+their Metrics, but I...
+
+1156
+01:16:09,630 --> 01:16:11,670
+do pledge that they work for me, sir.
+
+1157
+01:16:12,110 --> 01:16:14,450
+Is this true? Where's your station?
+
+1158
+01:16:14,480 --> 01:16:16,610
+It's true. We work in Salvage.
+
+1159
+01:16:16,690 --> 01:16:18,570
+They owe me a sizable debt, sir,
+
+1160
+01:16:18,600 --> 01:16:21,110
+so they will be stationed here a long time.
+
+1161
+01:16:27,030 --> 01:16:28,030
+Carry on.
+
+1162
+01:16:35,870 --> 01:16:38,290
+I am happy you came to your senses,
+
+1163
+01:16:38,670 --> 01:16:41,450
+and I will be happy to call the
+watch commander back if not.
+
+1164
+01:16:57,550 --> 01:16:59,240
+Trying to preserve humanity.
+
+1165
+01:17:01,730 --> 01:17:03,840
+Feels like they lost it a long time ago.
+
+1166
+01:17:11,350 --> 01:17:12,740
+What are you doing on your feet?
+
+1167
+01:17:14,070 --> 01:17:16,880
+Yes. She is right.
+
+1168
+01:17:18,170 --> 01:17:20,260
+What is this man doing up in this condition?
+
+1169
+01:17:20,290 --> 01:17:21,670
+Of course, that you made the effort
+
+1170
+01:17:21,700 --> 01:17:24,930
+shows why you're the finest of your people.
+
+1171
+01:17:32,500 --> 01:17:33,530
+Will it heal?
+
+1172
+01:17:34,440 --> 01:17:35,970
+He is my most precious.
+
+1173
+01:17:36,130 --> 01:17:38,040
+Of course. It's barely been hours.
+
+1174
+01:17:39,900 --> 01:17:41,190
+But it'll scar.
+
+1175
+01:17:42,560 --> 01:17:45,180
+Um, or with time or advanced procedures,
+
+1176
+01:17:45,210 --> 01:17:46,760
+it can look much better.
+
+1177
+01:17:48,390 --> 01:17:51,630
+My servitors must symbolize perfection
+
+1178
+01:17:51,860 --> 01:17:53,560
+when they represent me.
+
+1179
+01:17:59,610 --> 01:18:01,380
+Perhaps with his tunic on,
+
+1180
+01:18:01,460 --> 01:18:02,710
+no one will notice.
+
+1181
+01:18:06,780 --> 01:18:09,300
+This, however...
+
+1182
+01:18:10,830 --> 01:18:12,800
+No, I can... That can be minimized.
+
+1183
+01:18:12,830 --> 01:18:13,590
+No one will notice.
+
+1184
+01:18:13,620 --> 01:18:15,450
+- I will notice.
+- It's a miniscule cut.
+
+1185
+01:18:15,480 --> 01:18:17,930
+On the man's face.
+
+1186
+01:18:18,600 --> 01:18:19,250
+Please don't...
+
+1187
+01:18:19,280 --> 01:18:20,550
+I'm sorry.
+
+1188
+01:18:21,250 --> 01:18:22,700
+I demand perfection.
+
+1189
+01:18:23,390 --> 01:18:24,670
+He's now marred.
+
+1190
+01:18:48,760 --> 01:18:51,890
+Whereas you remain immaculate.
+
+1191
+01:18:53,510 --> 01:18:55,190
+And a woman of your talent...
+
+1192
+01:18:55,230 --> 01:18:56,510
+What is wrong with you?
+
+1193
+01:18:57,970 --> 01:18:59,270
+A life taken...
+
+1194
+01:19:00,510 --> 01:19:01,800
+a life earned.
+
+1195
+01:19:01,830 --> 01:19:03,140
+What is wrong with you?!
+
+1196
+01:19:03,170 --> 01:19:04,310
+Silence!
+
+1197
+01:19:07,770 --> 01:19:11,420
+You are a beauty worth cultivating.
+
+1198
+01:19:11,560 --> 01:19:13,140
+But you must...
+
+1199
+01:19:13,730 --> 01:19:14,760
+learn...
+
+1200
+01:19:14,980 --> 01:19:16,330
+silence.
+
+1201
+01:19:40,620 --> 01:19:42,040
+The Kree have her.
+
+1202
+01:19:42,310 --> 01:19:44,100
+You can't help her. To try is too dangerous.
+
+1203
+01:19:44,130 --> 01:19:46,670
+You said the same thing
+about Mack and Yo-Yo.
+
+1204
+01:19:46,700 --> 01:19:47,390
+How'd that turn out?
+
+1205
+01:19:47,420 --> 01:19:48,860
+A catastrophe!
+
+1206
+01:19:49,250 --> 01:19:52,200
+This entire place is
+a very delicate ecosystem,
+
+1207
+01:19:52,230 --> 01:19:54,010
+and you all just keep taking
+a leak in the water left and right!
+
+1208
+01:19:54,040 --> 01:19:55,670
+You're worried we'll mess this up
+
+1209
+01:19:55,700 --> 01:19:57,130
+or we'll mess this up for you?
+
+1210
+01:19:57,260 --> 01:19:59,950
+I mean, do the Kree
+- even know about this operation?
+
+1211
+01:20:00,470 --> 01:20:01,210
+Because...
+
+1212
+01:20:01,240 --> 01:20:02,550
+Of course they know about it.
+
+1213
+01:20:02,720 --> 01:20:04,840
+They're crazy about it, because I'm...
+
+1214
+01:20:05,030 --> 01:20:06,760
+I'm improving people's lives.
+
+1215
+01:20:06,790 --> 01:20:08,000
+I'm giving them something other than
+
+1216
+01:20:08,030 --> 01:20:10,670
+just hour after hour of endless grind.
+
+1217
+01:20:12,780 --> 01:20:14,680
+They condone it 'cause it keeps them placid.
+
+1218
+01:20:15,900 --> 01:20:18,880
+I have seen the Framework in action before.
+
+1219
+01:20:19,230 --> 01:20:21,060
+Pretend that wishes are coming true
+
+1220
+01:20:21,090 --> 01:20:22,430
+so the real hope dies.
+
+1221
+01:20:22,460 --> 01:20:24,730
+- Hope is what gets people killed.
+- Make them forget reality
+
+1222
+01:20:24,760 --> 01:20:24,990
+{\an8}No, I'm making reality livable.
+
+1223
+01:20:25,020 --> 01:20:27,040
+So they don't try to make a move to fix it!
+
+1224
+01:20:27,070 --> 01:20:27,880
+Don't make any waves, because...
+
+1225
+01:20:27,910 --> 01:20:28,850
+No, you don't want to make any waves,
+
+1226
+01:20:28,880 --> 01:20:29,820
+'cause if you start a fire,
+
+1227
+01:20:29,850 --> 01:20:30,550
+you want to know what's
+combustible in there.
+
+1228
+01:20:30,580 --> 01:20:31,250
+Telling them to just chill
+
+1229
+01:20:31,280 --> 01:20:32,150
+{\an8}We're mixing metaphors all over the place.
+
+1230
+01:20:32,180 --> 01:20:35,290
+- So they don't rock the boat is so wrong!
+- No, the boat sank!
+
+1231
+01:20:35,940 --> 01:20:37,540
+Do you understand that?!
+
+1232
+01:20:39,570 --> 01:20:42,940
+We are a breath away from extinction.
+
+1233
+01:20:43,610 --> 01:20:45,840
+We make one wrong move,
+
+1234
+01:20:46,180 --> 01:20:49,300
+and in a blink, mankind is gone for good.
+
+1235
+01:20:57,520 --> 01:20:58,070
+Wait.
+
+1236
+01:20:58,100 --> 01:20:59,710
+That... That... That... That's it.
+
+1237
+01:20:59,740 --> 01:21:01,260
+That's what I'm looking for. That!
+
+1238
+01:21:07,520 --> 01:21:08,730
+Daisy Johnson.
+
+1239
+01:21:11,070 --> 01:21:12,790
+And you say you're not dangerous.
+
+1240
+01:21:13,360 --> 01:21:14,590
+So you know who I am.
+
+1241
+01:21:15,720 --> 01:21:16,720
+Quake.
+
+1242
+01:21:18,530 --> 01:21:19,800
+You see, I'm the one person
+
+1243
+01:21:19,830 --> 01:21:21,150
+that's pieced the history together,
+
+1244
+01:21:21,180 --> 01:21:22,850
+who has an idea of what happened.
+
+1245
+01:21:23,560 --> 01:21:25,840
+You want to know what kind of force
+
+1246
+01:21:25,870 --> 01:21:27,430
+can tear a planet apart?
+
+1247
+01:21:29,290 --> 01:21:30,350
+It was you.
+
+1248
+01:21:35,860 --> 01:21:37,640
+You think if you work hard enough...
+
+1249
+01:21:40,550 --> 01:21:42,310
+if you inspire them, that...
+
+1250
+01:21:43,330 --> 01:21:45,150
+you can put the pieces back together?
+
+1251
+01:21:52,170 --> 01:21:54,040
+You think you can save mankind?
+
+1252
+01:21:57,830 --> 01:22:00,010
+Give them back a world
+with justice and freedom
+
+1253
+01:22:00,040 --> 01:22:02,110
+and all that other
+- pledge-of-allegiance garbage?
+
+1254
+01:22:07,910 --> 01:22:09,920
+I'm telling you to make peace with it.
+
+1255
+01:22:12,580 --> 01:22:14,740
+Surrender to it and make this your home,
+
+1256
+01:22:14,770 --> 01:22:16,030
+just the way it is.
+
+1257
+01:22:21,100 --> 01:22:24,740
+Because S.H.I.E.L.D.
+tried to save the world.
+
+1258
+01:22:26,850 --> 01:22:28,680
+And you want to see the consequences?
+
+1259
+01:22:32,020 --> 01:22:33,020
+Take a look.
+
+1260
+01:22:36,340 --> 01:22:38,120
+Do you see an Earth that can be saved?
+
+1261
+01:22:39,160 --> 01:22:40,340
+It's too late.
+
+1262
+01:22:43,650 --> 01:22:45,190
+It's already been quaked apart.
+
+1263
+01:22:55,740 --> 01:22:57,170
+We'll return in a moment.
+
+1264
+01:23:19,170 --> 01:23:20,170
+Jemma.
+
+1265
+01:23:21,360 --> 01:23:22,800
+You look wonderful.
+
+1266
+01:23:23,650 --> 01:23:25,280
+And I hear you're learning well.
+
+1267
+01:23:26,190 --> 01:23:27,310
+That's good.
+
+1268
+01:23:28,800 --> 01:23:30,960
+Just in time for my guests.

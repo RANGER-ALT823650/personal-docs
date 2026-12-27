@@ -1,0 +1,2831 @@
+1
+00:00:00,492 --> 00:00:04,391
+<i>Previously on
+"Marvel's Agents of S.H.I.E.L.D."...</i>
+
+2
+00:00:04,426 --> 00:00:05,459
+Malick is supposed to be
+the last head of Hydra,
+
+3
+00:00:05,494 --> 00:00:06,927
+but I can't shake
+this feeling
+
+4
+00:00:06,962 --> 00:00:08,929
+that he's reporting
+to someone else.
+
+5
+00:00:08,964 --> 00:00:10,097
+Was that Ward?
+
+6
+00:00:10,132 --> 00:00:12,165
+Unfortunately...
+I think that's something else.
+
+7
+00:00:12,201 --> 00:00:14,501
+My ancestors were taught to believe
+
+8
+00:00:14,536 --> 00:00:16,937
+that if we managed to return you
+
+9
+00:00:16,972 --> 00:00:19,139
+from that godforsaken place
+that we would be rewarded.
+
+10
+00:00:20,476 --> 00:00:23,176
+<i>It would happen any
+time Charles touched anyone.</i>
+
+11
+00:00:23,212 --> 00:00:26,680
+<i>He and that person would
+both see someone's death.</i>
+
+12
+00:00:26,715 --> 00:00:28,281
+You're the head of my security,
+
+13
+00:00:28,317 --> 00:00:30,350
+and you should be by my side
+at all times.
+
+14
+00:00:30,385 --> 00:00:33,653
+- No. I'm right where I'm supposed to be.
+- Is he all right?
+
+15
+00:00:33,689 --> 00:00:37,057
+<i>He sounded...
+afraid.</i>
+
+16
+00:00:41,087 --> 00:00:43,702
+<b>3x16 - "Paradise Lost"</b>
+
+17
+00:00:55,210 --> 00:00:58,145
+<i>Gideon, your father was a true believer.</i>
+
+18
+00:00:58,180 --> 00:01:01,681
+<i>- He'll be sorely missed.
+- Don't worry, sir.</i>
+
+19
+00:01:01,717 --> 00:01:03,683
+Nathaniel and I
+will do everything we can
+
+20
+00:01:03,719 --> 00:01:05,218
+to continue our father's work.
+
+21
+00:01:05,254 --> 00:01:07,687
+I'd expect nothing less
+from the Malick boys.
+
+22
+00:01:13,529 --> 00:01:15,028
+Gideon, they're saying it's time.
+
+23
+00:01:15,063 --> 00:01:16,429
+I already told them no, Nate.
+
+24
+00:01:16,465 --> 00:01:18,365
+- We have to go see him.
+- Like hell we do.
+
+25
+00:01:18,400 --> 00:01:20,200
+We can't just ignore
+Daniel Whitehall.
+
+26
+00:01:20,235 --> 00:01:23,970
+- He's an old man in a prison cell.
+- Who is still very powerful.
+
+27
+00:01:24,006 --> 00:01:26,873
+- And if he wants us to show ...
+- I don't give a damn what he wants!
+
+28
+00:01:26,909 --> 00:01:28,341
+Dad never believed
+in Whitehall's Hydra,
+
+29
+00:01:28,377 --> 00:01:32,045
+and we're not gonna start now.
+We're staying right here.
+
+30
+00:01:34,349 --> 00:01:37,023
+<i>They're not asking, Gideon.</i>
+
+31
+00:01:56,572 --> 00:02:00,340
+<i>Sir? We're home.</i>
+
+32
+00:02:12,169 --> 00:02:15,471
+- Hi.
+- You've been holding out on me.
+
+33
+00:02:15,506 --> 00:02:16,906
+We need to talk.
+
+34
+00:02:16,941 --> 00:02:19,675
+You didn't tell me
+he was a looker.
+
+35
+00:02:19,711 --> 00:02:23,400
+I don't know what I expected, but...
+
+36
+00:02:23,435 --> 00:02:26,215
+tall and handsome were certainly
+not at the top of the list.
+
+37
+00:02:26,500 --> 00:02:29,134
+Wait. Who ... Who ...
+Who are you talking about?
+
+38
+00:02:29,170 --> 00:02:33,038
+- Our guest.
+- A-Are you saying that he's here?
+
+39
+00:02:33,294 --> 00:02:36,361
+- Why?
+- I thought you'd be happy.
+
+40
+00:02:36,397 --> 00:02:38,964
+- Just answer the question.
+- He showed up earlier
+
+41
+00:02:38,999 --> 00:02:40,999
+and asked me to gather
+the inner circle.
+
+42
+00:02:41,035 --> 00:02:42,467
+They're on their way now.
+
+43
+00:02:42,503 --> 00:02:45,470
+So they're coming here today.
+
+44
+00:02:45,506 --> 00:02:47,606
+<i>Gideon.</i>
+
+45
+00:02:47,641 --> 00:02:50,676
+So glad you could join us.
+
+46
+00:02:50,711 --> 00:02:53,345
+I'm honored that
+you would visit our home.
+
+47
+00:02:53,380 --> 00:02:55,447
+To what do we owe this pleasure?
+
+48
+00:02:55,482 --> 00:02:59,551
+- I felt it was time.
+- Time for what?
+
+49
+00:02:59,587 --> 00:03:02,821
+To reveal my true self.
+
+50
+00:03:03,656 --> 00:03:07,249
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>
+
+51
+00:03:25,479 --> 00:03:29,381
+- You said you killed him.
+- I did.
+
+52
+00:03:29,416 --> 00:03:32,084
+Well, you didn't kill him
+hard enough.
+
+53
+00:03:32,119 --> 00:03:33,919
+Want to tell me
+what we're looking at?
+
+54
+00:03:33,954 --> 00:03:36,488
+The lab is working on that question.
+
+55
+00:03:36,523 --> 00:03:38,724
+I'm sorry about Andrew.
+
+56
+00:03:38,759 --> 00:03:40,892
+- If you need any...
+- I don't want to talk about that
+
+57
+00:03:40,928 --> 00:03:42,694
+any more than you want
+to talk about this.
+
+58
+00:03:44,765 --> 00:03:48,333
+You don't have a lot of kills
+like that under your belt.
+
+59
+00:03:48,369 --> 00:03:50,902
+- I've done my fair share.
+- Not that you enjoyed.
+
+60
+00:03:52,439 --> 00:03:55,941
+I would've made the same choice.
+
+61
+00:03:55,976 --> 00:03:59,745
+- We do what we have to do.
+- I know the company line.
+
+62
+00:03:59,780 --> 00:04:03,081
+Just feel like we're only
+fixing problems that we created.
+
+63
+00:04:03,117 --> 00:04:06,585
+Yeah.
+Plus side ...
+
+64
+00:04:06,620 --> 00:04:08,887
+maybe I'll get a chance
+to kill him, too.
+
+65
+00:04:20,103 --> 00:04:22,137
+<i>You got to be kidding me.</i>
+
+66
+00:04:22,172 --> 00:04:25,040
+Ward?
+What a pain in the ass.
+
+67
+00:04:25,075 --> 00:04:27,576
+What? Leaving him for
+dead on another planet
+
+68
+00:04:27,611 --> 00:04:29,544
+isn't enough to get rid of that guy?
+
+69
+00:04:29,580 --> 00:04:32,948
+- You're looking better.
+- Yeah?
+
+70
+00:04:32,983 --> 00:04:35,784
+'Cause you're not.
+
+71
+00:04:35,819 --> 00:04:38,253
+Well, we don't think
+he's a guy anymore.
+
+72
+00:04:38,288 --> 00:04:40,489
+We think Ward's body
+was possessed,
+
+73
+00:04:40,557 --> 00:04:43,458
+for lack of a better word,
+by It, the creature...
+
+74
+00:04:43,494 --> 00:04:46,895
+- From the other planet.
+- And he burned them or something?
+
+75
+00:04:46,930 --> 00:04:49,798
+- Honestly, right now ...
+- We have no idea.
+
+76
+00:04:49,833 --> 00:04:53,168
+When I was there, It knew
+everything that Will did,
+
+77
+00:04:53,203 --> 00:04:55,103
+even after he was... gone.
+
+78
+00:04:55,138 --> 00:04:57,873
+Which means whatever this thing
+is has Ward's memories,
+
+79
+00:04:57,908 --> 00:05:00,976
+- so why hasn't It come after us?
+- Maybe It's not interested in us.
+
+80
+00:05:01,011 --> 00:05:02,477
+Can't believe I'm hearing this.
+
+81
+00:05:02,513 --> 00:05:05,313
+Well, we know It destroyed an
+entire civilization over there.
+
+82
+00:05:05,382 --> 00:05:08,083
+Who knows what It has planned here?
+
+83
+00:05:10,187 --> 00:05:12,420
+Tremors, you saw the future, right?
+
+84
+00:05:12,456 --> 00:05:15,457
+You see anything else?
+Anything that might help us out?
+
+85
+00:05:16,693 --> 00:05:22,064
+Director Coulson would like to see
+you in his office ... all of you.
+
+86
+00:05:24,334 --> 00:05:27,903
+Malick has given new meaning
+to the term "hostile takeover."
+
+87
+00:05:27,938 --> 00:05:31,139
+What he did at Transia Corp
+was brutal, even for him.
+
+88
+00:05:31,174 --> 00:05:33,375
+They must have something he needs.
+
+89
+00:05:33,410 --> 00:05:35,277
+If we can figure out what it is...
+
+90
+00:05:35,312 --> 00:05:37,846
+- It'll lead us to Ward.
+- This is not Ward.
+
+91
+00:05:37,881 --> 00:05:39,214
+Sure is creepy like Ward.
+
+92
+00:05:39,249 --> 00:05:41,616
+Ward's dead.
+I saw it happen.
+
+93
+00:05:43,820 --> 00:05:46,388
+There's a lot of overlap
+between the two companies,
+
+94
+00:05:46,423 --> 00:05:50,559
+but only Transia has a subsidiary
+dabbling in the agrochemical field.
+
+95
+00:05:50,594 --> 00:05:52,994
+GT Agrochemical.
+Does what?
+
+96
+00:05:53,030 --> 00:05:55,664
+GMOs, pesticides,
+ruining the global food supply.
+
+97
+00:05:55,699 --> 00:05:57,132
+Minutes after the takeover,
+
+98
+00:05:57,167 --> 00:05:59,601
+a paramilitary force
+took control of that branch,
+
+99
+00:05:59,636 --> 00:06:02,704
+- started moving equipment out.
+- Zephyr is wheels up in 20.
+
+100
+00:06:02,739 --> 00:06:06,174
+- The Quinjet will peel off mid-flight.
+- We're splitting up?
+
+101
+00:06:06,209 --> 00:06:08,940
+Lincoln and Daisy have
+a stop to make in the Badlands.
+
+102
+00:06:10,113 --> 00:06:12,881
+There, uh ... There was this
+Inhuman in Afterlife.
+
+103
+00:06:12,916 --> 00:06:15,984
+He might have answers about
+whatever is possessing Ward.
+
+104
+00:06:16,019 --> 00:06:18,687
+It's a long story.
+I'll explain on the way.
+
+105
+00:06:18,722 --> 00:06:20,155
+<i>We're in the dark,</i>
+
+106
+00:06:20,190 --> 00:06:22,390
+but right now,
+Ward and this thing ...
+
+107
+00:06:22,459 --> 00:06:25,894
+they're not afraid to take what
+they want or kill who they want.
+
+108
+00:06:25,929 --> 00:06:30,065
+- So what's our advantage?
+- They're not afraid.
+
+109
+00:06:32,763 --> 00:06:36,264
+Dad, what's going on?
+
+110
+00:06:37,567 --> 00:06:40,268
+I've seen something.
+
+111
+00:06:40,303 --> 00:06:42,137
+There was an Inhuman,
+
+112
+00:06:42,172 --> 00:06:46,007
+and when I touched him,
+I saw a vision of the future.
+
+113
+00:06:48,044 --> 00:06:51,345
+Really?
+What did you see?
+
+114
+00:06:53,016 --> 00:06:55,650
+My death.
+
+115
+00:06:56,953 --> 00:06:59,554
+<i>Feel so much pain.</i>
+
+116
+00:06:59,589 --> 00:07:03,024
+<i>I was being torn apart from the inside.</i>
+
+117
+00:07:03,059 --> 00:07:05,293
+You have to tell our guest.
+
+118
+00:07:05,328 --> 00:07:08,563
+- He can help save you.
+- No, honey, no.
+
+119
+00:07:10,000 --> 00:07:15,470
+I felt every cell in my body
+was being destroyed.
+
+120
+00:07:15,505 --> 00:07:18,039
+My killer...
+
+121
+00:07:18,074 --> 00:07:20,441
+it was him.
+
+122
+00:07:30,381 --> 00:07:32,481
+<i>Why are we here? </i>
+
+123
+00:07:32,516 --> 00:07:34,483
+Our dad's body is barely cold.
+
+124
+00:07:34,518 --> 00:07:38,687
+I felt it was vital we spoke
+before you upcoming stone ceremony.
+
+125
+00:07:39,723 --> 00:07:43,192
+- Your first, yes?
+- There better be a point to this.
+
+126
+00:07:45,429 --> 00:07:48,730
+You boys are of age now.
+
+127
+00:07:48,766 --> 00:07:54,202
+It's time you choose
+a path forward in Hydra.
+
+128
+00:07:54,238 --> 00:07:57,606
+And with your father gone,
+I believe you should choose mine.
+
+129
+00:07:57,641 --> 00:08:00,742
+- And why would we do that, old man?
+- Gideon, don't.
+
+130
+00:08:00,778 --> 00:08:03,078
+I'm a man of science, not religion.
+
+131
+00:08:03,113 --> 00:08:06,114
+Your family's ancient traditions
+are nonsense.
+
+132
+00:08:06,150 --> 00:08:08,917
+You don't know anything
+about us or our beliefs.
+
+133
+00:08:09,202 --> 00:08:13,138
+No? A ceremony where grown
+men draw stones from a bag
+
+134
+00:08:13,206 --> 00:08:15,840
+and one unlucky participant
+draws a white stone
+
+135
+00:08:15,876 --> 00:08:17,976
+and is sacrificed to a liquid rock.
+
+136
+00:08:18,011 --> 00:08:20,879
+To be chosen as the Traveler
+is a great honor.
+
+137
+00:08:20,914 --> 00:08:23,581
+- An archaic blood sacrifice ...
+- You're a coward.
+
+138
+00:08:23,617 --> 00:08:27,485
+- He was 10 times the man you are.
+- Make no mistake.
+
+139
+00:08:27,521 --> 00:08:30,422
+Your rituals are foolish.
+
+140
+00:08:30,457 --> 00:08:34,025
+But your father ...
+he was no fool.
+
+141
+00:08:34,061 --> 00:08:35,694
+Answer me this.
+
+142
+00:08:35,729 --> 00:08:40,832
+<i>How do you suppose he survived
+all those ceremonies?</i>
+
+143
+00:08:41,117 --> 00:08:45,520
+From what I heard, he was quite
+gifted with a certain parlor trick.
+
+144
+00:08:47,657 --> 00:08:51,092
+Why leave to fate what
+you can decide for yourself?
+
+145
+00:08:51,127 --> 00:08:53,227
+Nice try.
+We're done here.
+
+146
+00:08:53,263 --> 00:08:56,197
+<i>There's a book
+in your father's study ...</i>
+
+147
+00:08:56,482 --> 00:08:58,816
+"Paradise Lost."
+Take a look.
+
+148
+00:08:58,852 --> 00:09:02,019
+I believe you'll find it
+most illuminating.
+
+149
+00:09:02,055 --> 00:09:04,255
+Let's go.
+
+150
+00:09:05,859 --> 00:09:08,192
+<i>Nathaniel, let's go.</i>
+
+151
+00:09:10,530 --> 00:09:13,931
+<i>Dad.
+Dad, are you listening to me?</i>
+
+152
+00:09:15,768 --> 00:09:18,469
+He's not going to hurt you.
+
+153
+00:09:18,804 --> 00:09:20,070
+I felt it.
+
+154
+00:09:20,106 --> 00:09:23,407
+I think he's gonna do it tonight
+in front of the others.
+
+155
+00:09:23,442 --> 00:09:25,176
+You brought him back.
+
+156
+00:09:25,211 --> 00:09:28,312
+You more than anyone are the
+reason why he's even here at all.
+
+157
+00:09:28,347 --> 00:09:32,249
+Look, I know,
+and I'm as shocked as you are.
+
+158
+00:09:32,285 --> 00:09:34,752
+But he sent Giyera away,
+
+159
+00:09:34,787 --> 00:09:40,291
+and now he's gathering
+the inner circle behind my back.
+
+160
+00:09:40,326 --> 00:09:42,259
+He must have a good reason.
+
+161
+00:09:42,545 --> 00:09:44,945
+Oh, he thinks
+he no longer needs me.
+
+162
+00:09:44,980 --> 00:09:47,448
+And it makes sense for him to kill me
+
+163
+00:09:47,483 --> 00:09:49,716
+as a show of power to the others.
+
+164
+00:09:49,752 --> 00:09:52,553
+Dad, you've always been
+a faithful follower.
+
+165
+00:09:52,588 --> 00:09:56,156
+<i>Why would he ever hurt you?</i>
+
+166
+00:09:56,192 --> 00:09:58,625
+When Mom died, I wouldn't
+get out of bed for a week.
+
+167
+00:09:58,661 --> 00:09:59,893
+Remember?
+
+168
+00:09:59,929 --> 00:10:03,697
+- And you told me to man up.
+- Stephanie...
+
+169
+00:10:04,032 --> 00:10:05,398
+Malicks don't wait around.
+
+170
+00:10:05,434 --> 00:10:08,268
+They roll up their sleeves,
+and they get the job done.
+
+171
+00:10:11,874 --> 00:10:15,709
+Whatever this is...
+you can fix it.
+
+172
+00:10:15,744 --> 00:10:19,713
+You remind him
+how important you are.
+
+173
+00:10:24,086 --> 00:10:27,454
+I'll have a Scotch waiting
+when you're done.
+
+174
+00:10:44,872 --> 00:10:46,872
+Daisy?
+
+175
+00:10:49,376 --> 00:10:51,677
+- Where'd you go?
+- Trying to understand
+
+176
+00:10:51,712 --> 00:10:53,812
+how we've been
+searching the globe for months
+
+177
+00:10:53,848 --> 00:10:56,782
+and you never bothered to
+mention another Afterlife Inhuman.
+
+178
+00:10:56,817 --> 00:11:00,152
+Potential Inhuman.
+He was never given powers.
+
+179
+00:11:00,187 --> 00:11:03,021
+And until we saw Ward's corpse
+walking around,
+
+180
+00:11:03,057 --> 00:11:05,816
+I was pretty sure he was crazy town.
+
+181
+00:11:07,094 --> 00:11:09,962
+I wasn't trying
+to keep anything from you.
+
+182
+00:11:09,997 --> 00:11:12,998
+So don't.
+He's in South Dakota?
+
+183
+00:11:13,033 --> 00:11:14,133
+<i>Off the grid.</i>
+
+184
+00:11:14,568 --> 00:11:17,269
+His name's James.
+He's a demolitions expert.
+
+185
+00:11:17,304 --> 00:11:19,371
+<i>Australian.
+Former mercenary.</i>
+
+186
+00:11:19,406 --> 00:11:21,673
+Few weeks after I got there,
+Jiaying caught him
+
+187
+00:11:21,708 --> 00:11:24,175
+breaking into her private
+archives and banished him.
+
+188
+00:11:24,211 --> 00:11:27,579
+- What was he doing in there?
+- Stealing, mostly.
+
+189
+00:11:27,614 --> 00:11:31,116
+He made a big scene,
+ranting about the second coming
+
+190
+00:11:31,151 --> 00:11:34,452
+of some ancient Inhuman
+who could raise the dead.
+
+191
+00:11:34,988 --> 00:11:37,588
+Huh.
+Well, something tells me
+
+192
+00:11:37,624 --> 00:11:40,058
+he won't be jumping
+at the chance to help us.
+
+193
+00:11:40,093 --> 00:11:42,794
+He was pretty bitter,
+not getting powers.
+
+194
+00:11:42,829 --> 00:11:45,930
+We'll need to be careful
+and keep our eyes open.
+
+195
+00:11:51,538 --> 00:11:53,871
+<i>You're saying these
+organisms ate these people?</i>
+
+196
+00:11:53,907 --> 00:11:55,239
+<i>Well, most of them.</i>
+
+197
+00:11:55,275 --> 00:11:57,726
+- In a remarkably short space of time.
+- Will believed
+
+198
+00:11:57,727 --> 00:12:00,178
+that one of the other
+astronauts was burned alive.
+
+199
+00:12:00,613 --> 00:12:02,279
+Maybe it was actually this.
+
+200
+00:12:02,315 --> 00:12:04,849
+There was a graveyard of bones
+on that planet, right?
+
+201
+00:12:04,884 --> 00:12:07,585
+And It controls these organisms?
+
+202
+00:12:07,620 --> 00:12:10,321
+That's one theory. We do know
+that they eat living flesh.
+
+203
+00:12:10,356 --> 00:12:14,158
+What if It also uses them to
+reanimate dead flesh?
+
+204
+00:12:14,193 --> 00:12:17,928
+Sorry.
+It's just...
+
+205
+00:12:17,964 --> 00:12:22,333
+I still can't believe
+this thing is here on Earth.
+
+206
+00:12:23,836 --> 00:12:26,337
+Sir, we're nearing
+the agrochem facility,
+
+207
+00:12:26,372 --> 00:12:28,372
+and you were right to head there first.
+
+208
+00:12:28,807 --> 00:12:30,741
+Some of the boxes
+weren't carried out.
+
+209
+00:12:30,776 --> 00:12:36,413
+- They floated.
+- Giyera.
+
+210
+00:12:45,190 --> 00:12:48,258
+I always loved this place.
+
+211
+00:12:48,293 --> 00:12:51,127
+My brother and I
+used to play here as kids.
+
+212
+00:12:51,163 --> 00:12:54,364
+Gideon, your daughter impresses me.
+
+213
+00:12:54,399 --> 00:12:56,366
+She's a true believer.
+
+214
+00:12:56,401 --> 00:13:00,303
+Well...
+I tried to raise her right,
+
+215
+00:13:00,339 --> 00:13:05,475
+- same as my dad raised me.
+- She'll play a key role in this.
+
+216
+00:13:05,510 --> 00:13:08,011
+Well, I'm happy to hear it.
+
+217
+00:13:08,046 --> 00:13:09,879
+How fortunate it was for all of us
+
+218
+00:13:09,915 --> 00:13:12,282
+that I was able to find you
+and bring you home.
+
+219
+00:13:16,638 --> 00:13:21,007
+Trivial thing, daylight...
+
+220
+00:13:22,077 --> 00:13:24,711
+<i>...till you spend
+a few centuries in the dark.</i>
+
+221
+00:13:26,581 --> 00:13:29,782
+How much do you remember
+of those years,
+
+222
+00:13:29,818 --> 00:13:34,721
+of your many hosts?
+
+223
+00:13:35,790 --> 00:13:38,157
+Do their memories live on in you?
+
+224
+00:13:38,193 --> 00:13:41,094
+Why? Is there something
+you'd like to ask them?
+
+225
+00:13:48,319 --> 00:13:51,187
+It'll all be made clear tonight.
+
+226
+00:14:01,265 --> 00:14:04,500
+Giyera is Malick's right hand.
+He's a trained killer.
+
+227
+00:14:04,935 --> 00:14:06,468
+And torturer, don't forget.
+
+228
+00:14:06,503 --> 00:14:07,903
+Which is why we need to
+make sure he doesn't get away.
+
+229
+00:14:07,938 --> 00:14:08,971
+It won't be easy.
+
+230
+00:14:09,039 --> 00:14:11,239
+He can control anything
+in his line of sight.
+
+231
+00:14:11,275 --> 00:14:12,507
+<i>Non-biological objects.</i>
+
+232
+00:14:12,543 --> 00:14:14,409
+Yes, non-biological objects
+and the like,
+
+233
+00:14:14,445 --> 00:14:16,144
+but he can't make you hurt yourself.
+
+234
+00:14:16,180 --> 00:14:18,246
+Though he did turn
+poor Mr. Banks' gun on him.
+
+235
+00:14:19,249 --> 00:14:23,085
+So I built handprint locks
+into the grips.
+
+236
+00:14:23,120 --> 00:14:26,188
+The firing pin won't engage
+without the designated
+
+237
+00:14:26,189 --> 00:14:29,024
+- hand on the trigger.
+- Great.
+
+238
+00:14:29,059 --> 00:14:32,327
+So instead of shooting us,
+he'll just bludgeon us to death.
+
+239
+00:14:32,363 --> 00:14:34,896
+Before the ATCU, Giyera
+spent years in special ops.
+
+240
+00:14:34,932 --> 00:14:36,632
+He's dangerous without powers.
+
+241
+00:14:36,667 --> 00:14:40,068
+Here.
+Tell me about this room.
+
+242
+00:14:53,116 --> 00:14:55,717
+I hope you know
+how to deal with this guy,
+
+243
+00:14:55,752 --> 00:14:57,385
+because I'm thinking...
+
+244
+00:14:57,420 --> 00:15:00,088
+crazy town was
+a pretty spot-on assessment.
+
+245
+00:15:00,123 --> 00:15:03,691
+We'll be okay,
+but we shouldn't use our powers.
+
+246
+00:15:03,727 --> 00:15:06,094
+He's cranky enough as it is.
+
+247
+00:15:06,129 --> 00:15:08,863
+<i>Lincoln, you S.O.B.</i>
+
+248
+00:15:08,898 --> 00:15:11,933
+<i>Take your little boy-band
+hipster scruff and piss off.</i>
+
+249
+00:15:11,968 --> 00:15:13,434
+What a sweetheart.
+
+250
+00:15:13,470 --> 00:15:16,504
+Same as he ever was.
+Come on.
+
+251
+00:15:23,880 --> 00:15:26,447
+Fair warning, pretty boy.
+
+252
+00:15:26,483 --> 00:15:31,452
+You take one more step...
+you're gonna regret it.
+
+253
+00:15:31,488 --> 00:15:34,355
+James, we only want to talk.
+
+254
+00:15:35,625 --> 00:15:40,228
+What is that?
+
+255
+00:15:41,364 --> 00:15:43,931
+- Don't move.
+- Wha...
+
+256
+00:15:43,967 --> 00:15:48,636
+- You're standing on a land mine.
+- I did say "one more step."
+
+257
+00:15:52,105 --> 00:15:54,153
+<i>Seriously? </i>
+
+258
+00:15:54,189 --> 00:15:56,523
+What kind of lunatic puts
+land mines in their front yard?!
+
+259
+00:15:56,558 --> 00:15:59,025
+James!
+We're not here to fight.
+
+260
+00:15:59,060 --> 00:16:01,261
+Oh, that's rich, coming from you.
+
+261
+00:16:01,296 --> 00:16:03,897
+I've been waiting a long time
+for this day,
+
+262
+00:16:03,932 --> 00:16:07,634
+for Jiaying to send out one of her
+little lapdogs to come after me.
+
+263
+00:16:07,669 --> 00:16:11,738
+To be honest, I thought it'd be
+that no-eyed boot licker, Gordon.
+
+264
+00:16:11,773 --> 00:16:14,674
+Kind of shocked
+that she trusted you
+
+265
+00:16:14,709 --> 00:16:16,309
+with anything, really.
+
+266
+00:16:16,344 --> 00:16:19,412
+Wow. You really
+undersold Mr. Personality.
+
+267
+00:16:20,749 --> 00:16:26,286
+- Can you hold it down?
+- Or I'll blow off my leg.
+
+268
+00:16:26,321 --> 00:16:27,353
+Okay.
+
+269
+00:16:29,190 --> 00:16:30,557
+Ah, ah, ah.
+What are you doing?
+
+270
+00:16:33,628 --> 00:16:35,929
+Ah.
+
+271
+00:16:35,964 --> 00:16:39,432
+Whoo-hoo-hoo-hoo!
+Look at you.
+
+272
+00:16:39,467 --> 00:16:41,768
+<i>Girl power.
+Nice move.</i>
+
+273
+00:16:42,153 --> 00:16:44,053
+Well, I hope you got the message.
+
+274
+00:16:44,088 --> 00:16:45,755
+- Okay.
+- Daisy, wait.
+
+275
+00:16:47,825 --> 00:16:49,191
+<i>Whoa. Hey now.</i>
+
+276
+00:16:49,227 --> 00:16:51,093
+<i>Damn it. Damn it.</i>
+
+277
+00:16:51,129 --> 00:16:53,562
+<i>Damn it, damn it, damn it.</i>
+
+278
+00:17:07,444 --> 00:17:09,744
+I can't sleep, either.
+
+279
+00:17:09,780 --> 00:17:11,713
+I'm trying not to be nervous
+
+280
+00:17:11,748 --> 00:17:14,082
+about the ceremony tomorrow, but...
+
+281
+00:17:14,117 --> 00:17:18,520
+- I had to know.
+- What are you talking about?
+
+282
+00:17:20,057 --> 00:17:22,057
+"Paradise Lost."
+
+283
+00:17:23,360 --> 00:17:26,328
+- Whitehall was right.
+- Whitehall's a blowhard.
+
+284
+00:17:26,363 --> 00:17:27,929
+He was trying to mess with us.
+
+285
+00:17:32,802 --> 00:17:34,068
+Dad...
+
+286
+00:17:34,103 --> 00:17:37,672
+he would swap in this stone
+during the ceremonies
+
+287
+00:17:37,707 --> 00:17:39,774
+<i>and feel for the notch</i>
+
+288
+00:17:39,809 --> 00:17:41,809
+<i>to make sure
+he never drew it from the bag.</i>
+
+289
+00:17:41,845 --> 00:17:44,545
+- He would never do that.
+- But he did!
+
+290
+00:17:44,581 --> 00:17:47,782
+It's all right here, Gideon.
+
+291
+00:17:47,817 --> 00:17:51,519
+Dad was afraid to be the Traveler.
+
+292
+00:17:53,323 --> 00:17:57,692
+He was a coward...
+and a cheater.
+
+293
+00:17:57,727 --> 00:18:00,661
+<i>Everything he said to us was a lie.</i>
+
+294
+00:18:15,612 --> 00:18:18,913
+Maybe Dad
+wasn't who we thought he was,
+
+295
+00:18:18,948 --> 00:18:22,683
+but our family has upheld
+this faith for centuries.
+
+296
+00:18:22,719 --> 00:18:25,419
+And that is not gonna end with us.
+
+297
+00:18:25,455 --> 00:18:29,123
+- We'll be better men.
+- How?
+
+298
+00:18:34,547 --> 00:18:38,182
+We do the ceremony the right way
+and let fate decide.
+
+299
+00:18:38,217 --> 00:18:40,451
+Together to the end.
+
+300
+00:18:43,923 --> 00:18:47,324
+Together to the end.
+
+301
+00:18:57,169 --> 00:19:01,071
+Dad, you okay?
+
+302
+00:19:01,106 --> 00:19:03,206
+The others are anxious
+to know why they're here,
+
+303
+00:19:03,242 --> 00:19:05,842
+and I don't know if I can
+keep the secret much longer.
+
+304
+00:19:05,878 --> 00:19:08,044
+Once we begin,
+there's no turning back.
+
+305
+00:19:08,080 --> 00:19:10,380
+- Whatever happens...
+- If you were me,
+
+306
+00:19:10,415 --> 00:19:13,583
+I know exactly
+what you'd say right now.
+
+307
+00:19:15,120 --> 00:19:17,521
+"It's time to man up."
+
+308
+00:19:21,627 --> 00:19:24,227
+My friends, it's time to begin.
+
+309
+00:19:29,467 --> 00:19:33,035
+I know you're wondering
+why we're here.
+
+310
+00:19:34,372 --> 00:19:37,340
+It's been a long time,
+but today,
+
+311
+00:19:37,375 --> 00:19:40,810
+we're not here for a ceremony,
+but a celebration.
+
+312
+00:19:43,881 --> 00:19:45,915
+We've devoted our lives
+
+313
+00:19:45,950 --> 00:19:48,250
+to bringing the Hydra God
+back from exile,
+
+314
+00:19:48,286 --> 00:19:49,852
+and I know some in this room
+
+315
+00:19:49,887 --> 00:19:51,854
+<i>have doubted that he'd ever return.</i>
+
+316
+00:19:51,889 --> 00:19:55,091
+<i>- You doubted me. Well ...
+- They were wrong.</i>
+
+317
+00:19:57,228 --> 00:19:59,829
+My exile's over.
+
+318
+00:20:04,535 --> 00:20:07,803
+What is this?
+
+319
+00:20:07,838 --> 00:20:10,372
+- You're Grant Ward.
+- Yes, I am.
+
+320
+00:20:10,407 --> 00:20:12,707
+But this body is only a vessel,
+
+321
+00:20:12,743 --> 00:20:16,545
+one of many who gave their life
+so that I could survive.
+
+322
+00:20:16,580 --> 00:20:19,047
+<i>As promised, all of the Travelers,</i>
+
+323
+00:20:19,083 --> 00:20:21,917
+the brave men
+who sacrificed for me,
+
+324
+00:20:21,952 --> 00:20:23,585
+have finally returned.
+
+325
+00:20:23,654 --> 00:20:27,656
+Thanks to the Malick family.
+
+326
+00:20:27,691 --> 00:20:29,591
+You'll all get what you deserve.
+
+327
+00:20:31,628 --> 00:20:36,031
+And for those of you
+still having doubts...
+
+328
+00:20:36,066 --> 00:20:38,934
+...see and believe.
+
+329
+00:20:50,069 --> 00:20:53,480
+_
+
+330
+00:20:57,621 --> 00:20:59,321
+<i>The area's clear, Director.</i>
+
+331
+00:20:59,356 --> 00:21:01,156
+<i>Scanning the building for Giyera.</i>
+
+332
+00:21:01,191 --> 00:21:04,092
+Most of the lab equipment's
+been taken away. Files, too.
+
+333
+00:21:04,128 --> 00:21:06,161
+What hasn't been taken away
+has been destroyed.
+
+334
+00:21:08,198 --> 00:21:13,802
+Nope.
+Nothing sinister about that.
+
+335
+00:21:20,243 --> 00:21:22,210
+No quick moves, tough guy.
+
+336
+00:21:22,245 --> 00:21:25,446
+Hand it over, unless you want
+to wrestle for it.
+
+337
+00:21:25,482 --> 00:21:27,882
+I can see you're not afraid
+of a little scrape.
+
+338
+00:21:27,917 --> 00:21:31,185
+We only need information
+about that ancient Inhuman
+
+339
+00:21:31,221 --> 00:21:33,472
+you used to talk about
+and anything you stole before
+
+340
+00:21:33,473 --> 00:21:36,023
+- being thrown out of Af...
+- I'm sorry.
+
+341
+00:21:36,092 --> 00:21:38,626
+I just can't get over the irony
+of this whole situation.
+
+342
+00:21:38,661 --> 00:21:42,396
+Jiaying elected to give you powers?
+Oh, Lincoln.
+
+343
+00:21:42,432 --> 00:21:44,098
+Man, you're a mess.
+
+344
+00:21:44,134 --> 00:21:45,433
+You don't know
+what you're talking ...
+
+345
+00:21:45,468 --> 00:21:47,235
+Makes me wonder what
+you've been giving her, huh?
+
+346
+00:21:47,270 --> 00:21:49,670
+Something a little extra
+on the side after hours?
+
+347
+00:21:49,706 --> 00:21:51,172
+What?
+Well, the woman's crazy,
+
+348
+00:21:51,207 --> 00:21:53,040
+but she's not bad for a senior citizen.
+
+349
+00:21:53,076 --> 00:21:56,477
+We're not here on her behalf.
+We're with S.H.I.E.L.D.
+
+350
+00:21:56,513 --> 00:21:57,879
+S.H.I.E.L.D.?
+
+351
+00:21:57,914 --> 00:21:59,814
+Even I know
+the band broke up, brother.
+
+352
+00:21:59,849 --> 00:22:01,215
+Why don't you leave me out
+
+353
+00:22:01,251 --> 00:22:03,284
+of whatever little plan you
+and Jiaying ...
+
+354
+00:22:03,319 --> 00:22:06,154
+Jiaying's dead,
+and Afterlife is a pile of ashes.
+
+355
+00:22:06,989 --> 00:22:09,189
+Well... hallelujah!
+
+356
+00:22:09,224 --> 00:22:10,691
+You see?
+We're on the same side.
+
+357
+00:22:10,726 --> 00:22:12,492
+So why don't you tell us
+what you found?
+
+358
+00:22:12,528 --> 00:22:13,860
+Why?
+
+359
+00:22:13,896 --> 00:22:16,563
+I don't really do things out
+of the kindness of my own heart.
+
+360
+00:22:16,599 --> 00:22:18,498
+Haven't really understood
+that behavior, to be honest.
+
+361
+00:22:18,534 --> 00:22:21,034
+Yeah, that's why I
+brought a little incentive.
+
+362
+00:22:23,872 --> 00:22:27,240
+I know all you've ever wanted
+is to be like us,
+
+363
+00:22:27,276 --> 00:22:29,242
+<i>so I thought I'd put that offer
+on the table.</i>
+
+364
+00:22:33,115 --> 00:22:36,350
+You should've opened with that.
+
+365
+00:22:36,385 --> 00:22:39,286
+Looks like the data was uploaded
+off-site before it was wiped.
+
+366
+00:22:39,321 --> 00:22:40,320
+Work with Fitz.
+
+367
+00:22:40,356 --> 00:22:42,155
+See if you can trace
+where it was sent.
+
+368
+00:22:42,191 --> 00:22:45,692
+And gather what's left of
+these experiments for Simmons.
+
+369
+00:22:45,728 --> 00:22:47,461
+Maybe she can figure out
+
+370
+00:22:47,496 --> 00:22:50,330
+what the hell
+they were working on here.
+
+371
+00:22:51,567 --> 00:22:54,501
+<i>Sir, Giyera's coming your way.</i>
+
+372
+00:22:54,536 --> 00:22:55,502
+Copy that.
+
+373
+00:23:24,233 --> 00:23:27,501
+Not so fun when we take away
+your toys, is it?
+
+374
+00:23:47,863 --> 00:23:49,763
+So we're doing this the hard way?
+
+375
+00:24:22,865 --> 00:24:25,098
+I don't usually like
+getting my hands dirty,
+
+376
+00:24:25,134 --> 00:24:30,637
+- but for you, I'll make an exception.
+- Don't bother.
+
+377
+00:24:45,287 --> 00:24:48,354
+Giyera uploaded his data to
+a set of servers in Schoonebeek.
+
+378
+00:24:48,390 --> 00:24:52,982
+It's on the Dutch-German border.
+It's an abandoned oil field.
+
+379
+00:24:53,017 --> 00:24:54,527
+So Hydra's in the oil business now?
+
+380
+00:24:54,562 --> 00:24:57,663
+It's like they're not even trying
+to avoid the bad-guy clichés.
+
+381
+00:24:57,699 --> 00:24:59,432
+Get the coordinates to the cockpit.
+
+382
+00:25:06,107 --> 00:25:08,774
+Damn it.
+Get out of there right now!
+
+383
+00:25:08,810 --> 00:25:10,476
+Go, go, go, go, go!
+
+384
+00:25:14,415 --> 00:25:17,749
+- We'll get him to talk.
+- Maybe.
+
+385
+00:25:17,785 --> 00:25:20,720
+If not,
+let's hope Daisy and Lincoln
+
+386
+00:25:20,721 --> 00:25:22,354
+come back with something useful.
+
+387
+00:25:22,389 --> 00:25:25,057
+<i>Well, most of
+what I stole was junk...</i>
+
+388
+00:25:25,092 --> 00:25:28,999
+but this was interesting.
+
+389
+00:25:33,000 --> 00:25:37,903
+I give you the alien thingumajig
+and you give me the crystal.
+
+390
+00:25:37,938 --> 00:25:39,371
+That's Kree.
+
+391
+00:25:39,406 --> 00:25:41,473
+Looks like you're the muscles
+and the brains, huh?
+
+392
+00:25:41,508 --> 00:25:44,176
+- He's just the haircut.
+- What does it do?
+
+393
+00:25:44,211 --> 00:25:47,546
+Well, if I could figure that out, I
+would be doing that instead of this.
+
+394
+00:25:48,031 --> 00:25:50,198
+But from what I can gather,
+it was snatched up
+
+395
+00:25:50,233 --> 00:25:52,534
+by this ancient that
+you're badgering me about ...
+
+396
+00:25:52,569 --> 00:25:54,969
+after the Kree were killed
+or driven out or whatever.
+
+397
+00:25:55,005 --> 00:25:56,638
+When the Inhumans
+revolted against them.
+
+398
+00:25:56,673 --> 00:25:58,606
+That was your man
+that led the charge.
+
+399
+00:25:58,642 --> 00:26:01,242
+They called him Alveus.
+It was Latin or something.
+
+400
+00:26:01,278 --> 00:26:03,178
+One of the first Inhumans.
+
+401
+00:26:03,213 --> 00:26:05,447
+Original blend.
+Powerful.
+
+402
+00:26:05,482 --> 00:26:09,284
+Designed by the Kree to command
+the Inhuman army for them.
+
+403
+00:26:09,819 --> 00:26:11,686
+That idea really bit him
+in the ass, didn't it?
+
+404
+00:26:11,721 --> 00:26:14,121
+- Powerful how?
+- I'm not sure,
+
+405
+00:26:14,157 --> 00:26:16,424
+but the archive said the
+Inhumans started to fear him,
+
+406
+00:26:16,459 --> 00:26:20,228
+and they had to band together
+with regular humans to banish him.
+
+407
+00:26:20,263 --> 00:26:22,630
+Look, those records ... they say
+that all of us at Afterlife
+
+408
+00:26:22,665 --> 00:26:24,899
+descended from
+the first group of Inhumans.
+
+409
+00:26:24,934 --> 00:26:27,535
+That was our history. She had
+no right to keep it from us.
+
+410
+00:26:27,570 --> 00:26:29,937
+She was probably scared someone
+would try to bring him back.
+
+411
+00:26:29,973 --> 00:26:31,038
+Maybe.
+
+412
+00:26:31,674 --> 00:26:34,174
+Wait. You guys aren't trying
+to bring him back, are ya?
+
+413
+00:26:34,210 --> 00:26:35,475
+- Of course not.
+- Never.
+
+414
+00:26:35,511 --> 00:26:38,879
+Good. Well, this priceless
+artifact is yours.
+
+415
+00:26:38,914 --> 00:26:42,182
+If you want it,
+just give me the damn crystal.
+
+416
+00:26:49,875 --> 00:26:52,342
+You lying son of a bitch.
+
+417
+00:26:52,377 --> 00:26:54,311
+See, Jiaying was right
+about some things.
+
+418
+00:26:54,346 --> 00:26:58,381
+- Not everyone deserves powers.
+- And you do?
+
+419
+00:26:58,417 --> 00:27:00,784
+Now that you got electricity
+running through your veins,
+
+420
+00:27:00,819 --> 00:27:04,219
+you might actually kill someone.
+
+421
+00:27:04,756 --> 00:27:06,956
+Let's get out of here.
+
+422
+00:27:06,992 --> 00:27:08,391
+Oh, boyfriend of the year
+didn't tell you
+
+423
+00:27:08,427 --> 00:27:10,093
+how his last relationship ended.
+
+424
+00:27:10,128 --> 00:27:11,861
+He nearly murdered the poor girl.
+
+425
+00:27:11,897 --> 00:27:13,496
+But I can see by your face
+
+426
+00:27:13,532 --> 00:27:14,831
+that you're familiar
+with that side of him.
+
+427
+00:27:14,866 --> 00:27:16,032
+Daisy, come on.
+
+428
+00:27:16,068 --> 00:27:18,702
+<i>You may think
+you can change him, sweetheart,</i>
+
+429
+00:27:18,737 --> 00:27:19,803
+<i>but you're wrong.</i>
+
+430
+00:27:19,838 --> 00:27:23,073
+Men like him don't change!
+
+431
+00:27:27,546 --> 00:27:30,413
+Let me pour you that Scotch.
+
+432
+00:27:30,449 --> 00:27:35,985
+Neat, two fingers?
+
+433
+00:27:38,857 --> 00:27:43,927
+To you, for reminding me
+what it means to be a Malick.
+
+434
+00:27:43,962 --> 00:27:46,796
+I learned from the best.
+
+435
+00:27:53,705 --> 00:27:56,840
+What do you got there?
+
+436
+00:27:56,875 --> 00:28:00,243
+Our guest seems to have
+taken a liking to me.
+
+437
+00:28:00,278 --> 00:28:02,846
+Got me a gift.
+
+438
+00:28:02,881 --> 00:28:08,318
+Token of appreciation...
+for standing by his side.
+
+439
+00:28:08,353 --> 00:28:13,623
+- I told him it was my pleasure, but ...
+- Very thoughtful.
+
+440
+00:28:15,843 --> 00:28:19,812
+I know that look.
+
+441
+00:28:19,847 --> 00:28:23,849
+It's been a long day.
+I may turn in.
+
+442
+00:28:24,685 --> 00:28:27,252
+You're not still questioning him.
+
+443
+00:28:27,287 --> 00:28:30,822
+No. Not anymore.
+
+444
+00:28:32,526 --> 00:28:33,959
+Goodnight, Dad.
+
+445
+00:28:33,994 --> 00:28:35,760
+Love you.
+
+446
+00:28:35,796 --> 00:28:39,965
+Love you, too.
+
+447
+00:28:42,502 --> 00:28:46,107
+<i>See you in the morning.</i>
+
+448
+00:28:54,647 --> 00:28:57,548
+The Sturnus vulgaris,
+or European Starling,
+
+449
+00:28:57,584 --> 00:29:00,451
+one of America's scariest
+invasive species.
+
+450
+00:29:00,486 --> 00:29:03,454
+- They're just birds.
+- Birds can be scary.
+
+451
+00:29:03,489 --> 00:29:06,057
+Imagine a flock of a million
+coming to peck your eyes out
+
+452
+00:29:06,092 --> 00:29:07,725
+with their tiny, little beaks.
+
+453
+00:29:07,760 --> 00:29:09,360
+So they were studying birds and bugs?
+
+454
+00:29:09,395 --> 00:29:11,128
+And all sorts
+of other invasive species.
+
+455
+00:29:11,164 --> 00:29:13,130
+Yeah, they were
+genetically engineering plants
+
+456
+00:29:13,166 --> 00:29:14,398
+and animals to resist them.
+
+457
+00:29:14,434 --> 00:29:16,233
+This was their
+most cutting-edge division.
+
+458
+00:29:16,269 --> 00:29:19,170
+Why would It burn the evidence, then?
+
+459
+00:29:19,205 --> 00:29:21,072
+Well, either he wanted to use it
+
+460
+00:29:21,107 --> 00:29:23,975
+and was covering his tracks or...
+he was afraid of it.
+
+461
+00:29:24,510 --> 00:29:29,046
+Keep looking.
+Maybe we find a chink in his armor.
+
+462
+00:29:29,081 --> 00:29:31,014
+How close are you
+to figuring out what he is?
+
+463
+00:29:31,050 --> 00:29:32,449
+Well, I have a theory, at least.
+
+464
+00:29:32,485 --> 00:29:33,984
+These experiments have me thinking.
+
+465
+00:29:34,019 --> 00:29:35,686
+The organisms we found on the bones ...
+
+466
+00:29:35,721 --> 00:29:37,254
+I don't think he's controlling them.
+
+467
+00:29:41,627 --> 00:29:44,995
+- I think he is them.
+- He's a parasite.
+
+468
+00:29:45,030 --> 00:29:47,431
+A parasite
+that retains the memories
+
+469
+00:29:47,466 --> 00:29:49,233
+of the body he took over.
+
+470
+00:29:49,268 --> 00:29:51,568
+Sounds even worse
+when you say it like that.
+
+471
+00:30:04,483 --> 00:30:10,487
+<i>Is there something wrong, sir?</i>
+
+472
+00:30:16,095 --> 00:30:21,298
+You were there.
+You saw.
+
+473
+00:30:22,334 --> 00:30:27,638
+"We do what we have to do."
+That's your words.
+
+474
+00:30:28,173 --> 00:30:31,107
+Yeah. And that's what
+I've been telling myself.
+
+475
+00:30:31,143 --> 00:30:32,776
+And now you don't believe that
+that's true?
+
+476
+00:30:32,811 --> 00:30:35,712
+It was true for you.
+
+477
+00:30:35,747 --> 00:30:38,381
+You were left no choice
+on that planet.
+
+478
+00:30:38,417 --> 00:30:41,017
+You did the right thing,
+but I crossed the line.
+
+479
+00:30:41,053 --> 00:30:43,954
+Ward deserved to be punished,
+but no one deserves
+
+480
+00:30:43,955 --> 00:30:46,456
+- to have the life s...
+- No, he did deserve it.
+
+481
+00:30:46,491 --> 00:30:48,558
+He did deserve to have his chest
+caved in ... no question.
+
+482
+00:30:49,193 --> 00:30:51,394
+That's not the point.
+It was payback.
+
+483
+00:30:51,429 --> 00:30:53,129
+That's not what we do here.
+
+484
+00:30:53,197 --> 00:30:55,131
+Well, what was the alternative?
+
+485
+00:30:55,166 --> 00:30:57,667
+I mean, letting him live,
+letting him win?
+
+486
+00:30:57,702 --> 00:30:59,635
+Don't you see?
+
+487
+00:31:03,107 --> 00:31:06,809
+When I killed him, he did.
+
+488
+00:31:07,245 --> 00:31:09,178
+I knew it would come back to haunt me,
+
+489
+00:31:09,213 --> 00:31:13,182
+I just didn't think it would
+actually come back to haunt me.
+
+490
+00:31:13,217 --> 00:31:16,319
+You're gonna tell us
+everything you know ...
+
+491
+00:31:16,354 --> 00:31:18,754
+about Malick,
+about your plans,
+
+492
+00:31:18,790 --> 00:31:20,656
+about that thing your brought
+back through the portal.
+
+493
+00:31:20,692 --> 00:31:22,091
+I should thank you.
+
+494
+00:31:22,126 --> 00:31:25,695
+Without S.H.I.E.L.D.,
+he never would've made it home.
+
+495
+00:31:25,730 --> 00:31:29,231
+Wow. You're really drinking
+the Kool-Aid, aren't you?
+
+496
+00:31:29,267 --> 00:31:31,400
+Oh, this leader of yours
+must be a real charmer.
+
+497
+00:31:31,836 --> 00:31:32,768
+We don't have leaders.
+
+498
+00:31:32,803 --> 00:31:34,236
+We're walking towards a common goal.
+
+499
+00:31:34,271 --> 00:31:35,704
+That's what they tell you
+when you join a cult,
+
+500
+00:31:35,740 --> 00:31:37,806
+but it's actually not true.
+
+501
+00:31:37,842 --> 00:31:40,476
+Eventually, you'll get it.
+
+502
+00:31:40,511 --> 00:31:43,779
+<i>We see such great potential
+for humanity.</i>
+
+503
+00:31:43,814 --> 00:31:47,549
+Those who are worthy
+will inherit a better world.
+
+504
+00:31:47,585 --> 00:31:51,386
+And those who aren't?
+
+505
+00:31:51,422 --> 00:31:53,589
+We're nearing Dutch air space.
+
+506
+00:31:53,624 --> 00:31:57,626
+Looks like we're gonna find out
+what you and Malick are hiding
+
+507
+00:31:57,661 --> 00:31:59,628
+whether you help us or not.
+
+508
+00:32:10,441 --> 00:32:11,707
+So, you kept it.
+
+509
+00:32:12,777 --> 00:32:15,177
+After all these years.
+
+510
+00:32:21,334 --> 00:32:26,070
+- Stephanie, give us a moment.
+- Dad, what is going on?
+
+511
+00:32:26,106 --> 00:32:28,640
+- There's no reason for her to see this.
+- I invited her here.
+
+512
+00:32:28,708 --> 00:32:31,910
+She deserves to know the truth
+about her father.
+
+513
+00:32:31,945 --> 00:32:37,785
+<i>You've had this notched stone
+since that day at the pond.</i>
+
+514
+00:32:38,452 --> 00:32:43,061
+Together to the end.
+
+515
+00:32:43,223 --> 00:32:48,893
+<i>You knew you'd never be chosen.</i>
+
+516
+00:32:50,780 --> 00:32:55,316
+Tell me, Gideon...
+was this a deliberate betrayal,
+
+517
+00:32:55,384 --> 00:32:57,685
+or was it all just
+to save your own life?
+
+518
+00:32:57,720 --> 00:33:00,487
+I loved Nathaniel.
+
+519
+00:33:00,523 --> 00:33:04,058
+So it was just fate that
+it came down to the two of us.
+
+520
+00:33:19,375 --> 00:33:21,041
+Dad, what is he saying?
+
+521
+00:33:21,077 --> 00:33:26,146
+Your father is not
+the brave man he claims to be.
+
+522
+00:33:35,458 --> 00:33:37,257
+I thought we had a deal.
+
+523
+00:33:39,295 --> 00:33:42,927
+- I thought...
+- Let's go.
+
+524
+00:33:50,022 --> 00:33:54,290
+I thought we had a deal.
+
+525
+00:33:55,827 --> 00:33:57,961
+Nate?
+
+526
+00:33:57,996 --> 00:34:00,397
+What happened to
+"together to the end," brother?
+
+527
+00:34:00,432 --> 00:34:03,033
+Oh, I meant every word of that.
+
+528
+00:34:03,068 --> 00:34:07,137
+I wanted you by my side,
+but I-I didn't have a choice.
+
+529
+00:34:07,172 --> 00:34:09,339
+Is that what
+you've been telling yourself?
+
+530
+00:34:09,408 --> 00:34:12,442
+I never gave up on you, Nate.
+I carried on the tradition.
+
+531
+00:34:12,477 --> 00:34:14,611
+I gave up everything
+so that you could return.
+
+532
+00:34:14,646 --> 00:34:16,980
+You were never willing
+to give up everything.
+
+533
+00:34:17,465 --> 00:34:20,032
+So all these years...
+
+534
+00:34:20,068 --> 00:34:23,469
+you just lied to my face?
+
+535
+00:34:23,505 --> 00:34:25,538
+He was selfish.
+
+536
+00:34:25,573 --> 00:34:29,275
+He gets it from our father.
+
+537
+00:34:34,249 --> 00:34:37,016
+They were both too afraid
+to make a true sacrifice.
+
+538
+00:34:37,052 --> 00:34:39,652
+Yeah, I'll die if I have to,
+but not as a coward.
+
+539
+00:34:39,688 --> 00:34:42,255
+Stephanie, I won't let you remember me
+
+540
+00:34:42,290 --> 00:34:44,624
+the way I remember my father.
+
+541
+00:34:47,362 --> 00:34:49,829
+Do what you have to.
+
+542
+00:34:49,865 --> 00:34:51,764
+This needs to be made right.
+
+543
+00:34:54,069 --> 00:34:56,436
+But I still need a Malick
+by my side.
+
+544
+00:35:20,996 --> 00:35:23,630
+Oh, God.
+
+545
+00:35:23,665 --> 00:35:25,765
+Now you understand sacrifice.
+
+546
+00:35:31,769 --> 00:35:33,865
+He said you almost killed
+your girlfriend.
+
+547
+00:35:33,918 --> 00:35:37,565
+What the hell was he
+talking about? Who was she?
+
+548
+00:35:37,652 --> 00:35:39,639
+Why haven't you said
+anything about this before?
+
+549
+00:35:39,675 --> 00:35:41,741
+Because I never wanted you
+to see that side of me.
+
+550
+00:35:41,777 --> 00:35:43,710
+I don't really care what
+you want right now, Lincoln.
+
+551
+00:35:43,745 --> 00:35:45,879
+You can't ... You can't just
+show me Mr. Perfect all the time
+
+552
+00:35:45,914 --> 00:35:47,447
+and keep all the ugly parts
+hidden away.
+
+553
+00:35:47,483 --> 00:35:49,850
+That's not how this works.
+
+554
+00:35:49,885 --> 00:35:52,652
+I need the truth,
+or whatever we are ends now.
+
+555
+00:35:59,261 --> 00:36:01,962
+Okay.
+
+556
+00:36:07,302 --> 00:36:10,788
+You know how we've, um,
+talked about how most Inhumans
+
+557
+00:36:10,789 --> 00:36:16,409
+have this feeling where
+nothing feels right, just empty?
+
+558
+00:36:16,445 --> 00:36:20,080
+Yeah, like how I spent my entire
+life searching for my parents.
+
+559
+00:36:20,115 --> 00:36:22,616
+It's a classic attempt to fill the void.
+
+560
+00:36:22,651 --> 00:36:24,918
+Well, I tried to fill it with vodka,
+
+561
+00:36:24,953 --> 00:36:30,891
+but I couldn't control it ...
+the drinking or my temper.
+
+562
+00:36:30,926 --> 00:36:36,196
+- You've told me this.
+- Not this.
+
+563
+00:36:36,231 --> 00:36:41,268
+My girlfriend thought she could
+help me to be a better person.
+
+564
+00:36:42,371 --> 00:36:44,771
+We fought about that a lot.
+
+565
+00:36:44,806 --> 00:36:49,476
+I don't even remember what we
+were arguing about that night,
+
+566
+00:36:49,511 --> 00:36:52,846
+but the more I drank,
+the angrier I got.
+
+567
+00:36:52,881 --> 00:36:57,684
+I just wanted to get away,
+so I got in the car.
+
+568
+00:36:57,719 --> 00:36:59,486
+I don't know why the
+hell she got in with me,
+
+569
+00:36:59,521 --> 00:37:02,222
+trying to talk me down.
+
+570
+00:37:02,257 --> 00:37:06,826
+We ended up wrapped
+around a telephone pole.
+
+571
+00:37:06,862 --> 00:37:12,499
+<i>- Oh, my God.
+- She was basically dead.</i>
+
+572
+00:37:12,534 --> 00:37:15,335
+But then Gordon showed up...
+
+573
+00:37:15,370 --> 00:37:18,071
+said he'd been watching me.
+
+574
+00:37:18,606 --> 00:37:23,576
+They saved her ... and me.
+Brought me to Afterlife.
+
+575
+00:37:24,061 --> 00:37:28,097
+And for the first time,
+I felt like that emptiness...
+
+576
+00:37:28,132 --> 00:37:32,024
+might be filled one day.
+
+577
+00:37:46,045 --> 00:37:48,971
+Lincoln...
+
+578
+00:37:50,087 --> 00:37:52,121
+I want you to know...
+
+579
+00:37:52,156 --> 00:37:54,723
+that I would never hurt you.
+
+580
+00:37:55,760 --> 00:37:57,726
+I know.
+
+581
+00:37:59,096 --> 00:38:01,497
+Sorry I didn't tell you sooner,
+
+582
+00:38:01,982 --> 00:38:04,549
+but I don't want any more secrets.
+
+583
+00:38:04,585 --> 00:38:07,185
+Yeah.
+
+584
+00:38:07,221 --> 00:38:14,292
+Um... then, there's something I...
+have to tell you.
+
+585
+00:38:17,264 --> 00:38:22,066
+I got another glimpse...
+into the future.
+
+586
+00:38:22,102 --> 00:38:27,238
+And...
+I don't know when...
+
+587
+00:38:27,274 --> 00:38:32,343
+but someone on our team
+is gonna die.
+
+588
+00:39:01,641 --> 00:39:04,075
+That's not good.
+
+589
+00:39:10,049 --> 00:39:14,652
+- Giyera's escaped.
+- Do not let him in here.
+
+590
+00:39:45,150 --> 00:39:46,750
+You can't stop us.
+
+591
+00:39:53,625 --> 00:39:56,326
+You're not getting this plane
+without a fight.
+
+592
+00:39:56,362 --> 00:40:03,066
+We don't need to fight anymore.
+
+593
+00:40:17,415 --> 00:40:19,551
+<i>What the hell?!
+Thrusters at maximum!</i>
+
+594
+00:40:25,723 --> 00:40:27,657
+- Pull up!
+- I c-can't!
+
+595
+00:40:42,189 --> 00:40:44,723
+Simmons?
+
+596
+00:40:50,531 --> 00:40:52,264
+Daisy, come in.
+
+597
+00:40:52,299 --> 00:40:56,768
+Giyera's taken control
+of the plane. We need ...
+
+598
+00:40:57,905 --> 00:41:02,307
+<i>May?
+May?!</i>
+
+599
+00:41:02,342 --> 00:41:03,575
+May?
+
+600
+00:41:03,610 --> 00:41:05,143
+Line's dead.
+
+601
+00:41:05,179 --> 00:41:07,279
+Everyone from our team
+is on that plane.
+
+602
+00:41:08,882 --> 00:41:12,784
+Not everyone.
+
+603
+00:41:12,819 --> 00:41:16,521
+You put together the Secret
+Warriors Initiative for a reason.
+
+604
+00:41:16,557 --> 00:41:18,623
+No, Lincoln, what ...
+what if ...
+
+605
+00:41:18,659 --> 00:41:20,358
+You can't be afraid of that vision.
+
+606
+00:41:20,394 --> 00:41:22,127
+We both know
+we got to do something.
+
+607
+00:41:28,502 --> 00:41:31,002
+Let's call them in.
+
+608
+00:41:36,143 --> 00:41:38,743
+<i>We'll return in a moment.</i>
+
+609
+00:41:43,977 --> 00:41:45,510
+Good news.
+
+610
+00:41:45,546 --> 00:41:48,647
+Giyera's captured a S.H.I.E.L.D.
+airship with several prisoners.
+
+611
+00:41:48,682 --> 00:41:50,415
+We should be on our way.
+
+612
+00:41:53,153 --> 00:41:57,155
+<i>Sacrifice is never easy,</i>
+
+613
+00:41:57,190 --> 00:42:00,992
+but we have
+balanced the scales today.
+
+614
+00:42:01,061 --> 00:42:04,195
+You have nothing else to fear.
+
+615
+00:42:10,537 --> 00:42:13,772
+Together to the end.
+
+616
+00:42:19,409 --> 00:42:22,996
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>

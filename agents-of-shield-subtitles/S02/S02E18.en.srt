@@ -1,0 +1,2990 @@
+1
+00:00:00,535 --> 00:00:02,935
+<i>Previously on
+"Marvel's Agents of S.H.I.E.L.D."... </i>
+
+2
+00:00:02,969 --> 00:00:05,504
+Baron von Strucker
+thought that Sunil Bakshi
+
+3
+00:00:05,538 --> 00:00:08,407
+was well-groomed to serve,
+so why is he not present?
+
+4
+00:00:08,441 --> 00:00:10,342
+Compliance will be rewarded.
+
+5
+00:00:10,377 --> 00:00:13,379
+Your father was good once.
+
+6
+00:00:13,413 --> 00:00:15,714
+- He's a monster.
+- Just one dinner.
+
+7
+00:00:17,050 --> 00:00:19,118
+Ethan.
+I hear you're headed away.
+
+8
+00:00:19,152 --> 00:00:21,053
+Taking some time to backpack.
+
+9
+00:00:21,087 --> 00:00:23,355
+I need you to get me
+into Fury's toolbox.
+
+10
+00:00:23,389 --> 00:00:25,858
+It's way beyond anything
+I've ever encountered.
+
+11
+00:00:25,892 --> 00:00:28,193
+<i>Without Coulson, I'm afraid
+it's just a piece of junk.</i>
+
+12
+00:00:28,228 --> 00:00:30,429
+<i>Are we having any issues
+following Agent Fitz?</i>
+
+13
+00:00:30,463 --> 00:00:31,597
+You tailed him?
+
+14
+00:00:31,631 --> 00:00:33,098
+<i>- Hunter!
+- Fitz?</i>
+
+15
+00:00:33,133 --> 00:00:35,988
+<i>Maybe you could show me how
+to shake a tail. Like, now?</i>
+
+16
+00:00:39,254 --> 00:00:43,227
+<b>2x18 - "The Frenemy of My Enemy"</b>
+
+17
+00:01:34,760 --> 00:01:36,427
+That won't end well.
+
+18
+00:01:39,164 --> 00:01:41,265
+- Ohh.
+- Get us in the air.
+
+19
+00:01:41,300 --> 00:01:42,267
+<i>Will do.</i>
+
+20
+00:01:46,672 --> 00:01:50,575
+- Mike?
+- Hey, Fitz. Good to see you again.
+
+21
+00:01:50,609 --> 00:01:52,477
+New hardware.
+Hey, how did you upgrade ...
+
+22
+00:01:52,511 --> 00:01:54,708
+- Not now, Fitz.
+- Strap in.
+
+23
+00:02:02,988 --> 00:02:04,655
+Hey, those tips for evading
+the tail were very useful.
+
+24
+00:02:04,690 --> 00:02:08,025
+- Thanks.
+- The toolbox?
+
+25
+00:02:09,027 --> 00:02:12,597
+Yeah, it's been a while
+since I've been in the field solo.
+
+26
+00:02:12,631 --> 00:02:16,701
+- Not since, um...
+- Well, looks like you held up all right.
+
+27
+00:02:16,735 --> 00:02:19,003
+Yeah. Held up quite
+well, actually. And you?
+
+28
+00:02:19,037 --> 00:02:21,539
+Fitz, we need to find Skye.
+Problem is, all we know
+
+29
+00:02:21,573 --> 00:02:23,374
+is that she was taken
+by the same powered man
+
+30
+00:02:23,408 --> 00:02:25,376
+who took Raina and Cal.
+
+31
+00:02:25,410 --> 00:02:27,678
+- Do we have any leads?
+- No, but HYDRA might.
+
+32
+00:02:27,713 --> 00:02:29,880
+HYDRA's new heads ...
+Strucker and List.
+
+33
+00:02:29,915 --> 00:02:32,550
+<i>My sources say they're
+researching powered people.</i>
+
+34
+00:02:32,584 --> 00:02:34,652
+<i>Apparently, they're even
+more obsessed than Whitehall.</i>
+
+35
+00:02:34,686 --> 00:02:36,454
+We need to know what they
+know ... get into HYDRA.
+
+36
+00:02:36,488 --> 00:02:40,157
+Desperate times, desperate measures.
+Count me in.
+
+37
+00:02:40,225 --> 00:02:42,393
+I'm relieved to hear you say that.
+
+38
+00:02:42,427 --> 00:02:45,563
+We're making a deal... with Ward.
+
+39
+00:02:49,067 --> 00:02:51,636
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>
+
+40
+00:02:51,870 --> 00:02:55,239
+<i>Ethan Johnston, 26,
+potential enhanced.</i>
+
+41
+00:02:55,273 --> 00:02:59,910
+<i>Died of cardiogenic shock
+in the 37th hour of experimentation.</i>
+
+42
+00:03:01,546 --> 00:03:04,882
+- Still no quantum signature?
+- No, Dr. List.
+
+43
+00:03:04,916 --> 00:03:09,653
+That's a waste.
+Take the cadaver to the lab.
+
+44
+00:03:09,688 --> 00:03:12,156
+Compare him to the other samples.
+
+45
+00:03:12,190 --> 00:03:15,192
+Hail HYDRA.
+
+46
+00:03:24,235 --> 00:03:27,771
+<i>I told you I'd put
+our family back together.</i>
+
+47
+00:03:27,806 --> 00:03:29,740
+Yes, you did.
+
+48
+00:03:29,774 --> 00:03:32,976
+Last night was... something ...
+
+49
+00:03:33,011 --> 00:03:35,913
+almost exactly as I imagined it.
+
+50
+00:03:35,947 --> 00:03:38,549
+Some things were different.
+
+51
+00:03:38,616 --> 00:03:42,286
+- She's still afraid of me.
+- Whose fault is that, Cal?
+
+52
+00:03:42,320 --> 00:03:43,921
+No, I know. I know.
+You're right.
+
+53
+00:03:43,955 --> 00:03:45,923
+I just ... I-I wish
+she could have known me
+
+54
+00:03:45,957 --> 00:03:48,725
+back when we were first
+married, when I was calm
+
+55
+00:03:48,760 --> 00:03:52,463
+and my ... my mind wasn't so...
+jumbled.
+
+56
+00:03:52,497 --> 00:03:55,599
+We've both changed.
+We're not the people we used to be.
+
+57
+00:03:55,633 --> 00:03:57,734
+To lament that is a waste of time.
+
+58
+00:03:57,769 --> 00:04:03,006
+You're right.
+She's here now ... with us, right?
+
+59
+00:04:03,041 --> 00:04:05,678
+That's pretty cool, right?
+
+60
+00:04:06,511 --> 00:04:11,081
+Me being here puts you in
+a tough spot ... I know.
+
+61
+00:04:11,115 --> 00:04:13,784
+I-I know.
+I see the stink-eye from everyone.
+
+62
+00:04:13,818 --> 00:04:17,154
+They know you're not like us.
+They're wondering why you're here.
+
+63
+00:04:17,188 --> 00:04:20,590
+I don't want to make
+things harder for you.
+
+64
+00:04:20,625 --> 00:04:24,761
+I'll stay here, be quiet,
+and wait for our next family dinner.
+
+65
+00:04:24,796 --> 00:04:26,663
+Hey, how about next time, we grill, huh?
+
+66
+00:04:26,698 --> 00:04:30,067
+- Whatever you like.
+- Yeah.
+
+67
+00:04:30,101 --> 00:04:32,502
+In the meantime, why don't I have Gordon
+
+68
+00:04:32,537 --> 00:04:35,639
+take you to pick up
+some of your belongings
+
+69
+00:04:35,673 --> 00:04:38,241
+- so that your time here is less...
+- Prison-like?
+
+70
+00:04:39,677 --> 00:04:42,379
+That would be
+fan-frigging-tastic.
+
+71
+00:04:42,413 --> 00:04:43,980
+I miss my tunes.
+
+72
+00:04:54,046 --> 00:04:56,448
+<i>Sorry.
+I wish I didn't have to, but... </i>
+
+73
+00:05:04,257 --> 00:05:08,526
+- Is it my go?
+- You're about a million miles away.
+
+74
+00:05:08,561 --> 00:05:12,998
+Sorry.
+I'm back at dinner.
+
+75
+00:05:13,032 --> 00:05:15,700
+Dinner with my parents
+can stress me out, too.
+
+76
+00:05:17,103 --> 00:05:22,173
+It wasn't stressful, exactly.
+I mean, I didn't want to see Cal,
+
+77
+00:05:22,208 --> 00:05:24,309
+let alone be in the same room as him.
+
+78
+00:05:24,343 --> 00:05:27,112
+I was sure he was gonna
+have some twisted surprise,
+
+79
+00:05:27,146 --> 00:05:32,217
+but he didn't.
+It was... nice.
+
+80
+00:05:32,251 --> 00:05:35,420
+That's good.
+Isn't it?
+
+81
+00:05:35,454 --> 00:05:38,723
+Did Jiaying tell you that
+she's sending Cal away?
+
+82
+00:05:38,758 --> 00:05:43,328
+- He's not coming back.
+- He doesn't exactly belong here.
+
+83
+00:05:45,097 --> 00:05:48,533
+- You think it's a bad idea.
+- It's not a good one.
+
+84
+00:05:48,567 --> 00:05:51,603
+He'll get upset, and
+someone will get hurt.
+
+85
+00:05:51,637 --> 00:05:56,241
+Talk to her.
+She's your mom.
+
+86
+00:05:56,275 --> 00:06:00,243
+Yeah.
+
+87
+00:06:02,014 --> 00:06:04,816
+It's nice having someone
+normal to talk to.
+
+88
+00:06:08,320 --> 00:06:09,387
+You hit me!
+
+89
+00:06:11,957 --> 00:06:13,725
+Finally, an actual partner.
+
+90
+00:06:22,768 --> 00:06:25,303
+Little tip ... could have
+avoided losing your footing
+
+91
+00:06:25,337 --> 00:06:27,305
+if you would have flipped into it.
+
+92
+00:06:27,339 --> 00:06:30,642
+A flip?
+Now you're just making fun of me.
+
+93
+00:06:30,676 --> 00:06:31,876
+Maybe a little.
+
+94
+00:06:31,910 --> 00:06:33,911
+It's not like I can
+bench-press a small hatchback.
+
+95
+00:06:33,946 --> 00:06:36,080
+Yeah. We all have our talents.
+
+96
+00:06:43,856 --> 00:06:45,356
+How's Simmons doing on Fury's toolbox?
+
+97
+00:06:45,391 --> 00:06:49,927
+- You ask me ... she's stalling.
+- Maybe.
+
+98
+00:06:55,801 --> 00:06:57,635
+It doesn't bother you?
+
+99
+00:07:01,507 --> 00:07:04,242
+Ohh. I'm out.
+
+100
+00:07:09,882 --> 00:07:11,249
+A lot bothers me.
+
+101
+00:07:11,283 --> 00:07:15,019
+It bothers me that we've
+been so focused on Coulson
+
+102
+00:07:15,053 --> 00:07:16,320
+and Fury's toolbox ...
+
+103
+00:07:16,355 --> 00:07:19,023
+I mean, we have a ... have a
+tail on Fitz, for god's sakes.
+
+104
+00:07:19,057 --> 00:07:21,192
+It's not like HYDRA's gone.
+
+105
+00:07:21,226 --> 00:07:25,663
+Coulson may be a lot of things,
+but he's not the enemy.
+
+106
+00:07:25,697 --> 00:07:27,965
+You sound like Hunter.
+
+107
+00:07:28,000 --> 00:07:29,367
+Well, he might have
+been right on this one.
+
+108
+00:07:29,401 --> 00:07:32,003
+Yeah, I've been wondering that myself.
+
+109
+00:07:32,037 --> 00:07:35,873
+The only way to move forward right now
+is to get the truth out.
+
+110
+00:07:35,908 --> 00:07:39,210
+Any idea how to get the
+truth out of Fury's toolbox?
+
+111
+00:07:39,244 --> 00:07:40,511
+Uh-huh.
+
+112
+00:07:40,546 --> 00:07:43,681
+It's flying in from the
+aircraft carrier as we speak.
+
+113
+00:07:43,715 --> 00:07:46,417
+They're bringing in
+some state-of-the-art,
+
+114
+00:07:46,451 --> 00:07:50,421
+- next-gen fiber laser.
+- That can cut through vibranium?
+
+115
+00:07:50,455 --> 00:07:52,923
+- If anything can.
+- Good.
+
+116
+00:07:52,958 --> 00:07:54,625
+It's time we have it
+all out in the open.
+
+117
+00:07:58,096 --> 00:08:02,166
+It's not exactly quite so simple.
+
+118
+00:08:02,200 --> 00:08:07,204
+- Simmons, what did you do?
+- I duplicated the box ...
+
+119
+00:08:07,239 --> 00:08:09,740
+switched out Fury's real box
+for a fake, and all this time,
+
+120
+00:08:09,775 --> 00:08:11,041
+I've been pretending to
+be working on it, when ...
+
+121
+00:08:11,076 --> 00:08:15,446
+- Where is the real box now?
+- Fitz has it.
+
+122
+00:08:15,480 --> 00:08:17,415
+I didn't know who else to turn to.
+
+123
+00:08:17,449 --> 00:08:20,050
+The ... you're the only
+one I can trust here anymore.
+
+124
+00:08:20,085 --> 00:08:23,053
+I'll handle it.
+
+125
+00:08:25,157 --> 00:08:27,391
+<i>Thanks for the picture ... </i>
+
+126
+00:08:27,425 --> 00:08:29,927
+<i>Really helped clear some things up.</i>
+
+127
+00:08:29,961 --> 00:08:33,964
+Wait, Mom, what men?
+When exactly did they call?
+
+128
+00:08:33,999 --> 00:08:36,767
+Okay, if they call
+again, don't say a word.
+
+129
+00:08:36,801 --> 00:08:39,069
+I've got to go ... call when I can.
+
+130
+00:08:43,908 --> 00:08:45,743
+Agent 33.
+
+131
+00:08:47,112 --> 00:08:49,213
+<i>You're looking well.</i>
+
+132
+00:09:04,462 --> 00:09:07,564
+- Hey, baby.
+- Hey, sweetie.
+
+133
+00:09:07,599 --> 00:09:11,037
+Why don't you drop by?
+Love to catch up.
+
+134
+00:09:16,900 --> 00:09:19,135
+That mask on your face ...
+
+135
+00:09:19,169 --> 00:09:23,606
+- got any more of those lying around?
+- Afraid not.
+
+136
+00:09:23,640 --> 00:09:28,077
+At least I have my winning personality.
+
+137
+00:09:30,214 --> 00:09:32,315
+They didn't hurt you, did they?
+
+138
+00:09:32,349 --> 00:09:34,684
+No, I'm okay.
+You shouldn't have come.
+
+139
+00:09:34,718 --> 00:09:36,886
+Fact that this guy hasn't
+killed me yet means they need me.
+
+140
+00:09:38,188 --> 00:09:43,022
+- Mike.
+- Ward. Turn around.
+
+141
+00:09:47,831 --> 00:09:49,231
+You know what needs to happen.
+
+142
+00:09:55,906 --> 00:09:57,006
+All of it.
+
+143
+00:10:16,449 --> 00:10:17,483
+Ward.
+
+144
+00:10:17,517 --> 00:10:21,353
+I'm flattered ...
+bringing the robot along
+
+145
+00:10:21,388 --> 00:10:22,555
+just for a sit-down with me.
+
+146
+00:10:22,589 --> 00:10:24,957
+There's no need for false modesty.
+
+147
+00:10:24,991 --> 00:10:27,126
+We both know you're that good.
+
+148
+00:10:27,160 --> 00:10:30,329
+But frankly, this isn't about you.
+
+149
+00:10:30,363 --> 00:10:34,466
+I'm after bigger fish ...
+Strucker, List.
+
+150
+00:10:34,501 --> 00:10:36,602
+Can't help you ...
+not in HYDRA anymore.
+
+151
+00:10:36,636 --> 00:10:38,003
+But you were.
+
+152
+00:10:38,038 --> 00:10:40,606
+Even then, I only knew
+them by reputation ...
+
+153
+00:10:40,640 --> 00:10:41,673
+never met either.
+
+154
+00:10:41,708 --> 00:10:43,776
+Again with the false modesty.
+
+155
+00:10:43,810 --> 00:10:47,246
+You're resourceful.
+Bet you know a guy who knows a guy.
+
+156
+00:10:47,280 --> 00:10:49,681
+You know, last time I suggested
+we work together,
+
+157
+00:10:49,716 --> 00:10:52,651
+you called me a deluded son of a bitch.
+
+158
+00:10:52,685 --> 00:10:54,420
+Things change.
+
+159
+00:10:54,454 --> 00:10:57,623
+I'm offering you a deal ... help me,
+
+160
+00:10:57,657 --> 00:11:01,126
+and I'll let you walk
+away, free and clear ...
+
+161
+00:11:01,161 --> 00:11:03,262
+no more looking over your shoulder.
+
+162
+00:11:03,296 --> 00:11:05,931
+When something's too good
+to be true, it's a lie.
+
+163
+00:11:05,965 --> 00:11:08,700
+Not lying.
+I tried the stick with you before ...
+
+164
+00:11:08,735 --> 00:11:11,803
+it didn't work so well,
+so I'm offering a carrot.
+
+165
+00:11:11,838 --> 00:11:16,541
+- I'm listening.
+- Get me inside.
+
+166
+00:11:16,576 --> 00:11:19,611
+After that, I put you
+through the Tahiti protocol,
+
+167
+00:11:19,646 --> 00:11:23,582
+- and then you're free to go.
+- Wipe my memories?
+
+168
+00:11:23,616 --> 00:11:28,387
+Well, that sounds like
+a threat, not a carrot.
+
+169
+00:11:28,421 --> 00:11:31,957
+- I like who I am.
+- A murderer and a traitor.
+
+170
+00:11:31,991 --> 00:11:35,427
+Sorry. My offer's the
+only way you leave here.
+
+171
+00:11:37,030 --> 00:11:39,231
+I'm taking a huge chance.
+
+172
+00:11:39,265 --> 00:11:42,567
+You could have run.
+You didn't.
+
+173
+00:11:42,635 --> 00:11:47,205
+You risked your freedom
+for her ... that says something,
+
+174
+00:11:47,240 --> 00:11:50,342
+says that maybe there's
+still good left in you.
+
+175
+00:11:50,376 --> 00:11:53,712
+Maybe Garrett, your family
+didn't destroy all that.
+
+176
+00:11:53,746 --> 00:11:56,248
+Tahiti will erase all the bad,
+
+177
+00:11:56,282 --> 00:12:01,052
+let you be the man you
+want to be, start over.
+
+178
+00:12:01,087 --> 00:12:02,687
+Free and clear.
+
+179
+00:12:02,722 --> 00:12:07,451
+I give you my word as
+director of SHIELD.
+
+180
+00:12:10,863 --> 00:12:13,498
+I might know a guy.
+
+181
+00:12:13,532 --> 00:12:15,233
+<i>No, no, no, no.</i>
+
+182
+00:12:15,267 --> 00:12:16,568
+No!
+
+183
+00:12:16,602 --> 00:12:19,104
+I'd just hoped the highly
+modified hydrofluoric
+
+184
+00:12:19,138 --> 00:12:20,538
+- acid might cr...
+- Stop.
+
+185
+00:12:20,573 --> 00:12:25,877
+- I told her the truth.
+- Truth about what, exactly?
+
+186
+00:12:25,911 --> 00:12:28,613
+Fitz replaced Fury's
+toolbox with a fake,
+
+187
+00:12:28,647 --> 00:12:32,417
+ran off with the real one, and
+you've been covering for him since.
+
+188
+00:12:32,451 --> 00:12:34,853
+Nobody's happy about it.
+I understand you're confused ...
+
+189
+00:12:34,887 --> 00:12:37,555
+who to trust, where
+to put your loyalties.
+
+190
+00:12:37,590 --> 00:12:40,358
+Yes, I am.
+
+191
+00:12:40,392 --> 00:12:43,728
+But we've lost Coulson,
+the box, and Fitz.
+
+192
+00:12:43,762 --> 00:12:45,430
+Eventually, I'm gonna
+have to tell Gonzales
+
+193
+00:12:45,464 --> 00:12:47,065
+and the rest of the board what happened.
+
+194
+00:12:47,099 --> 00:12:49,433
+Unless we can find Coulson another way.
+
+195
+00:12:50,402 --> 00:12:52,036
+You know Mike Peterson's hardware.
+
+196
+00:12:52,071 --> 00:12:56,140
+- You want me to try to tap into his feed?
+- Will that be a problem?
+
+197
+00:12:56,175 --> 00:12:59,110
+An opportunity to
+exonerate Coulson and Fitz?
+
+198
+00:12:59,144 --> 00:13:01,707
+No, it's not a problem.
+
+199
+00:13:06,404 --> 00:13:09,718
+I'll keep you updated.
+
+200
+00:13:17,429 --> 00:13:18,663
+<i>This is crazy.</i>
+
+201
+00:13:25,337 --> 00:13:28,072
+We want to find Skye, yes, okay?
+
+202
+00:13:28,107 --> 00:13:33,244
+- But we are making a deal with...
+- The devil.
+
+203
+00:13:33,278 --> 00:13:34,912
+I'm afraid it's in the
+job description, mate ...
+
+204
+00:13:34,947 --> 00:13:39,016
+expedient alliances with
+despicable characters.
+
+205
+00:13:40,619 --> 00:13:43,821
+- You'd work with Bobbi?
+- No, not a chance.
+
+206
+00:13:43,856 --> 00:13:47,492
+And point made.
+Look, mate, we're infiltrating HYDRA.
+
+207
+00:13:47,526 --> 00:13:49,327
+Our options are limited.
+
+208
+00:13:49,361 --> 00:13:51,762
+Ward is a psychopath, but
+for now, he's our psychopath,
+
+209
+00:13:51,797 --> 00:13:54,432
+so we use him to stay one step ahead.
+
+210
+00:13:58,821 --> 00:14:02,790
+I've searched the records ...
+no mention of precognition.
+
+211
+00:14:02,825 --> 00:14:06,794
+Raina could be the first of her kind.
+I was.
+
+212
+00:14:06,829 --> 00:14:10,765
+A gift like hers could
+change everything.
+
+213
+00:14:10,799 --> 00:14:14,535
+Imagine ... she could warn us
+of threats before they happen.
+
+214
+00:14:14,570 --> 00:14:16,938
+If that is her gift.
+
+215
+00:14:16,972 --> 00:14:19,407
+Ah, sorry.
+I didn't mean to interrupt.
+
+216
+00:14:19,441 --> 00:14:22,410
+- No, we're finished here.
+- I'll let you know how it goes.
+
+217
+00:14:25,313 --> 00:14:27,882
+Was that about Cal?
+
+218
+00:14:30,252 --> 00:14:32,787
+I want to talk to you about that.
+
+219
+00:14:32,821 --> 00:14:36,624
+Cal's dangerous, I know, but
+he's better when he's with us.
+
+220
+00:14:36,658 --> 00:14:39,427
+That may be true,
+but he can't stay here.
+
+221
+00:14:39,461 --> 00:14:42,930
+- Well, can we give him a heads-up or...
+- And risk how he gets?
+
+222
+00:14:42,965 --> 00:14:45,900
+You think you've seen him at his worst.
+You haven't.
+
+223
+00:14:45,934 --> 00:14:48,085
+That's my point.
+You know how he'll get when
+
+224
+00:14:48,086 --> 00:14:50,338
+Gordon just abandons him
+in the middle of nowhere.
+
+225
+00:14:50,372 --> 00:14:54,108
+- Not nowhere ... we're taking him home.
+- It doesn't matter.
+
+226
+00:14:54,142 --> 00:14:56,978
+He will feel abandoned,
+and people will get hurt.
+
+227
+00:14:57,012 --> 00:15:00,348
+- Those people aren't my concern.
+- Well, they're mine.
+
+228
+00:15:00,382 --> 00:15:02,149
+I'm a SHIELD. agent.
+
+229
+00:15:02,184 --> 00:15:07,788
+The longer he stays, the
+more attention he draws,
+
+230
+00:15:07,823 --> 00:15:12,359
+the more attention he demands.
+I can't make exceptions.
+
+231
+00:15:12,394 --> 00:15:16,330
+He's not one of us.
+Sometimes, as a leader,
+
+232
+00:15:16,364 --> 00:15:19,930
+I have to do things I'd rather not do.
+
+233
+00:15:42,524 --> 00:15:45,893
+- Get the package?
+- Just like they said.
+
+234
+00:15:45,927 --> 00:15:49,497
+- I still don't trust them.
+- Hell, no, but we need them to trust us.
+
+235
+00:15:49,531 --> 00:15:52,700
+Something's not right.
+Why isn't May here?
+
+236
+00:15:52,734 --> 00:15:55,703
+There's something Coulson's not saying.
+
+237
+00:15:55,737 --> 00:15:57,638
+Which is why we should
+make a run for it.
+
+238
+00:15:57,672 --> 00:15:59,673
+The idea of them wiping
+away who you are...
+
+239
+00:15:59,708 --> 00:16:04,712
+Hey, no one's gonna wipe anything.
+We have the upper hand.
+
+240
+00:16:04,746 --> 00:16:08,415
+Whatever Coulson's
+endgame is doesn't matter
+
+241
+00:16:08,450 --> 00:16:11,852
+because he is gonna help us
+get to ours.
+
+242
+00:16:15,924 --> 00:16:17,725
+What's this?
+
+243
+00:16:17,759 --> 00:16:20,394
+Thought we could put
+that on the windowsill.
+
+244
+00:16:20,462 --> 00:16:21,996
+It's beautiful.
+
+245
+00:16:22,030 --> 00:16:26,667
+It's too bad.
+I liked our house.
+
+246
+00:16:26,701 --> 00:16:30,070
+It won't be our last ... promise.
+
+247
+00:16:30,105 --> 00:16:33,340
+At the end of this, you'll be home.
+
+248
+00:16:34,943 --> 00:16:36,543
+And we'll be together.
+
+249
+00:16:40,649 --> 00:16:44,084
+<i> Break it up. Let's go.</i>
+
+250
+00:16:46,988 --> 00:16:49,389
+This just gets better and better.
+
+251
+00:16:49,424 --> 00:16:51,558
+- Huh?
+- Not to worry.
+
+252
+00:16:51,593 --> 00:16:54,561
+We are working with Director Coulson.
+
+253
+00:16:54,596 --> 00:16:58,065
+You're gonna do whatever
+he says ... understand?
+
+254
+00:16:58,099 --> 00:17:02,703
+Of course.
+I'm more than happy to comply.
+
+255
+00:17:03,918 --> 00:17:06,073
+Get him out of there.
+
+256
+00:17:11,913 --> 00:17:13,547
+Hey.
+
+257
+00:17:13,581 --> 00:17:20,320
+Um... sorry.
+Uh, I was expecting Gordo.
+
+258
+00:17:20,355 --> 00:17:23,757
+He can't like you calling him that.
+
+259
+00:17:23,791 --> 00:17:27,160
+Oh, he loves it.
+Uh, come in.
+
+260
+00:17:29,264 --> 00:17:33,166
+Uh, so, I was, uh, gonna find you today,
+
+261
+00:17:33,201 --> 00:17:39,172
+but, um, I-I didn't want to
+overdo it after last night.
+
+262
+00:17:39,207 --> 00:17:42,609
+I-I tend to overdo ... big overdoer.
+
+263
+00:17:42,643 --> 00:17:44,244
+Yeah, I noticed.
+
+264
+00:17:44,278 --> 00:17:46,580
+Oh, so I guess you heard I'm gonna
+be out of here for a little bit.
+
+265
+00:17:46,614 --> 00:17:50,951
+- Yeah, I heard.
+- Hey, you want to put in an order?
+
+266
+00:17:50,985 --> 00:17:53,420
+I'll bring you back something
+from the mainland ...
+
+267
+00:17:53,454 --> 00:17:57,657
+gossip mags, soda pop.
+Do you like funyuns?
+
+268
+00:17:57,692 --> 00:17:59,860
+I'm ...
+I'm okay, thank you.
+
+269
+00:18:01,396 --> 00:18:04,631
+So, where are you going ... China?
+
+270
+00:18:04,665 --> 00:18:07,167
+What makes you think I'd go there?
+
+271
+00:18:07,201 --> 00:18:12,606
+No.
+God, no.
+
+272
+00:18:12,640 --> 00:18:13,874
+Oh, I-I'm sorry.
+
+273
+00:18:13,908 --> 00:18:16,209
+Jiaying said that you were going home,
+
+274
+00:18:16,244 --> 00:18:19,396
+- so I just assumed that ... that ...
+- Oh, oh, of course.
+
+275
+00:18:19,397 --> 00:18:20,547
+No, that makes sense.
+
+276
+00:18:20,581 --> 00:18:24,618
+No, I was in China volunteering
+for doctors without borders.
+
+277
+00:18:24,652 --> 00:18:29,689
+- Wow.
+- Hard to picture that, right?
+
+278
+00:18:29,724 --> 00:18:31,691
+I was supposed to be there two weeks,
+
+279
+00:18:31,726 --> 00:18:35,295
+but I met your mother
+and I couldn't leave.
+
+280
+00:18:35,329 --> 00:18:36,963
+She stole my heart.
+
+281
+00:18:39,066 --> 00:18:42,902
+No, home is, um, Milwaukee.
+
+282
+00:18:42,937 --> 00:18:44,537
+That's where we were gonna bring you up.
+
+283
+00:18:44,572 --> 00:18:47,073
+I should take you there
+sometime ... I don't know ...
+
+284
+00:18:47,108 --> 00:18:50,243
+- maybe show you around the old haunts.
+- Why not tomorrow?
+
+285
+00:18:51,946 --> 00:18:56,950
+- I want to go with you.
+- Okay.
+
+286
+00:18:59,019 --> 00:19:04,357
+- Best day ever!
+- Yeah.
+
+287
+00:19:08,428 --> 00:19:10,429
+You can't just leave him
+on the side of the road
+
+288
+00:19:10,463 --> 00:19:11,630
+like an unwanted puppy.
+
+289
+00:19:11,664 --> 00:19:16,402
+It's irresponsible and cruel
+for both a puppy or Cal,
+
+290
+00:19:16,436 --> 00:19:18,303
+and Cal's not a puppy ...
+he's a pitbull,
+
+291
+00:19:18,338 --> 00:19:21,340
+- a raging pit bull who will attack if he doesn't ...
+- I don't want to hear
+
+292
+00:19:21,341 --> 00:19:24,877
+about the people
+you think you're responsible for.
+
+293
+00:19:24,911 --> 00:19:28,247
+This isn't about them.
+This is about me.
+
+294
+00:19:28,281 --> 00:19:32,751
+You asked me to be decent ...
+give Cal one dinner. I did that.
+
+295
+00:19:32,786 --> 00:19:38,490
+- And I... empathize.
+- After one night, you understand him?
+
+296
+00:19:38,525 --> 00:19:43,562
+Yes. Because I spent my
+entire life searching for you.
+
+297
+00:19:43,596 --> 00:19:47,232
+I lied and I broke
+laws just to get the ...
+
+298
+00:19:47,267 --> 00:19:50,102
+the tiniest sliver of information.
+
+299
+00:19:50,136 --> 00:19:53,071
+And I had no memories of my family.
+
+300
+00:19:53,106 --> 00:19:56,975
+Cal had memories.
+He knows what he lost.
+
+301
+00:19:57,010 --> 00:19:58,744
+Listen, I'm...
+
+302
+00:20:01,214 --> 00:20:04,030
+... I'm not asking you to let him stay.
+
+303
+00:20:05,351 --> 00:20:09,121
+Just let me go with him.
+I'll talk to him.
+
+304
+00:20:09,155 --> 00:20:12,624
+I'll soften the blow ...
+let him know I'll visit
+
+305
+00:20:12,658 --> 00:20:17,041
+and that...
+he hasn't lost us forever.
+
+306
+00:20:23,369 --> 00:20:26,438
+Bakshi reached out ...
+arranged a meeting with Dr. List.
+
+307
+00:20:26,472 --> 00:20:28,840
+And are we sure we trust
+stepford Bakshi?
+
+308
+00:20:28,875 --> 00:20:30,875
+"Trust" might be a little strong.
+
+309
+00:20:30,910 --> 00:20:35,547
+Bakshi's been instructed to act
+exactly as he would have... before.
+
+310
+00:20:35,581 --> 00:20:36,815
+Before the brainwashing.
+
+311
+00:20:36,849 --> 00:20:39,517
+Oh, well, in that
+case, I feel comforted.
+
+312
+00:20:39,552 --> 00:20:42,654
+- Any questions?
+- How much longer?
+
+313
+00:20:42,688 --> 00:20:45,341
+<i>A couple hours.</i>
+
+314
+00:20:48,694 --> 00:20:51,464
+So, Fitz...
+
+315
+00:20:52,364 --> 00:20:54,236
+... how've you been?
+
+316
+00:20:56,669 --> 00:20:58,169
+- Hey!
+- Hey, hey, hey!
+
+317
+00:20:58,204 --> 00:20:59,204
+Hey, hey, hey!
+
+318
+00:20:59,238 --> 00:21:01,139
+- Sit down, Agent Fitz.
+- Hey!
+
+319
+00:21:01,173 --> 00:21:02,640
+Bakshi, sir.
+
+320
+00:21:02,675 --> 00:21:05,477
+Bakshi ... no, he is ... he is ...
+he's the exact same as Ward.
+
+321
+00:21:05,511 --> 00:21:10,248
+So he will double-cross us the
+second that he's with HYDRA.
+
+322
+00:21:10,282 --> 00:21:13,209
+Yes, he would ...
+if he was going in alone.
+
+323
+00:21:14,820 --> 00:21:17,536
+- He's not?
+- He'll have his bodyguard with him.
+
+324
+00:21:17,571 --> 00:21:18,323
+That'd be me.
+
+325
+00:21:18,357 --> 00:21:20,692
+<i>We'll monitor the entire
+meet through Mike's eye.</i>
+
+326
+00:21:20,726 --> 00:21:23,094
+Dr. List's instructions
+were explicit ...
+
+327
+00:21:23,128 --> 00:21:24,762
+Bakshi was to come alone.
+
+328
+00:21:24,797 --> 00:21:27,565
+Luckily, Bakshi's good at
+talking his way out of things.
+
+329
+00:21:27,599 --> 00:21:29,367
+<i>Aren't you?</i>
+
+330
+00:21:29,401 --> 00:21:32,737
+I've been told it's one of my
+more useful skill sets, yes.
+
+331
+00:21:32,771 --> 00:21:37,061
+See? No problem.
+
+332
+00:21:48,620 --> 00:21:51,322
+- Any luck?
+- No.
+
+333
+00:21:54,693 --> 00:21:57,495
+They were going to find out ...
+you know that.
+
+334
+00:21:59,965 --> 00:22:01,732
+You do realize that it was my plan
+
+335
+00:22:01,767 --> 00:22:04,735
+- to switch the box ... not Fitz's?
+- We had to get out in front of it.
+
+336
+00:22:04,770 --> 00:22:06,471
+I mean, he carried the
+plan out to perfection,
+
+337
+00:22:06,505 --> 00:22:07,772
+but I handed him the schematics.
+
+338
+00:22:07,806 --> 00:22:09,974
+I don't care whose plan it was.
+
+339
+00:22:10,008 --> 00:22:12,810
+- You threw Fitz to the wolves!
+- To protect you.
+
+340
+00:22:12,845 --> 00:22:14,712
+They raided the base for that box.
+
+341
+00:22:14,746 --> 00:22:17,114
+You're lucky you're
+not in a cell right now.
+
+342
+00:22:17,149 --> 00:22:20,151
+I can't believe what I'm hearing.
+You're on their side.
+
+343
+00:22:20,185 --> 00:22:24,055
+It's not about sides ...
+it's about the truth.
+
+344
+00:22:24,089 --> 00:22:27,058
+Coulson left us with a mountain of lies,
+
+345
+00:22:27,092 --> 00:22:30,261
+and the only way to
+understand his reasoning
+
+346
+00:22:30,295 --> 00:22:31,796
+was inside that box.
+
+347
+00:22:31,830 --> 00:22:36,901
+Honestly, I don't care what's in it.
+The only thing I know
+
+348
+00:22:36,935 --> 00:22:40,041
+is that Coulson was just
+trying to protect Skye.
+
+349
+00:22:43,709 --> 00:22:46,644
+Thanks, Gordo.
+Now beat it.
+
+350
+00:22:46,678 --> 00:22:50,205
+- Cal.
+- I'll be back when you're ready.
+
+351
+00:22:50,849 --> 00:22:52,681
+We'll let you know.
+
+352
+00:22:54,886 --> 00:22:57,154
+<i>Our first father-daughter date!</i>
+
+353
+00:22:57,189 --> 00:22:59,824
+<i>Though "date" might be the wrong word.</i>
+
+354
+00:22:59,858 --> 00:23:03,561
+Is that weird?
+Is ... Is this weird?
+
+355
+00:23:03,595 --> 00:23:06,997
+Yeah. It's weird.
+It's a little weird.
+
+356
+00:23:07,032 --> 00:23:09,867
+So, did you have an
+apartment around here or... ?
+
+357
+00:23:09,901 --> 00:23:11,268
+Oh, I didn't live here ... worked here.
+
+358
+00:23:11,303 --> 00:23:16,607
+- My office is, uh, over there.
+- Oh, then where are we going?
+
+359
+00:23:16,641 --> 00:23:18,776
+I thought you said you had
+to grab some of your things.
+
+360
+00:23:18,810 --> 00:23:21,045
+No, I told you I wanted
+to show you around.
+
+361
+00:23:21,079 --> 00:23:24,215
+Thought we'd get a pastry,
+get to know each other a little?
+
+362
+00:23:24,249 --> 00:23:29,620
+- Sure. Who doesn't love pastry?
+- Right?
+
+363
+00:23:29,654 --> 00:23:32,089
+Oh, there's this great,
+little Mom-and-Pop bakery
+
+364
+00:23:32,123 --> 00:23:35,225
+just around the corner ...
+Swedish place ... Swiss ...
+
+365
+00:23:35,260 --> 00:23:38,284
+I don't know. I mix them up.
+
+366
+00:23:42,734 --> 00:23:44,301
+What's wrong?
+
+367
+00:23:44,335 --> 00:23:47,204
+You know what doesn't have
+the smell of buttery goodness
+
+368
+00:23:47,238 --> 00:23:53,256
+- wafting out of it on your way to work?
+- A currency exchange?
+
+369
+00:23:53,945 --> 00:23:56,980
+Got to be someplace to eat around here.
+
+370
+00:23:57,015 --> 00:24:00,551
+So, you had a ... you
+had a practice here?
+
+371
+00:24:00,585 --> 00:24:05,589
+- Yeah, before I met your mother.
+- She was a doctor, too?
+
+372
+00:24:05,623 --> 00:24:09,259
+Studying to be one.
+She had a natural gift for it ...
+
+373
+00:24:09,294 --> 00:24:13,430
+compassionate, beyond
+intelligent, wise ...
+
+374
+00:24:13,465 --> 00:24:15,499
+always five steps ahead of me.
+
+375
+00:24:15,533 --> 00:24:17,701
+She wanted to finish med school here.
+
+376
+00:24:17,735 --> 00:24:20,103
+Oh, and there was this
+great, little charter school
+
+377
+00:24:20,138 --> 00:24:21,371
+just around the corner.
+
+378
+00:24:21,406 --> 00:24:24,808
+- A charter school for medicine?
+- What?
+
+379
+00:24:24,842 --> 00:24:27,711
+Oh, no, not for her ... for you.
+
+380
+00:24:27,745 --> 00:24:29,713
+Oh, it was gonna be perfect.
+
+381
+00:24:29,747 --> 00:24:33,283
+I was gonna drop you off
+every morning and pick you up,
+
+382
+00:24:33,318 --> 00:24:35,853
+help you with your
+science-fair project ...
+
+383
+00:24:35,887 --> 00:24:39,056
+the volcano, because who
+doesn't love a volcano, right?
+
+384
+00:24:39,090 --> 00:24:41,692
+We'd go to the father-daughter
+dances together,
+
+385
+00:24:41,726 --> 00:24:47,965
+get ice cream.
+Ah, the life we could have had ...
+
+386
+00:24:47,999 --> 00:24:50,133
+should have had.
+
+387
+00:24:53,571 --> 00:24:57,874
+I'm sorry. Memory lane isn't
+always that fun to visit.
+
+388
+00:24:58,409 --> 00:25:03,386
+- It's okay.
+- Come on. I've got ice cream on the brain.
+
+389
+00:25:13,591 --> 00:25:15,559
+We are online.
+
+390
+00:25:15,593 --> 00:25:17,894
+<i>It's good to see you alive
+and well, Mr. Bakshi.</i>
+
+391
+00:25:17,929 --> 00:25:19,930
+<i>Dr. List, a pleasure.</i>
+
+392
+00:25:19,964 --> 00:25:22,065
+<i>You're a difficult
+man to find these days.</i>
+
+393
+00:25:22,100 --> 00:25:25,802
+<i>- Please.
+- Three men, heavily armed ... </i>
+
+394
+00:25:25,837 --> 00:25:28,934
+- bet there's more where they came from.
+- Does it matter?
+
+395
+00:25:28,969 --> 00:25:31,742
+You got a cyborg on board
+with rockets in his arm.
+
+396
+00:25:31,776 --> 00:25:35,029
+He's not a cyborg ...
+he's a SHIELD. agent...
+
+397
+00:25:35,335 --> 00:25:37,113
+with rockets in his arm.
+
+398
+00:25:37,148 --> 00:25:39,916
+<i>Our world is much more complicated now</i>
+
+399
+00:25:39,951 --> 00:25:42,519
+after the tragic death of Dr. Whitehall
+
+400
+00:25:42,553 --> 00:25:46,089
+<i>And the ensuing
+bloodbath that it caused.</i>
+
+401
+00:25:46,123 --> 00:25:48,525
+Thank you.
+
+402
+00:25:48,559 --> 00:25:52,237
+Tell me, Mr. Bakshi,
+
+403
+00:25:52,563 --> 00:25:55,465
+exactly how did you
+manage to escape unscathed?
+
+404
+00:25:55,500 --> 00:25:58,702
+<i>- What are you implying, doctor?
+- Well, most of HYDRA's leaders</i>
+
+405
+00:25:58,736 --> 00:26:00,437
+<i>were wiped out in one fell swoop,</i>
+
+406
+00:26:00,471 --> 00:26:01,972
+but not you.
+
+407
+00:26:02,006 --> 00:26:06,943
+I was just curious if you
+might know anyone involved.
+
+408
+00:26:06,978 --> 00:26:09,646
+Let's see how Bakshi
+holds up under questioning.
+
+409
+00:26:09,680 --> 00:26:12,582
+- He's held up to worse than this.
+- You think I poisoned the baroness?
+
+410
+00:26:12,617 --> 00:26:15,852
+- Killed Bloom?
+- Someone put a bullet in his head.
+
+411
+00:26:15,886 --> 00:26:18,688
+<i>I assumed it was you... </i>
+
+412
+00:26:18,723 --> 00:26:22,859
+or Strucker.
+You had the most to gain,
+
+413
+00:26:22,893 --> 00:26:25,662
+and look ...
+here you sit, alive and well,
+
+414
+00:26:25,696 --> 00:26:27,530
+with more money and manpower than ever.
+
+415
+00:26:27,565 --> 00:26:29,966
+See? Told you he was good.
+
+416
+00:26:30,000 --> 00:26:34,137
+<i>The truth is, I didn't escape unscathed.</i>
+
+417
+00:26:34,171 --> 00:26:38,508
+I was captured by the U.S. government.
+Mr. Peterson helped me escape.
+
+418
+00:26:38,542 --> 00:26:41,144
+You do recognize him, don't you?
+Well, you should.
+
+419
+00:26:41,178 --> 00:26:43,112
+HYDRA invested quite a bit of funds
+
+420
+00:26:43,147 --> 00:26:46,015
+turning Mr. Peterson into the
+perfect killing machine ...
+
+421
+00:26:46,050 --> 00:26:47,917
+money well-spent, I might add.
+
+422
+00:26:47,952 --> 00:26:50,086
+- What's he doing?
+- He's gaining List's trust.
+
+423
+00:26:50,121 --> 00:26:52,822
+<i>I know Strucker
+has been experimenting</i>
+
+424
+00:26:52,857 --> 00:26:54,190
+<i>on powered individuals.</i>
+
+425
+00:26:54,225 --> 00:26:57,160
+I believe that with
+a compliance upgrade,
+
+426
+00:26:57,194 --> 00:27:00,864
+Mr. Peterson would prove
+quite useful to him.
+
+427
+00:27:00,898 --> 00:27:02,165
+You're offering him...
+
+428
+00:27:03,267 --> 00:27:07,003
+- ... to me?
+- Consider it a sign of good faith.
+
+429
+00:27:07,037 --> 00:27:08,738
+This wasn't the plan.
+What are you doing?
+
+430
+00:27:08,772 --> 00:27:13,220
+- Getting us to Strucker.
+- Bastard sold us out!
+
+431
+00:27:18,191 --> 00:27:19,641
+- Put the gun down now ... now!
+- It was the only way.
+
+432
+00:27:19,676 --> 00:27:21,674
+- I'm not gonna warn you again.
+- Will you just listen to me?!
+
+433
+00:27:21,708 --> 00:27:23,509
+- Do you want to get to Strucker or not?
+- Fitz, are you all right?
+
+434
+00:27:23,543 --> 00:27:26,012
+- Yeah, I'm delightful.
+- Strucker wants powered people.
+
+435
+00:27:26,013 --> 00:27:27,079
+Bakshi alone doesn't get you to him.
+
+436
+00:27:27,114 --> 00:27:29,718
+Deathlok does, and he can take
+care of himself ... trust me.
+
+437
+00:27:29,753 --> 00:27:31,217
+"Trust me"? I ought to
+shoot you just for saying that.
+
+438
+00:27:31,251 --> 00:27:33,119
+- Um, sir.
+- What if this goes South?
+
+439
+00:27:33,153 --> 00:27:34,787
+<i>Would you have been
+willing to sacrifice Mike?</i>
+
+440
+00:27:34,821 --> 00:27:35,955
+<i>That wasn't your call to make.</i>
+
+441
+00:27:35,989 --> 00:27:38,757
+- Sir, Deathlok is, um...
+- Is that Deathlok's targeting system?
+
+442
+00:27:38,792 --> 00:27:40,459
+<i>Yes, he's gonna ...
+he's ... well, he ... </i>
+
+443
+00:27:40,494 --> 00:27:43,028
+- he's about to kill everyone.
+- Not a bad idea, actually.
+
+444
+00:27:43,063 --> 00:27:45,331
+No, we need them alive.
+Fitz, tell Mike to stand down.
+
+445
+00:27:45,365 --> 00:27:48,267
+- Yeah, no, that's not gonna happen.
+- Let him go, 33.
+
+446
+00:27:48,301 --> 00:27:50,727
+My name is Kara, and I
+don't work for you anymore.
+
+447
+00:27:50,762 --> 00:27:53,172
+Weapons systems are hot.
+
+448
+00:27:57,877 --> 00:28:00,479
+On the count of three, we
+all put our weapons down.
+
+449
+00:28:00,513 --> 00:28:01,513
+Three!
+
+450
+00:28:13,193 --> 00:28:14,626
+You pull anything like that again,
+
+451
+00:28:14,661 --> 00:28:18,120
+I'll throw your ass off
+this quinjet at 20,000 feet.
+
+452
+00:28:18,155 --> 00:28:20,866
+<i>Doctor, there's been another incident.</i>
+
+453
+00:28:21,300 --> 00:28:22,867
+Excuse me.
+
+454
+00:28:25,705 --> 00:28:28,607
+We're close.
+Put us in the air.
+
+455
+00:28:28,641 --> 00:28:32,444
+And then... we'll see quite how loyal
+
+456
+00:28:32,478 --> 00:28:36,014
+you and your enhanced friend really are.
+
+457
+00:28:36,049 --> 00:28:38,884
+- They're taking off.
+- If Strucker's overseas,
+
+458
+00:28:38,918 --> 00:28:41,386
+I'd say that's probably
+where they're going.
+
+459
+00:28:41,421 --> 00:28:43,955
+Then we tail them.
+
+460
+00:28:44,340 --> 00:28:46,107
+Bookstores ... dead.
+
+461
+00:28:46,142 --> 00:28:48,343
+Video stores ... dead.
+
+462
+00:28:48,377 --> 00:28:51,880
+Old-fashioned ice-cream
+shops ... dead.
+
+463
+00:28:51,914 --> 00:28:54,883
+The internet killed everything.
+
+464
+00:28:54,917 --> 00:28:57,052
+I'm not sure the
+internet killed ice cream,
+
+465
+00:28:57,086 --> 00:29:01,389
+but, uh, how about we get a 40
+ounce of malt liquor instead?
+
+466
+00:29:02,992 --> 00:29:06,561
+- I'm kidding, sort of.
+- A-ha!
+
+467
+00:29:06,595 --> 00:29:10,544
+I learned something about
+you ... you're funny.
+
+468
+00:29:11,333 --> 00:29:14,002
+That's good.
+
+469
+00:29:14,036 --> 00:29:15,804
+- Oh.
+- Hey.
+
+470
+00:29:15,838 --> 00:29:19,207
+Hey, where are your manners?
+Apologize to my daughter.
+
+471
+00:29:19,241 --> 00:29:22,477
+Hey. Hey. Calm down, okay?
+I bumped him.
+
+472
+00:29:22,511 --> 00:29:23,611
+Sorry. That was ... that was my bad.
+
+473
+00:29:23,679 --> 00:29:26,181
+Yeah.
+It's all cool here.
+
+474
+00:29:26,215 --> 00:29:29,284
+You know what?
+I bet they have ice cream.
+
+475
+00:29:29,318 --> 00:29:32,294
+I'll go see.
+
+476
+00:29:40,062 --> 00:29:41,930
+- Hello?
+- May, it's Skye.
+
+477
+00:29:41,964 --> 00:29:45,600
+- I need to talk to Coulson.
+- Skye, where are you?
+
+478
+00:29:45,634 --> 00:29:47,660
+- Are you all right?
+- Yeah, I'm okay, but I don't have much time.
+
+479
+00:29:47,661 --> 00:29:48,336
+Where's Coulson?
+
+480
+00:29:48,370 --> 00:29:52,173
+He's out, looking for you.
+Where have you been?
+
+481
+00:29:52,207 --> 00:29:53,808
+<i>I'm with Cal, but I won't be for long.</i>
+
+482
+00:29:53,842 --> 00:29:55,643
+<i>And when I leave him,
+he's gonna be pissed.</i>
+
+483
+00:29:55,678 --> 00:29:57,712
+Okay? Dangerous.
+SHIELD. needs to come get him
+
+484
+00:29:57,746 --> 00:30:00,114
+- and make sure he doesn't hurt anyone.
+- Skye, slow down.
+
+485
+00:30:00,149 --> 00:30:02,683
+<i>Okay, look, there's no time to explain.
+Please, it's just too complicated.</i>
+
+486
+00:30:02,718 --> 00:30:03,951
+Just don't hurt him.
+
+487
+00:30:07,689 --> 00:30:10,391
+Skye, where are you?
+Skye?!
+
+488
+00:30:10,425 --> 00:30:13,861
+<i>- I got Neapolitan and vanilla.
+- Uh, you pick.</i>
+
+489
+00:30:13,896 --> 00:30:16,030
+She left the line open for us.
+We'll have the location in a minute.
+
+490
+00:30:16,064 --> 00:30:19,567
+- She doesn't sound like a hostage.
+- More like she's playing along.
+
+491
+00:30:19,601 --> 00:30:21,502
+Mack and I can take
+a team ... go get them.
+
+492
+00:30:21,537 --> 00:30:23,304
+Do it.
+
+493
+00:30:26,909 --> 00:30:30,244
+You're bored. Am I boring you?
+
+494
+00:30:30,279 --> 00:30:32,914
+No.
+You are a lot of ... things,
+
+495
+00:30:32,948 --> 00:30:35,386
+but boring is not one of them.
+
+496
+00:30:38,220 --> 00:30:41,522
+Tell you what ... let's head
+over to my old office, okay?
+
+497
+00:30:41,557 --> 00:30:44,840
+There's something there I want to
+show you ... something really special.
+
+498
+00:30:51,466 --> 00:30:55,202
+- Any word from Lincoln?
+- Nothing yet.
+
+499
+00:30:55,237 --> 00:30:58,372
+They've been gone a while.
+I regret letting her go,
+
+500
+00:30:58,407 --> 00:31:00,508
+but at least Lincoln's
+there to protect her.
+
+501
+00:31:00,542 --> 00:31:04,378
+Actually, there is something that
+needs your attention right now.
+
+502
+00:31:04,412 --> 00:31:06,547
+- It's Ethan.
+- Ethan?
+
+503
+00:31:06,581 --> 00:31:08,215
+I thought you dropped
+him off on a camping trip.
+
+504
+00:31:08,250 --> 00:31:11,318
+I did, but when I went to
+bring him back, he was gone.
+
+505
+00:31:11,353 --> 00:31:13,053
+I can't find him anywhere.
+
+506
+00:31:13,088 --> 00:31:17,925
+- Are you saying he's missing... or worse?
+- I'm not sure.
+
+507
+00:31:17,959 --> 00:31:22,396
+But... even if they knew... who he was,
+
+508
+00:31:22,430 --> 00:31:28,269
+that he was one of us ...
+how can they get ahold of him?
+
+509
+00:31:28,303 --> 00:31:34,074
+Right now I'm not concerned with how
+as much as who.
+
+510
+00:31:35,176 --> 00:31:38,479
+We're landing?
+Already?
+
+511
+00:31:38,513 --> 00:31:40,748
+I thought Strucker
+was in Eastern Europe.
+
+512
+00:31:40,782 --> 00:31:41,882
+He is.
+
+513
+00:31:42,984 --> 00:31:46,420
+But first, we're making a stop.
+
+514
+00:31:47,856 --> 00:31:51,925
+Have you heard of quantum
+entanglement, Mr. Bakshi?
+
+515
+00:31:51,960 --> 00:31:53,460
+<i>No, I'm afraid not.</i>
+
+516
+00:31:53,495 --> 00:31:55,596
+<i>Well, we at HYDRA, for the last
+several months, actually... </i>
+
+517
+00:31:55,630 --> 00:31:58,866
+Quantum entanglement?
+Sounds like a method of torture.
+
+518
+00:31:58,900 --> 00:32:02,336
+<i>... we have found incidents
+of photon intensity so great</i>
+
+519
+00:32:02,370 --> 00:32:05,706
+that particles can exist
+simultaneously in two spaces
+
+520
+00:32:05,740 --> 00:32:07,841
+over great distances.
+
+521
+00:32:07,876 --> 00:32:10,944
+Never liked science or big words.
+
+522
+00:32:10,979 --> 00:32:13,380
+But for something to be in
+two places concurrently ...
+
+523
+00:32:13,415 --> 00:32:17,851
+No, no, no. This is a
+quantum entanglement bridge.
+
+524
+00:32:17,886 --> 00:32:20,587
+<i>We think it was created
+by a powered person,</i>
+
+525
+00:32:20,622 --> 00:32:22,356
+one we intend to capture.
+
+526
+00:32:22,390 --> 00:32:24,458
+The teleporter ...
+they're tracking the teleporter,
+
+527
+00:32:24,492 --> 00:32:27,801
+the one that, um, took Cal in
+Wisconsin and ... and Raina.
+
+528
+00:32:27,836 --> 00:32:30,050
+- And Skye.
+- This is about Skye.
+
+529
+00:32:30,085 --> 00:32:32,652
+Why would HYDRA want her?
+
+530
+00:32:33,701 --> 00:32:35,736
+Don't know.
+
+531
+00:32:37,338 --> 00:32:40,574
+Please, uh, excuse the mess...
+
+532
+00:32:40,608 --> 00:32:44,077
+and the, uh, the roaches.
+
+533
+00:32:49,250 --> 00:32:53,553
+- Johnson ... is that your last name?
+- Was. Pretty ordinary, huh?
+
+534
+00:32:54,956 --> 00:32:58,091
+I changed it to something more
+sinister when I went on the run.
+
+535
+00:33:01,863 --> 00:33:06,667
+Daisy Johnson.
+Huh.
+
+536
+00:33:20,782 --> 00:33:25,819
+- I, um, I had one of these.
+- Coincidence?
+
+537
+00:33:25,853 --> 00:33:27,988
+I think not.
+
+538
+00:33:28,022 --> 00:33:33,393
+Genetics.
+Keep it if you like.
+
+539
+00:33:36,697 --> 00:33:42,369
+- How is all this stuff still here?
+- I own the building.
+
+540
+00:33:42,403 --> 00:33:44,237
+You own the building?
+
+541
+00:33:44,272 --> 00:33:47,674
+Mm-hmm, every wall, every
+bulb, every cockroach.
+
+542
+00:33:49,577 --> 00:33:52,245
+I wasn't rich, but you would
+have grown up quite comfortable.
+
+543
+00:33:52,280 --> 00:33:57,617
+Had to shutter everything down
+after, uh ... well, you know.
+
+544
+00:33:58,052 --> 00:34:01,521
+<i>Only been back a few
+times over the years.</i>
+
+545
+00:34:03,658 --> 00:34:05,358
+So, this is like your stash pad,
+
+546
+00:34:05,426 --> 00:34:07,294
+where you keep all of your old stuff?
+
+547
+00:34:07,328 --> 00:34:09,563
+Oh, I like that ... "stash pad."
+
+548
+00:34:09,597 --> 00:34:12,596
+Makes it sound better
+than a crappy office.
+
+549
+00:34:16,645 --> 00:34:18,591
+<i>Okay.</i>
+
+550
+00:34:19,307 --> 00:34:23,777
+My grandfather's field kit from WWII.
+
+551
+00:34:24,111 --> 00:34:29,215
+I used this to put your
+mother back together again.
+
+552
+00:34:33,120 --> 00:34:37,157
+Truth is, her gift was the real healer.
+
+553
+00:34:37,191 --> 00:34:41,094
+She's a walking miracle, your mother.
+
+554
+00:34:41,128 --> 00:34:44,764
+The way she suffered and
+endured and fought through it...
+
+555
+00:34:45,866 --> 00:34:49,402
+- You still love her.
+- How could I not?
+
+556
+00:34:51,272 --> 00:34:53,740
+I mean, I know she resented me
+for a time after we lost you,
+
+557
+00:34:53,774 --> 00:34:56,810
+but I think now that we're
+back together, that we can ...
+
+558
+00:34:56,844 --> 00:35:00,480
+- Please, stop.
+- What? What? What'd I say?
+
+559
+00:35:00,514 --> 00:35:02,782
+We're not all back together.
+
+560
+00:35:02,817 --> 00:35:07,153
+<i>You can't hang on to the past like this.
+You need to move on.</i>
+
+561
+00:35:07,188 --> 00:35:09,422
+We all do.
+
+562
+00:35:09,456 --> 00:35:14,127
+Jiaying ... she's responsible
+for all those people, and I ...
+
+563
+00:35:14,161 --> 00:35:18,264
+I-I'm an adult now.
+
+564
+00:35:18,299 --> 00:35:20,700
+And as much as you want
+to turn back the clock
+
+565
+00:35:20,734 --> 00:35:25,672
+to the time of science fairs
+and father-daughter dances...
+
+566
+00:35:25,706 --> 00:35:33,084
+They're gone, yeah.
+I know. I know.
+
+567
+00:35:34,715 --> 00:35:37,483
+But, look, it doesn't mean
+that we can't see each other.
+
+568
+00:35:37,518 --> 00:35:41,888
+- I could visit.
+- Visit? Where are you going?
+
+569
+00:35:54,401 --> 00:35:57,796
+Who's there?
+Come out where I can see you.
+
+570
+00:35:57,938 --> 00:36:00,039
+Relax.
+
+571
+00:36:00,541 --> 00:36:04,577
+- It's just me.
+- Lincoln. What are you doing here?
+
+572
+00:36:04,611 --> 00:36:07,647
+Jiaying sent me to make
+sure everything was cool.
+
+573
+00:36:07,681 --> 00:36:10,280
+Why wouldn't everything be cool?
+
+574
+00:36:10,617 --> 00:36:13,251
+What's going on here?
+
+575
+00:36:13,754 --> 00:36:18,357
+Wait a minute.
+Y-You think Daisy isn't safe with me?
+
+576
+00:36:18,392 --> 00:36:21,127
+- I didn't say that. Just calm down.
+- Don't patronize me.
+
+577
+00:36:21,161 --> 00:36:23,062
+Who the hell do you think
+you are? I'm her father!
+
+578
+00:36:23,096 --> 00:36:24,564
+- Fan out.
+- Alpha team...
+
+579
+00:36:24,598 --> 00:36:27,199
+If the teleporter is here,
+we want him alive.
+
+580
+00:36:27,234 --> 00:36:28,834
+<i>10-4. Hail HYDRA.</i>
+
+581
+00:36:28,869 --> 00:36:32,038
+- Cal, let me explain. I...
+- No.
+
+582
+00:36:32,072 --> 00:36:36,442
+What an idiot I've been, huh?
+I see what's happening.
+
+583
+00:36:36,476 --> 00:36:40,112
+You were gonna dump me
+here like yesterday's trash.
+
+584
+00:36:40,147 --> 00:36:42,248
+You don't want to spend time with me.
+
+585
+00:36:42,282 --> 00:36:44,717
+This isn't daddy's day out.
+
+586
+00:36:44,751 --> 00:36:47,353
+- This is goodbye.
+- It's not forever.
+
+587
+00:36:47,387 --> 00:36:49,021
+- It ... it ...
+- Skye, don't.
+
+588
+00:36:49,055 --> 00:36:52,391
+- Her name is Daisy!
+- Cal!
+
+589
+00:36:57,063 --> 00:37:01,173
+Well, what are you waiting for?
+
+590
+00:37:06,539 --> 00:37:11,774
+After everything I did for Jiaying,
+for our family ...
+
+591
+00:37:11,808 --> 00:37:16,478
+years of searching,
+the pain, and the rejection!
+
+592
+00:37:16,513 --> 00:37:20,071
+- Cal, I'm warning you.
+- Oh, you're warning me?
+
+593
+00:37:20,152 --> 00:37:21,884
+Watch out!
+
+594
+00:37:25,355 --> 00:37:28,691
+- What's SHIELD. doing here?
+- It's not SHIELD. ... it's HYDRA.
+
+595
+00:37:36,399 --> 00:37:40,669
+Get her out of here.
+I'll take care of this.
+
+596
+00:37:40,704 --> 00:37:42,438
+<i>Hey, hey, fellas, huh?</i>
+
+597
+00:37:42,472 --> 00:37:44,740
+- I can handle myself.
+- No, don't use your powers.
+
+598
+00:37:44,774 --> 00:37:46,408
+You could bring the whole building down.
+
+599
+00:37:46,443 --> 00:37:49,545
+- I'll help hold them off.
+- Let's not lose our heads, okay?
+
+600
+00:37:54,083 --> 00:37:56,986
+Just go, please.
+
+601
+00:38:04,827 --> 00:38:07,396
+Sir, Skye ... Skye's here!
+
+602
+00:38:07,430 --> 00:38:09,398
+- Where?
+- 10th floor.
+
+603
+00:38:09,432 --> 00:38:12,501
+- The Skye who shot you three times?
+- Four.
+
+604
+00:38:12,535 --> 00:38:14,036
+Don't even think about it.
+
+605
+00:38:14,070 --> 00:38:15,971
+You keep HYDRA off us.
+I'll find Skye.
+
+606
+00:38:18,374 --> 00:38:19,474
+Hey.
+
+607
+00:38:30,953 --> 00:38:33,021
+What are you made of?
+
+608
+00:38:33,056 --> 00:38:36,391
+Whoever you are, you
+don't want to do this.
+
+609
+00:38:36,426 --> 00:38:39,227
+- I'm a friend of Skye's.
+- Sure. And I'm the Hulk.
+
+610
+00:38:40,396 --> 00:38:42,397
+Sir, Deathlok's down.
+I've lost his feed.
+
+611
+00:38:45,201 --> 00:38:48,837
+Uh. Uh, sir, I think somebody's
+trying to hack into it.
+
+612
+00:38:59,315 --> 00:39:02,651
+- We need to split up!
+- We'll cover you. Go find Skye!
+
+613
+00:39:07,590 --> 00:39:09,691
+Where the hell is your boyfriend going?
+
+614
+00:39:09,725 --> 00:39:12,129
+Look out!
+
+615
+00:39:18,801 --> 00:39:20,368
+Skye?
+
+616
+00:39:20,403 --> 00:39:22,337
+Skye!
+
+617
+00:39:26,876 --> 00:39:28,643
+Who the hell's that guy?
+
+618
+00:39:28,678 --> 00:39:31,746
+Don't know. Packs a mean spark.
+
+619
+00:39:31,781 --> 00:39:33,648
+I think he's protecting Skye.
+
+620
+00:39:33,682 --> 00:39:35,884
+Where is she now?
+Can you scan the floor?
+
+621
+00:39:35,918 --> 00:39:40,054
+Got him.
+Signal's coming in.
+
+622
+00:39:44,360 --> 00:39:47,896
+<i>Optics are down.
+I think she went around that corner.</i>
+
+623
+00:39:47,930 --> 00:39:48,997
+Bloody hell.
+
+624
+00:39:54,870 --> 00:39:58,673
+Stay down, kid.
+I got this.
+
+625
+00:39:58,707 --> 00:40:02,610
+Where the hell you been?
+You missed all the fun.
+
+626
+00:40:02,645 --> 00:40:05,013
+Not quite. Take them both.
+
+627
+00:40:40,716 --> 00:40:43,351
+- Skye?
+- Coulson?
+
+628
+00:40:45,654 --> 00:40:48,890
+- I need to get you out of here.
+- No, no, not yet, no!
+
+629
+00:40:48,924 --> 00:40:50,458
+<i>No, don't go!</i>
+
+630
+00:40:55,799 --> 00:40:59,865
+I had her.
+Damn it! I had her.
+
+631
+00:41:08,043 --> 00:41:11,012
+Deathlok's down.
+We've got powered people on-site.
+
+632
+00:41:11,046 --> 00:41:12,847
+HYDRA's storming the building.
+
+633
+00:41:14,049 --> 00:41:16,083
+- What happened to you?
+- Ah, it's merely a flesh wound.
+
+634
+00:41:16,118 --> 00:41:17,451
+A bad one.
+
+635
+00:41:17,486 --> 00:41:21,556
+We're outmanned, outgunned,
+and our only backup is Fitz.
+
+636
+00:41:22,357 --> 00:41:24,458
+Your call, boss.
+
+637
+00:41:33,295 --> 00:41:35,964
+Standard HYDRA issue.
+
+638
+00:41:35,998 --> 00:41:38,400
+I'd say we missed them
+by less than an hour.
+
+639
+00:41:38,434 --> 00:41:41,903
+Hell of a fight, though.
+Looks like everyone cleared out.
+
+640
+00:41:41,938 --> 00:41:43,371
+<i>Not everyone.</i>
+
+641
+00:41:50,379 --> 00:41:53,248
+I doubled back after HYDRA took off.
+
+642
+00:41:54,350 --> 00:41:56,985
+Their cleanup crew
+really sucks, doesn't it?
+
+643
+00:41:57,019 --> 00:41:58,653
+What the hell happened here, Coulson?
+
+644
+00:41:58,688 --> 00:42:00,789
+I'll tell you all about it back at the base.
+
+645
+00:42:04,131 --> 00:42:05,861
+Take me to your leader.
+
+646
+00:42:10,306 --> 00:42:13,883
+<i><font color="cyan"> sync & correction by f1nc0
+~ Addic7ed.com ~ </font></i>
