@@ -9,6 +9,7 @@
 | 目录 | 说明 | 内容概览 |
 | --- | --- | --- |
 | [`complex-functions-exam-solutions/`](./complex-functions-exam-solutions/) | 江苏大学复变函数与积分变换试卷详解（2022–2026） | 6 份历年试卷逐题详解 PDF 与说明 |
+| [`probability-statistics-exam-solutions/`](./probability-statistics-exam-solutions/) | 概率论与数理统计试卷与详解（2023–2026） | 14 份历年试卷、参考答案及完整解答 PDF 与说明 |
 
 ### 影视台词、字幕与剧情梳理
 
